@@ -1,55 +1,56 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <RimatomicsRTG.label>R.T.G</RimatomicsRTG.label>
-  <RimatomicsRTG.description>Générateur électrique utilisant un réseau de thermocouples pour convertir la chaleur dégagée par la désintégration d'un matériau radioactif approprié en électricité.</RimatomicsRTG.description>
+  <RimatomicsRTG.label>RTG</RimatomicsRTG.label>
+  <RimatomicsRTG.description>Un générateur électrique qui utilise un ensemble de thermocouples pour convertir en électricité la chaleur dégagée par la désintégration d'un matériau radioactif adapté.</RimatomicsRTG.description>
   
-  <ReactorCoreA.label>Reactor Type A</ReactorCoreA.label>
-  <ReactorCoreA.description>Rimatomics thermal reactor core with 21 fuel assembly capacity. A reactor core contains the fuel components where the nuclear reactions take place and the heat is generated</ReactorCoreA.description>
+  <ReactorCoreA.label>réacteur de type A</ReactorCoreA.label>
+  <ReactorCoreA.description>Un cœur de réacteur thermique Rimatomics pouvant accueillir 21 assemblages de combustible. Le cœur d'un réacteur contient le combustible : c'est là que se produisent les réactions nucléaires et la chaleur.</ReactorCoreA.description>
   
-  <ReactorCoreB.label>Reactor Type X</ReactorCoreB.label>
-  <ReactorCoreB.description>An advanced breeder reactor design which can generate more fissile material than it consumes.</ReactorCoreB.description>
+  <ReactorCoreB.label>réacteur de type X</ReactorCoreB.label>
+  <ReactorCoreB.description>Un modèle avancé de surgénérateur, capable de produire plus de matière fissile qu'il n'en consomme.</ReactorCoreB.description>
 
-  <ReactorCoreC.label>Reactor Type V</ReactorCoreC.label>
-  <ReactorCoreC.description>A massive advanced breeder reactor design which can generate more fissile material than it consumes.</ReactorCoreC.description>
+  <ReactorCoreC.label>réacteur de type V</ReactorCoreC.label>
+  <ReactorCoreC.description>Un modèle avancé et gigantesque de surgénérateur, capable de produire plus de matière fissile qu'il n'en consomme.</ReactorCoreC.description>
 
   <!-- HEAT EXCHANGE -->
 
-  <Turbine.label>Thor Turbine</Turbine.label>
-  <Turbine.description>A turbine driven by steam which turns a generator to produce electricity. The Thor has a maximum power output of 100 Kilowatts</Turbine.description>
+  <Turbine.label>turbine Thor</Turbine.label>
+  <Turbine.description>Une turbine entraînée par la vapeur, qui fait tourner un générateur pour produire de l'électricité. La Thor a une puissance maximale de 100 kilowatts.</Turbine.description>
   
-  <BigTurbine.label>Zeus Turbine</BigTurbine.label>
-  <BigTurbine.description>A turbine driven by steam which turns a generator to produce electricity. The big turbine has a maximum power output of 1 Megawatt</BigTurbine.description>
+  <BigTurbine.label>turbine Zeus</BigTurbine.label>
+  <BigTurbine.description>Une turbine entraînée par la vapeur, qui fait tourner un générateur pour produire de l'électricité. La Zeus a une puissance maximale de 1 mégawatt.</BigTurbine.description>
   
 
   <!-- COOLING -->
 
-  <CoolingRadiator.label>Refroidisseurs</CoolingRadiator.label>
-  <CoolingRadiator.description>Petits refroidisseurs d'air conçus pour refroidir les petits réacteurs nucléaires lorsque les ressources ou l'espace sont limités.</CoolingRadiator.description>
+  <CoolingRadiator.label>radiateur</CoolingRadiator.label>
+  <CoolingRadiator.description>De petits refroidisseurs à air, conçus pour refroidir les petits réacteurs nucléaires quand les ressources ou la place manquent.\nCapacité de refroidissement : 25 kW</CoolingRadiator.description>
   
-  <CoolingWater.label>Eau froide</CoolingWater.label>
-  <CoolingWater.description>Fournit de grandes quantités de refroidissement aux réacteurs nucléaires en utilisant de l'eau froide provenant de rivières, de lacs ou d'océans</CoolingWater.description>
+  <CoolingWater.label>refroidisseur à eau</CoolingWater.label>
+  <CoolingWater.description>Refroidit massivement les réacteurs nucléaires avec l'eau froide des rivières, des lacs ou des océans.\nCapacité de refroidissement : 250 kW</CoolingWater.description>
   
-  <CoolingTower.label>Tour de refroidissement</CoolingTower.label>
-  <CoolingTower.description>Très grands refroidisseurs d'air conçus pour fournir de grandes quantités de refroidissement pour les réacteurs nucléaires lorsqu'aucune masse d'eau naturelle n'est disponible.</CoolingTower.description>
+  <CoolingTower.label>tour de refroidissement</CoolingTower.label>
+  <CoolingTower.description>De très grands refroidisseurs à air, conçus pour refroidir massivement les réacteurs nucléaires en l'absence de plan d'eau naturel.\nCapacité de refroidissement : 250 kW</CoolingTower.description>
   
 
   <!-- TRANNY -->
 
-  <Transformer.label>Transformateur Haute Tension</Transformer.label>
-  <Transformer.description>Abaisse la tension utilisée dans les lignes à haute tension jusqu'au niveau utilisé par les conduits d'alimentation</Transformer.description>
+  <Transformer.label>transformateur haute tension</Transformer.label>
+  <Transformer.description>Assure la dernière transformation du courant des turbines : il abaisse la tension des lignes à haute tension au niveau utilisé par les câbles électriques.</Transformer.description>
   
 
   <!-- CONTROLLERS -->
 
-  <ReactorControl.label>Console du réacteur</ReactorControl.label>
-  <ReactorControl.description>Système informatique conçu pour contrôler les réacteurs nucléaires. Envoyer un colon à la station pour accéder aux contrôles, plusieurs contrôles peuvent être ouverts en même temps.</ReactorControl.description>
+  <ReactorControl.label>console de réacteur</ReactorControl.label>
+  <ReactorControl.description>Un système informatique conçu pour contrôler les réacteurs nucléaires. Envoyez un colon au poste pour accéder aux commandes. Plusieurs panneaux de commande peuvent être ouverts en même temps.</ReactorControl.description>
   
-  <storagePool.label>Piscine de stockage</storagePool.label>
-  <storagePool.description>Une piscine de stockage pour stocker en toute sécurité des barres de combustible nucléaire. Faites un clic droit avec un pion sélectionné pour interagir et désigner le carburant à enlever.</storagePool.description>
+  <storagePool.label>piscine de stockage</storagePool.label>
+  <storagePool.description>Une piscine pour stocker en toute sécurité les barres de combustible nucléaire usé : l'eau absorbe les radiations. Le combustible doit être retiré manuellement de la piscine avant de pouvoir être utilisé.</storagePool.description>
  
-  <RadiationDetector.label>Détecteur de rayonnement</RadiationDetector.label>
-  <RadiationDetector.description>Détecteur de rayonnement</RadiationDetector.description>
+  <RadiationDetector.label>détecteur de radiations</RadiationDetector.label>
+  <RadiationDetector.description>Un détecteur de radiations, à placer près des réacteurs pour repérer les fuites radioactives.</RadiationDetector.description>
  
 
+  <storagePool.building.groupingLabel>piscine de combustible</storagePool.building.groupingLabel>
 </LanguageData>

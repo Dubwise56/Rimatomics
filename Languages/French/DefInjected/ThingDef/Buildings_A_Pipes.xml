@@ -1,29 +1,39 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <coolingPipe.label>Tuyau de refroidissement</coolingPipe.label>
-  <coolingPipe.description>Tuyaux pour le pompage du liquide de refroidissement de la turbine vers les systèmes de refroidissement. Peut être placé sous les murs et autres bâtiments.</coolingPipe.description>
+  <coolingPipe.label>tuyau de refroidissement</coolingPipe.label>
+  <coolingPipe.description>Un tuyau qui achemine le liquide de refroidissement de la turbine vers les systèmes de refroidissement. Peut passer sous les murs et les autres bâtiments.</coolingPipe.description>
  
-  <coolantValve.label>Vanne de refroidissement</coolantValve.label>
-  <coolantValve.description>Ouvre ou ferme les connexions entre les tuyaux de liquide de refroidissement.</coolantValve.description>
+  <coolantValve.label>vanne de refroidissement</coolantValve.label>
+  <coolantValve.description>Ouvre ou ferme la liaison entre des tuyaux de refroidissement.</coolantValve.description>
   
-  <steamPipe.label>Tuyau de vapeur</steamPipe.label>
-  <steamPipe.description>Tuyaux pour le pompage de vapeur à haute pression du réacteur aux turbines. Peut être placé sous les murs et autres bâtiments.</steamPipe.description>
+  <steamPipe.label>tuyau de vapeur</steamPipe.label>
+  <steamPipe.description>Un tuyau qui achemine la vapeur à haute pression du réacteur vers les turbines. Peut passer sous les murs et les autres bâtiments.</steamPipe.description>
  
-  <steamValve.label>Vanne de vapeur</steamValve.label>
-  <steamValve.description>Ouvre ou ferme les connexions entre les tuyaux de vapeur.</steamValve.description>
+  <steamValve.label>vanne de vapeur</steamValve.label>
+  <steamValve.description>Ouvre ou ferme la liaison entre des tuyaux de vapeur.</steamValve.description>
   
-  <waterPipe.label>Conduite d'eau froide</waterPipe.label>
-  <waterPipe.description>Tuyaux pour le pompage de l’eau froide de la turbine ou de l’échangeur thermique vers le cœur. Peut être placé sous les murs et autres bâtiments.</waterPipe.description>
+  <waterPipe.label>tuyau d'eau froide</waterPipe.label>
+  <waterPipe.description>Un tuyau qui ramène l'eau froide de la turbine ou de l'échangeur thermique vers le cœur. Peut passer sous les murs et les autres bâtiments.</waterPipe.description>
   
-  <waterValve.label>Vanne d'eau froide</waterValve.label>
-  <waterValve.description>Ouvre ou ferme les connexions entre les conduites d'eau froide.</waterValve.description>
+  <waterValve.label>vanne d'eau froide</waterValve.label>
+  <waterValve.description>Ouvre ou ferme la liaison entre des tuyaux d'eau froide.</waterValve.description>
   
-  <HighVoltage.label>Fils haute tension</HighVoltage.label>
-  <HighVoltage.description>Câble pour le transport de l'énergie haute tension des turbines aux transformateurs. Peut être placé sous les murs et autres bâtiments.</HighVoltage.description>
+  <HighVoltage.label>câble haute tension</HighVoltage.label>
+  <HighVoltage.description>Un câble qui transporte le courant à haute tension des turbines vers les transformateurs. Peut passer sous les murs et les autres bâtiments.</HighVoltage.description>
   
-  <controllerLoom.label>Cablage</controllerLoom.label>
-  <controllerLoom.description>Câblage pour la transmission de signaux entre un noyau et une console de contrôle. Peut être placé sous les murs et autres bâtiments.</controllerLoom.description>
+  <controllerLoom.label>câblage de console</controllerLoom.label>
+  <controllerLoom.description>Un faisceau de câbles qui transmet les signaux entre un cœur et une console de contrôle. Peut passer sous les murs et les autres bâtiments.</controllerLoom.description>
   
 
+  <coolingPipeHidden.label>tuyau de refroidissement (caché)</coolingPipeHidden.label>
+  <coolingPipeHidden.description>Un tuyau caché qui achemine le liquide de refroidissement de la turbine vers les systèmes de refroidissement. Peut passer sous les murs et les autres bâtiments.</coolingPipeHidden.description>
+  <steamPipeHidden.label>tuyau de vapeur (caché)</steamPipeHidden.label>
+  <steamPipeHidden.description>Un tuyau caché qui achemine la vapeur à haute pression du réacteur vers les turbines. Peut passer sous les murs et les autres bâtiments.</steamPipeHidden.description>
+  <waterPipeHidden.label>tuyau d'eau froide (caché)</waterPipeHidden.label>
+  <waterPipeHidden.description>Un tuyau caché qui ramène l'eau froide de la turbine ou de l'échangeur thermique vers le cœur. Peut passer sous les murs et les autres bâtiments.</waterPipeHidden.description>
+  <HighVoltageHidden.label>câble haute tension (caché)</HighVoltageHidden.label>
+  <HighVoltageHidden.description>Un câble caché qui transporte le courant à haute tension des turbines vers les transformateurs. Peut passer sous les murs et les autres bâtiments.</HighVoltageHidden.description>
+  <controllerLoomHidden.label>câblage de console (caché)</controllerLoomHidden.label>
+  <controllerLoomHidden.description>Un faisceau de câbles caché qui transmet les signaux entre un cœur et une console de contrôle. Peut passer sous les murs et les autres bâtiments.</controllerLoomHidden.description>
 </LanguageData>

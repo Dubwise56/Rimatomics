@@ -2,8 +2,8 @@
 <LanguageData>
 
   <RimatomicsActivate.label>Rimatomics</RimatomicsActivate.label>
-  <RimatomicsActivate.description>Une sonde a été détectée en orbite! Elle semble envoyer des signaux à la surface; peut-être pouvons-nous déchiffrer son message.</RimatomicsActivate.description>
-  <RimatomicsActivate.discoveredLetterText>Vous ouvrez une connexion à la sonde et un message enregistré commence à être lu.\n\nQuelqu'un qui a le comportement gluant d'un vendeur de bionique usagé prétend représenter une faction commerciale connue sous le nom de "Rimatomics".\n\nQuand il fait son argumentaire de vente, des gigabits de données commencent à affluer dans la console. Il explique qu'il envoie des plans pour la construction d'un banc de recherche Rimatomics, que vous pouvez utiliser pour acheter des plans de certaines de leurs technologies ou demander des navires commerciaux.\n\nVérifiez l'onglet Rimatomics dans le menu de l'architecte.</RimatomicsActivate.discoveredLetterText>
-  <RimatomicsActivate.discoveredLetterTitle>Rimatomics débloqué !</RimatomicsActivate.discoveredLetterTitle>
+  <RimatomicsActivate.description>Une sonde a été détectée en orbite ! Elle semble envoyer des signaux vers la surface. Peut-être pouvez-vous déchiffrer son message.</RimatomicsActivate.description>
+  <RimatomicsActivate.discoveredLetterText>Vous établissez une connexion avec la sonde et un message enregistré se déclenche.\n\nUn individu aux manières mielleuses de vendeur de prothèses bioniques d'occasion prétend représenter une faction commerciale du nom de « Rimatomics ».\n\nPendant qu'il déroule son argumentaire, des exaoctets de données déferlent dans la console. Il explique qu'il vous envoie les plans d'un poste de recherche Rimatomics, avec lequel vous pourrez acheter les plans de certaines de leurs technologies ou demander des vaisseaux marchands.\n\nConsultez l'onglet Rimatomics du menu Architecte.</RimatomicsActivate.discoveredLetterText>
+  <RimatomicsActivate.discoveredLetterTitle>Rimatomics débloqué !</RimatomicsActivate.discoveredLetterTitle>
   
 </LanguageData>

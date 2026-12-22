@@ -3,20 +3,20 @@
 
   <!-- STANDARD -->
 
-  <RailgunSabot.label>Munition sabot</RailgunSabot.label>
-  <RailgunSabot.description>Un projectile à énergie cinétique tiré d'un railgun.</RailgunSabot.description>
+  <RailgunSabot.label>obus à sabot</RailgunSabot.label>
+  <RailgunSabot.description>Un projectile à énergie cinétique tiré par un canon électrique.</RailgunSabot.description>
 
-  <Bullet_Sabot.label>Munition sabot</Bullet_Sabot.label>
+  <Bullet_Sabot.label>obus à sabot</Bullet_Sabot.label>
 
 
   <!-- DU Sabot -->
 
-  <RailgunSabotDU.label>Munition sabot à l'uranium</RailgunSabotDU.label>
-  <RailgunSabotDU.description>Un projectile à énergie cinétique tiré depuis un canon, inerte et sûr à stocker.</RailgunSabotDU.description>
+  <RailgunSabotDU.label>obus à sabot à l'uranium appauvri</RailgunSabotDU.label>
+  <RailgunSabotDU.description>Un projectile à énergie cinétique tiré par un canon électrique, inerte et stockable sans danger.</RailgunSabotDU.description>
 
-  <Bullet_Sabot_DU.label>Munition sabot à l'uranium</Bullet_Sabot_DU.label>
-  <SabotRoundIncoming.label>Munition sabot en aproche</SabotRoundIncoming.label>
-  <DUSabotRoundIncoming.label>Munition sabot à l'uranium en aproche</DUSabotRoundIncoming.label>
+  <Bullet_Sabot_DU.label>obus à sabot à l'uranium appauvri</Bullet_Sabot_DU.label>
+  <SabotRoundIncoming.label>obus à sabot en approche</SabotRoundIncoming.label>
+  <DUSabotRoundIncoming.label>obus à sabot à l'uranium appauvri en approche</DUSabotRoundIncoming.label>
 
 
 </LanguageData>

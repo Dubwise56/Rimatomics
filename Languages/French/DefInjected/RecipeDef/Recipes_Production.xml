@@ -1,17 +1,20 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <SmeltBlades.label>Fonds des pales de turbine</SmeltBlades.label>
-  <SmeltBlades.description>Utiliser de la chaleur et des électroaimants puissants pour décomposer les pales de turbine en ressources utiles.</SmeltBlades.description>
+  <SmeltBlades.label>fondre des pales de turbine</SmeltBlades.label>
+  <SmeltBlades.description>Fondre des pales de turbine en ressources utiles, avec de la chaleur et de puissants électroaimants.</SmeltBlades.description>
   <SmeltBlades.jobString>Fond des pales de turbine.</SmeltBlades.jobString>
 
-  <MakeFuelRods.label>Fabriquer des barres de combustible d'uranium</MakeFuelRods.label>
-  <MakeFuelRods.description>Construire des barres de combustible d'uranium.</MakeFuelRods.description>
+  <MakeFuelRods.label>fabriquer des barres de combustible à l'uranium</MakeFuelRods.label>
+  <MakeFuelRods.description>Fabriquer des barres de combustible à l'uranium.</MakeFuelRods.description>
   <MakeFuelRods.jobString>Fabrique des barres de combustible nucléaire.</MakeFuelRods.jobString>
 
-  <MakeMoxFuelRods.label>Fabriquer des barres de combustible MOX</MakeMoxFuelRods.label>
-  <MakeMoxFuelRods.description>Construire des barres de combustible MOX.</MakeMoxFuelRods.description>
+  <MakeMoxFuelRods.label>fabriquer des barres de combustible MOX</MakeMoxFuelRods.label>
+  <MakeMoxFuelRods.description>Fabriquer des barres de combustible MOX.</MakeMoxFuelRods.description>
   <MakeMoxFuelRods.jobString>Fabrique des barres de combustible MOX.</MakeMoxFuelRods.jobString>
 
 
+  <DismantleWarhead.label>démanteler une ogive</DismantleWarhead.label>
+  <DismantleWarhead.description>Démanteler une ogive pour en récupérer les matériaux utiles.</DismantleWarhead.description>
+  <DismantleWarhead.jobString>Démantèle une ogive.</DismantleWarhead.jobString>
 </LanguageData>

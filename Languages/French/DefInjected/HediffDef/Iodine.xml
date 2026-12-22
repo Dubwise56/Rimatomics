@@ -1,7 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <PotassiumIodide.label>Iodure de potassium</PotassiumIodide.label>
+  <PotassiumIodide.label>iodure de potassium</PotassiumIodide.label>
 
 
+  <PotassiumIodide.description>Des comprimés d'iodure de potassium, à prendre en urgence pour empêcher le corps d'absorber l'iode radioactif.</PotassiumIodide.description>
 </LanguageData>

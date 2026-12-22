@@ -1,20 +1,18 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <RocketEngine.label>Moteur de fusée</RocketEngine.label>
-  <RocketEngine.description>Moteur de fusée pour ICBM.</RocketEngine.description>
+  <RocketEngine.label>moteur de fusée</RocketEngine.label>
+  <RocketEngine.description>Un moteur pour construire des engins à propulsion par fusée.</RocketEngine.description>
 
-  <MissileFuselage.label>Fuselage de missile</MissileFuselage.label>
-  <MissileFuselage.description>Fuselage pour ICBM.</MissileFuselage.description>
+  <MissileFuselage.label>fuselage de missile</MissileFuselage.label>
+  <MissileFuselage.description>Un fuselage pour construire des missiles stratégiques.</MissileFuselage.description>
 
-  <FissionWarhead.label>Ogive nucléaire</FissionWarhead.label>
-  <FissionWarhead.description>Un engin explosif qui tire sa force de destruction de réactions nucléaires.</FissionWarhead.description>
+  <FissionWarhead.label>ogive nucléaire</FissionWarhead.label>
+  <FissionWarhead.description>Un engin explosif qui tire sa force destructrice de réactions nucléaires.</FissionWarhead.description>
 
-  <ICBM_Fission.label>ICBM</ICBM_Fission.label>
+  <ICBM_Fission.label>missile stratégique</ICBM_Fission.label>
   <NuclearWarheadIncoming.label>ogive en approche</NuclearWarheadIncoming.label>
-  <SCUDIncoming.label>missile en approche</SCUDIncoming.label>
-  <CHEMSCUDIncoming.label>missile en approche</CHEMSCUDIncoming.label>
-  <ICBMStrike.label>Tire d'ICBM</ICBMStrike.label>
+  <ICBMStrike.label>frappe de missile stratégique</ICBMStrike.label>
 
 
 </LanguageData>
