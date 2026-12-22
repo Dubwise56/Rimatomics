@@ -1,14 +1,14 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <ReactorPipeVisibility.label>Visibilité des pipeline</ReactorPipeVisibility.label>
+  <ReactorPipeVisibility.label>Visibilité des tuyaux</ReactorPipeVisibility.label>
   <ReactorPipeVisibility.options.0.label>Cachée</ReactorPipeVisibility.options.0.label>
   <ReactorPipeVisibility.options.1.label>Cachée sous le sol</ReactorPipeVisibility.options.1.label>
   <ReactorPipeVisibility.options.2.label>Toujours visible</ReactorPipeVisibility.options.2.label>
   <ReactorPipeVisibility.options.3.label>Toujours visible au sol</ReactorPipeVisibility.options.3.label>
 
-  <FuelBurnRate.label>Taux de combustion du carburant</FuelBurnRate.label>
-  <FuelBurnRate.options.0.label>Cheat</FuelBurnRate.options.0.label>
+  <FuelBurnRate.label>Usure du combustible</FuelBurnRate.label>
+  <FuelBurnRate.options.0.label>Triche</FuelBurnRate.options.0.label>
   <FuelBurnRate.options.1.label>25%</FuelBurnRate.options.1.label>
   <FuelBurnRate.options.2.label>50%</FuelBurnRate.options.2.label>
   <FuelBurnRate.options.3.label>75%</FuelBurnRate.options.3.label>
@@ -18,8 +18,8 @@
   <FuelBurnRate.options.7.label>200%</FuelBurnRate.options.7.label>
   <FuelBurnRate.options.8.label>300%</FuelBurnRate.options.8.label>
 
-  <PulseSizeScaling.label>Mise à l'échelle du pouls</PulseSizeScaling.label>
-  <PulseSizeScaling.options.0.label>Cheat</PulseSizeScaling.options.0.label>
+  <PulseSizeScaling.label>Échelle des impulsions</PulseSizeScaling.label>
+  <PulseSizeScaling.options.0.label>Triche</PulseSizeScaling.options.0.label>
   <PulseSizeScaling.options.1.label>25%</PulseSizeScaling.options.1.label>
   <PulseSizeScaling.options.2.label>50%</PulseSizeScaling.options.2.label>
   <PulseSizeScaling.options.3.label>75%</PulseSizeScaling.options.3.label>
@@ -30,4 +30,15 @@
   <PulseSizeScaling.options.8.label>300%</PulseSizeScaling.options.8.label>
 
 
+  <RimatomicsTraderCooldown.label>Délai des marchands Rimatomics</RimatomicsTraderCooldown.label>
+  <RimatomicsTraderCooldown.options.0.label>Triche</RimatomicsTraderCooldown.options.0.label>
+  <RimatomicsTraderCooldown.options.1.label>2 jours</RimatomicsTraderCooldown.options.1.label>
+  <RimatomicsTraderCooldown.options.2.label>5 jours</RimatomicsTraderCooldown.options.2.label>
+  <RimatomicsTraderCooldown.options.3.label>10 jours</RimatomicsTraderCooldown.options.3.label>
+  <RimatomicsTraderCooldown.options.4.label>15 jours</RimatomicsTraderCooldown.options.4.label>
+  <RimatomicsTraderCooldown.options.5.label>20 jours</RimatomicsTraderCooldown.options.5.label>
+  <RimatomicsTraderCooldown.options.6.label>25 jours</RimatomicsTraderCooldown.options.6.label>
+  <RimatomicsTraderCooldown.options.7.label>30 jours</RimatomicsTraderCooldown.options.7.label>
+  <RadiationStrength.label>Intensité des radiations</RadiationStrength.label>
+  <RadiationStrength.options.0.label>Triche</RadiationStrength.options.0.label>
 </LanguageData>

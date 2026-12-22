@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <Bomb_PlasmaToroid.label>bombe</Bomb_PlasmaToroid.label>
-  <Bomb_PlasmaToroid.deathMessage>{0} est mort dans une explosion.</Bomb_PlasmaToroid.deathMessage>
+  <Bomb_PlasmaToroid.label>explosion</Bomb_PlasmaToroid.label>
+  <Bomb_PlasmaToroid.deathMessage>{0} est mor{PAWN_gender ? t : te : t(e)} dans une explosion.</Bomb_PlasmaToroid.deathMessage>
 
 
 </LanguageData>

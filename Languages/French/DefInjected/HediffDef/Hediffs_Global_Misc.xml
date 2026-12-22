@@ -1,44 +1,52 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <FlashBlindness.label>Cécité éclaire</FlashBlindness.label>
-  <FlashBlindness.labelNoun>Cécité éclaire</FlashBlindness.labelNoun>
+  <FlashBlindness.label>éblouissement</FlashBlindness.label>
+  <FlashBlindness.labelNoun>un éblouissement</FlashBlindness.labelNoun>
 
-  <RectalCoring.label>noyau rectal</RectalCoring.label>
-  <RectalCoring.stages.0.label>extrême</RectalCoring.stages.0.label>
+  <RectalCoring.label>carottage rectal</RectalCoring.label>
 
   <Exsanguination.label>exsanguination</Exsanguination.label>
-  <Exsanguination.stages.0.label>extrême</Exsanguination.stages.0.label>
 
-  <FatalRad.label>Exposition fatale aux radiations</FatalRad.label>
-  <FatalRad.stages.0.label>initiale</FatalRad.stages.0.label>
-  <FatalRad.stages.1.label>avancée</FatalRad.stages.1.label>
-  <FatalRad.stages.2.label>proche de la mort</FatalRad.stages.2.label>
-  <FatalRad.stages.3.label>mort</FatalRad.stages.3.label>
+  <FatalRad.label>irradiation mortelle</FatalRad.label>
 
   <RimatomicsRadiation.label>maladie des radiations</RimatomicsRadiation.label>
-  <RimatomicsRadiation.stages.0.label>initiale (cachée)</RimatomicsRadiation.stages.0.label>
-  <RimatomicsRadiation.stages.1.label>initiale</RimatomicsRadiation.stages.1.label>
-  <RimatomicsRadiation.stages.2.label>mineur</RimatomicsRadiation.stages.2.label>
-  <RimatomicsRadiation.stages.3.label>modéré</RimatomicsRadiation.stages.3.label>
-  <RimatomicsRadiation.stages.4.label>Sérieux</RimatomicsRadiation.stages.4.label>
-  <RimatomicsRadiation.stages.5.label>extrême</RimatomicsRadiation.stages.5.label>
 
   <RadiationIncurable.label>accumulation de radiations</RadiationIncurable.label>
-  <RadiationIncurable.stages.0.label>initiale (cachée)</RadiationIncurable.stages.0.label>
-  <RadiationIncurable.stages.1.label>initiale</RadiationIncurable.stages.1.label>
-  <RadiationIncurable.stages.2.label>mineur</RadiationIncurable.stages.2.label>
-  <RadiationIncurable.stages.3.label>modéré</RadiationIncurable.stages.3.label>
-  <RadiationIncurable.stages.4.label>Sérieux</RadiationIncurable.stages.4.label>
-  <RadiationIncurable.stages.5.label>extrême</RadiationIncurable.stages.5.label>
 
-  <RadiationMechanoid.label>dommages par rayonnement</RadiationMechanoid.label>
-  <RadiationMechanoid.stages.0.label>initiale (cachée)</RadiationMechanoid.stages.0.label>
-  <RadiationMechanoid.stages.1.label>initiale</RadiationMechanoid.stages.1.label>
-  <RadiationMechanoid.stages.2.label>mineur</RadiationMechanoid.stages.2.label>
-  <RadiationMechanoid.stages.3.label>modéré</RadiationMechanoid.stages.3.label>
-  <RadiationMechanoid.stages.4.label>Sérieux</RadiationMechanoid.stages.4.label>
-  <RadiationMechanoid.stages.5.label>extrême</RadiationMechanoid.stages.5.label>
+  <RadiationMechanoid.label>détérioration radioactive</RadiationMechanoid.label>
 
 
+  <FlashBlindness.description>Un éblouissement qui prive temporairement de la vue.</FlashBlindness.description>
+  <FlashBlindness.battleStateLabel>aveuglé</FlashBlindness.battleStateLabel>
+  <RectalCoring.description>Un carottage rectal.</RectalCoring.description>
+  <RectalCoring.stages.extreme.label>extrême</RectalCoring.stages.extreme.label>
+  <Exsanguination.description>Le corps a été vidé de son sang.</Exsanguination.description>
+  <Exsanguination.stages.extreme.label>extrême</Exsanguination.stages.extreme.label>
+  <FatalRad.description>Une exposition mortelle aux radiations.</FatalRad.description>
+  <FatalRad.stages.initial.label>initiale</FatalRad.stages.initial.label>
+  <FatalRad.stages.advanced.label>avancée</FatalRad.stages.advanced.label>
+  <FatalRad.stages.near_death.label>mort imminente</FatalRad.stages.near_death.label>
+  <FatalRad.stages.dead.label>mort</FatalRad.stages.dead.label>
+  <RimatomicsRadiation.description>Une maladie causée par l'exposition aux radiations.</RimatomicsRadiation.description>
+  <RimatomicsRadiation.stages.initialhidden.label>initiale (cachée)</RimatomicsRadiation.stages.initialhidden.label>
+  <RimatomicsRadiation.stages.initial.label>initiale</RimatomicsRadiation.stages.initial.label>
+  <RimatomicsRadiation.stages.minor.label>mineure</RimatomicsRadiation.stages.minor.label>
+  <RimatomicsRadiation.stages.moderate.label>modérée</RimatomicsRadiation.stages.moderate.label>
+  <RimatomicsRadiation.stages.serious.label>grave</RimatomicsRadiation.stages.serious.label>
+  <RimatomicsRadiation.stages.extreme.label>extrême</RimatomicsRadiation.stages.extreme.label>
+  <RadiationIncurable.description>Une accumulation de radiations dans le corps.</RadiationIncurable.description>
+  <RadiationIncurable.stages.initialhidden.label>initiale (cachée)</RadiationIncurable.stages.initialhidden.label>
+  <RadiationIncurable.stages.initial.label>initiale</RadiationIncurable.stages.initial.label>
+  <RadiationIncurable.stages.minor.label>mineure</RadiationIncurable.stages.minor.label>
+  <RadiationIncurable.stages.moderate.label>modérée</RadiationIncurable.stages.moderate.label>
+  <RadiationIncurable.stages.serious.label>grave</RadiationIncurable.stages.serious.label>
+  <RadiationIncurable.stages.extreme.label>extrême</RadiationIncurable.stages.extreme.label>
+  <RadiationMechanoid.description>Une détérioration causée par les radiations.</RadiationMechanoid.description>
+  <RadiationMechanoid.stages.initialhidden.label>initiale (cachée)</RadiationMechanoid.stages.initialhidden.label>
+  <RadiationMechanoid.stages.initial.label>initiale</RadiationMechanoid.stages.initial.label>
+  <RadiationMechanoid.stages.minor.label>mineure</RadiationMechanoid.stages.minor.label>
+  <RadiationMechanoid.stages.moderate.label>modérée</RadiationMechanoid.stages.moderate.label>
+  <RadiationMechanoid.stages.serious.label>grave</RadiationMechanoid.stages.serious.label>
+  <RadiationMechanoid.stages.extreme.label>extrême</RadiationMechanoid.stages.extreme.label>
 </LanguageData>

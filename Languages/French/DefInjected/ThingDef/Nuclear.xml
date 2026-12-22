@@ -1,36 +1,36 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <turbineBlade.label>Pales de turbine</turbineBlade.label>
-  <turbineBlade.description>Utilisée pour construire un générateur.</turbineBlade.description>
+  <turbineBlade.label>pales de turbine</turbineBlade.label>
+  <turbineBlade.description>Servent à construire des générateurs.</turbineBlade.description>
 
-  <UraniumPellets.label>Granulés d'Uranium</UraniumPellets.label>
-  <UraniumPellets.description>Granulés d'uranium utilisés dans la construction de barres de combustible nucléaire.</UraniumPellets.description>
+  <UraniumPellets.label>pastilles d'uranium</UraniumPellets.label>
+  <UraniumPellets.description>Des pastilles d'uranium, qui servent à fabriquer des barres de combustible nucléaire.</UraniumPellets.description>
 
   <Plutonium.label>plutonium</Plutonium.label>
-  <Plutonium.description>Le plutonium peut être utilisé pour créer des armes nucléaires ou des barres de combustible nucléaire.</Plutonium.description>
+  <Plutonium.description>Un étui de plutonium, qui sert à fabriquer des armes nucléaires ou des barres de combustible nucléaire.</Plutonium.description>
 
-  <DepletedUraniumPellets.label>Uranium épuisé</DepletedUraniumPellets.label>
-  <DepletedUraniumPellets.description>Granulés d'uranium appauvri utilisés dans la construction des barres de combustible nucléaire.</DepletedUraniumPellets.description>
+  <DepletedUraniumPellets.label>uranium appauvri</DepletedUraniumPellets.label>
+  <DepletedUraniumPellets.description>Des pastilles d'uranium appauvri, qui servent à fabriquer des barres de combustible nucléaire.</DepletedUraniumPellets.description>
 
 
   <!-- Fuel Rods -->
 
-  <FuelRods.label>Barres de combustible</FuelRods.label>
-  <FuelRods.description>Un groupe de tiges remplies de Granulés d'uranium, lorsqu'elles sont chargées dans le cœur d'un réacteur, elles génèrent de la chaleur qui peut être utilisée pour entraîner une turbine.</FuelRods.description>
+  <FuelRods.label>barres de combustible</FuelRods.label>
+  <FuelRods.description>Un assemblage de barres remplies de pastilles d'uranium. Chargées dans le cœur d'un réacteur, elles produisent de la chaleur, qui peut entraîner une turbine.</FuelRods.description>
 
   <FuelRodsMOX.label>barres de combustible MOX</FuelRodsMOX.label>
-  <FuelRodsMOX.description>Un groupe de tiges remplies d'un mélange d'uranium et de plutonium, lorsqu'elles sont chargées dans le cœur d'un réacteur, elles génèrent de la chaleur qui peut être utilisée pour entraîner une turbine.</FuelRodsMOX.description>
+  <FuelRodsMOX.description>Un assemblage de barres remplies d'un mélange d'uranium et de plutonium. Chargées dans le cœur d'un réacteur, elles produisent de la chaleur, qui peut entraîner une turbine.</FuelRodsMOX.description>
 
 
   <!-- Nuclear Waste -->
 
-  <ChunkRadioactiveSlag.label>Débris radioactif</ChunkRadioactiveSlag.label>
+  <ChunkRadioactiveSlag.label>débris de scories radioactives</ChunkRadioactiveSlag.label>
 
-  <NuclearWaste.label>Déchets nucléaires</NuclearWaste.label>
-  <NuclearWaste.description>Un baril de déchets nucléaires.</NuclearWaste.description>
+  <NuclearWaste.label>déchets nucléaires</NuclearWaste.label>
+  <NuclearWaste.description>Un fût de déchets nucléaires.</NuclearWaste.description>
 
-  <ThrownSlag.label>ThrownSlag</ThrownSlag.label>
+  <ThrownSlag.label>scories projetées</ThrownSlag.label>
 
 
 </LanguageData>

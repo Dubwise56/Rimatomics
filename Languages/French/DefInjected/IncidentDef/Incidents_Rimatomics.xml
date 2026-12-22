@@ -1,9 +1,9 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <TransformerExplosion.label>Explosion du transformateur</TransformerExplosion.label>
-  <TransformerExplosion.letterText>La surintensité dans un transformateur a provoqué la friture des circuits.</TransformerExplosion.letterText>
-  <TransformerExplosion.letterLabel>Explosion du transformateur</TransformerExplosion.letterLabel>
+  <TransformerExplosion.label>explosion d'un transformateur</TransformerExplosion.label>
+  <TransformerExplosion.letterText>Une surintensité dans un transformateur a grillé les circuits.</TransformerExplosion.letterText>
+  <TransformerExplosion.letterLabel>Explosion d'un transformateur</TransformerExplosion.letterLabel>
 
   <notNothing.label>?</notNothing.label>
   <notNothing.letterText>?</notNothing.letterText>

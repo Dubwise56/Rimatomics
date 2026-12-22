@@ -4,264 +4,312 @@
 
 
   <!--ALERTS-->
-  <AlertNeedsTurbine>Le noyau a besoin d'une turbine</AlertNeedsTurbine>
-  <AlertNeedsTurbineDesc>Un réacteur doit être connecté à une turbine, son non-respect peut entraîner une surchauffe et une fusion.</AlertNeedsTurbineDesc>
-  <AlertNeedsCooling>La turbine a besoin de refroidissement</AlertNeedsCooling>
-  <AlertNeedsCoolingDesc>Une turbine doit être connectée à un système de refroidissement, son non-respect peut entraîner une surchauffe et une fusion.</AlertNeedsCoolingDesc>
-  <AlertCoreMelt>Noyau Fondu</AlertCoreMelt>
-  <AlertCoreMeltDesc>Un réacteur subit un incident de fusion du coeur, évacuer immédiatement</AlertCoreMeltDesc>
-  <AlertCoreOverheat>Température du réacteur</AlertCoreOverheat>
-  <AlertCoreOverheatDesc>Un réacteur est endommagé en raison d'une surchauffe</AlertCoreOverheatDesc>
-  <AlertCracked>Noyau fissuré</AlertCracked>
-  <AlertCrackedDesc>Le stress dû au fait de faire fonctionner le noyau à des températures élevées pendant une longue période a provoqué sa fissuration, il devra être déconstruit et reconstruit ou il continuera à émettre des radiations mortelles, à produire moins d'énergie et à endommager les barres de combustible..</AlertCrackedDesc>
+  <AlertNeedsTurbine>Cœur sans turbine</AlertNeedsTurbine>
+  <AlertNeedsTurbineDesc>Un réacteur doit être raccordé à une turbine, sinon il risque la surchauffe et la fusion</AlertNeedsTurbineDesc>
+  <AlertNeedsCooling>Turbine sans refroidissement</AlertNeedsCooling>
+  <AlertNeedsCoolingDesc>Une turbine doit être raccordée à un système de refroidissement, sinon le réacteur risque la surchauffe et la fusion</AlertNeedsCoolingDesc>
+  <AlertCoreMelt>Fusion du cœur</AlertCoreMelt>
+  <AlertCoreMeltDesc>Le cœur d'un réacteur est en train de fondre, évacuez immédiatement</AlertCoreMeltDesc>
+  <AlertCoreOverheat>Surchauffe du réacteur</AlertCoreOverheat>
+  <AlertCoreOverheatDesc>Une surchauffe est en train d'endommager un réacteur</AlertCoreOverheatDesc>
+  <AlertCracked>Cœur fissuré</AlertCracked>
+  <AlertCrackedDesc>Un fonctionnement prolongé à haute température a fissuré le cœur. Il faut le déconstruire et le reconstruire, sinon il continuera à émettre des radiations mortelles, à produire moins d'énergie et à endommager les barres de combustible.</AlertCrackedDesc>
 
-  <CRACKEDFUEL>    ::Carburant fissuré::</CRACKEDFUEL>
-  <NOCOOLING>    ::PAS DE REFROIDISSEMENT::</NOCOOLING>
+  <CRACKEDFUEL>    ::COMBUSTIBLE FISSURÉ::</CRACKEDFUEL>
+  <NOCOOLING>    ::AUCUN REFROIDISSEMENT::</NOCOOLING>
   <OVERHEATING>    ::SURCHAUFFE:: {0}</OVERHEATING>
-  <COREMELT>    ::FUSION DU NOYAU IMINENT::</COREMELT>
-  <EVACUATE>    ::ÉVACUER::</EVACUATE>
-  <CONTROLRODJAM>    ::CONTROL RODS JAMMED::</CONTROLRODJAM>
-  <ReactorAlerts>Alertes du réacteur:</ReactorAlerts>
-  <RADIATIONLEAK>    ::FUITE DE RAYONNEMENT::</RADIATIONLEAK>
-  <RADIATIONLEAKSYSTEM>    ::RAYONNEMENT DANS LE SYSTEME::</RADIATIONLEAKSYSTEM>
+  <COREMELT>    ::FUSION DU CŒUR IMMINENTE::</COREMELT>
+  <EVACUATE>    ::ÉVACUEZ::</EVACUATE>
+  <CONTROLRODJAM>    ::BARRES DE CONTRÔLE BLOQUÉES::</CONTROLRODJAM>
+  <ReactorAlerts>Alertes du réacteur :</ReactorAlerts>
+  <RADIATIONLEAK>    ::FUITE DE RADIATIONS::</RADIATIONLEAK>
+  <RADIATIONLEAKSYSTEM>    ::RADIATIONS DANS LE CIRCUIT::</RADIATIONLEAKSYSTEM>
 
-  <PodsScrambledOK>Pods de débarquement ennemis brouillés par TACS</PodsScrambledOK>
-  <PodsScrambledDesc>Les systèmes de guidage des nacelles de largage ennemies ont été brouillés par le TACS à l’aide d’une impulsion de {0} kw.</PodsScrambledDesc>
-  <PodsScrambledFail>Impossible de brouiller les modules de largage ennemis</PodsScrambledFail>
-  <PodsScrambledFailDesc>L'impulsion {0} kw nécessaire pour brouiller ce raid n'était pas disponible</PodsScrambledFailDesc>
-  <ScrambleDropPods>Gouttes de brouillage</ScrambleDropPods>
-  <ScrambleDropPodsDesc>Empêchez les raiders d'atterrir au centre de la carte en utilisant une grande impulsion d'énergie provenant de PPC connectés pour brouiller les systèmes de guidage des pods entrants.</ScrambleDropPodsDesc>
+  <PodsScrambledOK>Capsules de largage ennemies brouillées par le TACS</PodsScrambledOK>
+  <PodsScrambledDesc>Le TACS a brouillé le guidage des capsules de largage ennemies avec une impulsion de {0} kW</PodsScrambledDesc>
+  <PodsScrambledFail>Échec du brouillage des capsules de largage ennemies</PodsScrambledFail>
+  <PodsScrambledFailDesc>L'impulsion de {0} kW nécessaire pour brouiller ce raid n'était pas disponible</PodsScrambledFailDesc>
+  <ScrambleDropPods>Brouiller les capsules de largage</ScrambleDropPods>
+  <ScrambleDropPodsDesc>Empêche les pillards d'atterrir au centre de la carte : une puissante impulsion des PPC raccordés brouille le guidage des capsules de largage en approche</ScrambleDropPodsDesc>
 
   <!--CONSOLE-->
-  <TemperatureTip>Température\n\nUne température élevée peut endommager le noyau et fissurer le carburant. Si les points de vie du noyaux atteignent 0 alors qu’ils atteignent ou dépassent leur température de fonctionnement normale, ils vont exploser.</TemperatureTip>
-  <FuelTip>Carburant\n\nLa quantité totale de carburant dans le noyau. La chaîne de carburant réagit avec le carburant dans les emplacements adjacents, ce qui produit plus de puissance\nLe carburant produira moins d'énergie au fil du temps jusqu'à ce qu'il soit utilisé.</FuelTip>
-  <CoolingTip>Refroidissement\n\nQuantité totale de votre capacité de refroidissement utilisée. Si la jauge devient rouge, ajoutez plus de refroidissement ou réduisez la puissance.</CoolingTip>
-  <TurbineTip>Turbine\n\nQuantité totale de la capacité de votre turbine utilisée. Si la jauge devient rouge, ajoutez plus d'éoliennes ou réduisez la consommation d'énergie \ n \ nLes turbines nécessitent également suffisamment de transformateurs pour distribuer l'alimentation aux réseaux d'alimentation standard</TurbineTip>
-  <PowerTip>Puissance\n\nLa quantité totale d'énergie produite par le réacteur ne compte pas la quantité réellement produite par les turbines et les transformateurs.</PowerTip>
-  <RadiationTip>Radiation\n\nLe noyau émettra des radiations s’il est endommagé, la quantité de radiations augmente avec les dégâts.</RadiationTip>
+  <TemperatureTip>Température\n\nUne température élevée peut endommager le cœur et fissurer le combustible. Si les points de vie du cœur tombent à 0 alors qu'il est à sa température normale de fonctionnement ou au-dessus, il explose</TemperatureTip>
+  <FuelTip>Combustible\n\nLa quantité totale de combustible dans le cœur. Les barres placées côte à côte réagissent en chaîne et produisent plus d'énergie.\nLe combustible produit de moins en moins d'énergie, jusqu'à être usé</FuelTip>
+  <CoolingTip>Refroidissement\n\nLa part utilisée de votre capacité de refroidissement. Si la jauge devient rouge, ajoutez du refroidissement ou réduisez la puissance</CoolingTip>
+  <TurbineTip>Turbine\n\nLa part utilisée de la capacité de vos turbines. Si la jauge devient rouge, ajoutez des turbines ou réduisez la puissance\n\nIl faut aussi assez de transformateurs pour distribuer le courant des turbines aux réseaux électriques ordinaires</TurbineTip>
+  <PowerTip>Puissance\n\nLa puissance totale produite par le réacteur, sans tenir compte de ce que les turbines et les transformateurs fournissent réellement</PowerTip>
+  <RadiationTip>Radiations\n\nUn cœur endommagé émet des radiations, d'autant plus que les dégâts sont importants</RadiationTip>
   <CoreNotBuilt>Non construit</CoreNotBuilt>
-  <Dragtoincreasefluxlevel>Faites glisser pour augmenter le niveau de flux pour produire plus de puissance</Dragtoincreasefluxlevel>
+  <Dragtoincreasefluxlevel>Faites glisser pour augmenter le flux et produire plus d'énergie</Dragtoincreasefluxlevel>
   <MOX>MOX</MOX>
-  <Used>Utilisé</Used>
-  <AbortTest>AVORTER</AbortTest>
+  <Used>Usé</Used>
+  <AbortTest>ANNULER</AbortTest>
   <reactorSCRAM>SCRAM</reactorSCRAM>
-  <reactorSTART>DÉBUT</reactorSTART>
-  <BreederTest>Test du bridage</BreederTest>
-  <InstallAll>Installer tout</InstallAll>
-  <ShutdownCold>Arrêt et froid</ShutdownCold>
+  <reactorSTART>DÉMARRER</reactorSTART>
+  <BreederTest>Test de surgénération</BreederTest>
+  <InstallAll>Tout charger</InstallAll>
+  <ShutdownCold>À l'arrêt et froid</ShutdownCold>
   <StartingUp>Démarrage</StartingUp>
-  <ShuttingDown>Éteindre</ShuttingDown>
-  <RimatomActive>Active</RimatomActive>
-  <ReactorBreakdown>ID: {0}\nStatus: {1}\nPuissance max: {2}W\nRatio de conversion: {3}\n\n{4}</ReactorBreakdown>
-  <SlotBreakdown>Durée de vie estimée: {0}\nPuissance max: {1}W\nPuissance actuel: {2}W\nUtilisation: {3}\nRatio: {4}\nPeut traiter maintenant: {5}</SlotBreakdown>
-  <cycleScreensDesc>Surveiller tous les réacteurs de ce réseau</cycleScreensDesc>
-  <cycleScreens>Surveiller tout</cycleScreens>
-  <AutoScram>Auto Scram</AutoScram>
-  <AutoScramDesc>SCRAM le cœur du réacteur lorsque la température atteint des niveaux dangereux, ou qu'une éruption solaire est détectée</AutoScramDesc>
-  <FlareSCRAMletterText>Une éruption solaire a déclenché un SCRAM du réacteur</FlareSCRAMletterText>
-  <SCRAMletterText>Une température à cœur dangereuse a déclenché un SCRAM du réacteur</SCRAMletterText>
-  <CantUseReactorConsole>Nécessite 8 en intellectuel</CantUseReactorConsole>
+  <ShuttingDown>Arrêt en cours</ShuttingDown>
+  <RimatomActive>Actif</RimatomActive>
+  <ReactorBreakdown>ID : {0}\nÉtat : {1}\nPuissance max. : {2} W\nTaux de conversion : {3}\n\n{4}</ReactorBreakdown>
+  <SlotBreakdown>Durée de vie estimée : {0}\nPuissance max. : {1} W\nPuissance actuelle : {2} W\nVie du combustible : {3}\nPu obtenu : {4}</SlotBreakdown>
+  <cycleScreensDesc>Surveille tous les réacteurs de ce réseau</cycleScreensDesc>
+  <cycleScreens>Tout surveiller</cycleScreens>
+  <AutoScram>SCRAM automatique</AutoScram>
+  <AutoScramDesc>Déclenche l'arrêt d'urgence (SCRAM) du réacteur quand la température devient dangereuse ou qu'une éruption solaire est détectée</AutoScramDesc>
+  <FlareSCRAMletterText>Une éruption solaire a déclenché l'arrêt d'urgence (SCRAM) d'un réacteur</FlareSCRAMletterText>
+  <SCRAMletterText>Une température dangereuse du cœur a déclenché l'arrêt d'urgence (SCRAM) d'un réacteur</SCRAMletterText>
+  <CantUseReactorConsole>Nécessite 8 en intellect</CantUseReactorConsole>
   <!--PROCESSING-->
 
-  <ProcessingProgress>Progrés: {0} {1}</ProcessingProgress>
-  <ContainsFuel>Contient {0} / {1} Combustible nucléaire.</ContainsFuel>
-  <ContainsChemfuel>Contient {0} / {1} Chemfuel.</ContainsChemfuel>
-  <critSpentfuelonly>Combustible épuisé seulement</critSpentfuelonly>
-  <critAnyfuel>Tout carburant</critAnyfuel>
-  <critProg>Progrés: {0}</critProg>
-  <critRemovePlutonium>Traitement terminé, enlever le matériau</critRemovePlutonium>
+  <ProcessingProgress>Progression : {0} {1}</ProcessingProgress>
+  <ContainsFuel>Contient {0} / {1} de combustible nucléaire.</ContainsFuel>
+  <ContainsChemfuel>Contient {0} / {1} de chemfuel.</ContainsChemfuel>
+  <critSpentfuelonly>Combustible usé seulement</critSpentfuelonly>
+  <critAnyfuel>Tout combustible</critAnyfuel>
+  <critProg>Progression : {0}</critProg>
+  <critRemovePlutonium>Extraction terminée, retirez la matière</critRemovePlutonium>
   <critEnouPU>Peut être retraité</critEnouPU>
-  <NoChemfuel>Pas de carburant</NoChemfuel>
+  <NoChemfuel>Pas de chemfuel</NoChemfuel>
 
   <!--ENERGY WEAPONS-->
-  <VeteranBonus>  Bonus: Refroidir -{0}%</VeteranBonus>
+  <VeteranBonus>  Bonus : temps de recharge -{0} %</VeteranBonus>
   <AnUnknownForce>une force inconnue</AnUnknownForce>
   <ATOMattackGround>par voie terrestre</ATOMattackGround>
-  <ATOMattackPods>via des pods</ATOMattackPods>
-  <ATOMdetection>Menace détectée!</ATOMdetection>
-  <ATOMdetectionDesc>Le TACS a détecté une menace potentielle. On estime que {0} attaquera {1} dans environ {2}</ATOMdetectionDesc>
-  <ScadLivesMatter>: {0}</ScadLivesMatter>
+  <ATOMattackPods>en capsules de largage</ATOMattackPods>
+  <ATOMdetection>Menace détectée !</ATOMdetection>
+  <ATOMdetectionDesc>Le TACS a détecté une menace possible : {0} devrait attaquer {1} dans environ {2}</ATOMdetectionDesc>
+  <ScadLivesMatter>État du SCAD : {0}</ScadLivesMatter>
   <Detonating>Détonation...</Detonating>
-  <KillCounter>Morts: {0}</KillCounter>
-  <energyWepLoadedShell>Charger: {0}</energyWepLoadedShell>
-  <MessageRailgunCantTargetMyMap>Impossible de cibler votre propre carte.</MessageRailgunCantTargetMyMap>
-  <needsRadar>Necessite un TACS</needsRadar>
-  <ICBMNeedConsole>Nécessite un colon à la console d'arme SACS</ICBMNeedConsole>
-  <ICBMNeedMissile>Un missile est nécessaire pour le lancement</ICBMNeedMissile>
-  <ICBMAlreadyLaunching>Déjà en cours de lancement</ICBMAlreadyLaunching>
+  <KillCounter>Tués : {0}</KillCounter>
+  <energyWepLoadedShell>Chargé : {0}</energyWepLoadedShell>
+  <MessageRailgunCantTargetMyMap>Impossible de viser votre propre carte.</MessageRailgunCantTargetMyMap>
+  <needsRadar>Nécessite un TACS</needsRadar>
+  <ICBMNeedConsole>Nécessite une console d'armes SACS occupée</ICBMNeedConsole>
+  <ICBMNeedMissile>Il faut un missile pour le lancement</ICBMNeedMissile>
+  <ICBMAlreadyLaunching>Lancement déjà en cours</ICBMAlreadyLaunching>
   <MissileRangeBad>Cible hors de portée</MissileRangeBad>
-  <MissileTargetInvalid>La cible de missile n'est pas valide</MissileTargetInvalid>
-  <EnergyWeaponNeedsMannedConsole>Nécessite une console d'armes habitées</EnergyWeaponNeedsMannedConsole>
-  <EnergyWeaponNeedConsole>Connexion à la console d'armes requise</EnergyWeaponNeedConsole>
-  <MissingPPC>Conteneur de puissance à impulsion manquant</MissingPPC>
-  <PulseSize>Impulsion: {0} Wd / Dommage: {1}</PulseSize>
-  <critCommandFireMission>Mission de feu</critCommandFireMission>
+  <MissileTargetInvalid>Cible du missile non valide</MissileTargetInvalid>
+  <EnergyWeaponNeedsMannedConsole>Nécessite une console d'armes occupée</EnergyWeaponNeedsMannedConsole>
+  <EnergyWeaponNeedConsole>Doit être relié à une console d'armes</EnergyWeaponNeedConsole>
+  <MissingPPC>Condensateur à impulsions (PPC) manquant</MissingPPC>
+  <PulseSize>Impulsion : {0} Wj / Dégâts : {1}</PulseSize>
+  <critCommandFireMission>Mission de tir</critCommandFireMission>
   <critCommandFireMissionDesc>Tir d'artillerie à longue portée</critCommandFireMissionDesc>
   <critCommandLaunchICBM>Lancer ICBM</critCommandLaunchICBM>
   <critCommandLaunchICBMDesc>Lancer l'ICBM sur une cible sur ce Rimworld</critCommandLaunchICBMDesc>
-  <criticbmAttack>La faction ennemie {0} se prépare à lancer une attaque ICBM depuis une base proche, il vous reste {1} jours avant le lancement.</criticbmAttack>
-  <critMagazine>Magasin: {0}</critMagazine>
-  <critNoSabotRounds>Pas de munitions Sabot</critNoSabotRounds>
-  <SiloMissingPart>Requiert une partie: {0}</SiloMissingPart>
+  <criticbmAttack>La faction ennemie {0} se prépare à lancer un missile depuis une base proche. Il vous reste {1} jours avant le lancement.</criticbmAttack>
+  <critMagazine>Magasin : {0}</critMagazine>
+  <critNoSabotRounds>Pas d'obus à sabot</critNoSabotRounds>
+  <SiloMissingPart>Pièce nécessaire : {0}</SiloMissingPart>
   <critBombDet>La bombe a explosé</critBombDet>
-  <critBombDetFac>La bombe a explosé et {0} a été détruite.</critBombDetFac>
-  <SetCamoMode>Choisir le Camouflage</SetCamoMode>
-  <critCountdown>Compte à rebours: {0}</critCountdown>
-  <critArm>Bras</critArm>
-  <MessageRailgunNeedsMap>Carte non générée, envoyer des colons pour repéré les lieux</MessageRailgunNeedsMap>
-  <MessageRailgunTargetInvalid>La cible n'est pas valide</MessageRailgunTargetInvalid>
-  <NextPart>Partie suivante: {0}, {1} Nécessaire</NextPart>
-  <SiloFull>Silo Full</SiloFull>
-  <SiloMagazine>Missiles: {0}/{1}</SiloMagazine>
-  <ICBMReady>ICBM pret</ICBMReady>
-  <TestFireHELSOnOwnShells>Tirer nos propres obus de mortier pour la collecte de données.</TestFireHELSOnOwnShells>
-  <OpenRadar>Ouvrir le suivi de la cible</OpenRadar>
-  <NoSabotToExtract>Aucune munition de sabot à extraire</NoSabotToExtract>
-  <CancelICBMLaunch>Abandonner le lancement</CancelICBMLaunch>
-  <CancelICBMLaunchDesc>Abandonner le lancement</CancelICBMLaunchDesc>
-  <ICBMLaunchCancelled>Lancement ICBM avorté</ICBMLaunchCancelled>
+  <critBombDetFac>La bombe a explosé. Lieu détruit : {0}</critBombDetFac>
+  <SetCamoMode>Choisir le camouflage</SetCamoMode>
+  <critCountdown>Compte à rebours : {0}</critCountdown>
+  <critArm>Armer</critArm>
+  <MessageRailgunNeedsMap>Carte non générée, envoyez d'abord des colons en reconnaissance</MessageRailgunNeedsMap>
+  <MessageRailgunTargetInvalid>Cible non valide</MessageRailgunTargetInvalid>
+  <NextPart>Pièce suivante : {0}, il en faut {1}</NextPart>
+  <SiloFull>Silo plein</SiloFull>
+  <SiloMagazine>Missiles : {0}/{1}</SiloMagazine>
+  <ICBMReady>Missile prêt au lancement</ICBMReady>
+  <TestFireHELSOnOwnShells>Abat nos propres obus de mortier pour recueillir des données.</TestFireHELSOnOwnShells>
+  <OpenRadar>Ouvrir l'écran de suivi des cibles</OpenRadar>
+  <NoSabotToExtract>Aucun obus à sabot à retirer</NoSabotToExtract>
+  <CancelICBMLaunch>Annuler le lancement</CancelICBMLaunch>
+  <CancelICBMLaunchDesc>Annule le lancement</CancelICBMLaunchDesc>
+  <ICBMLaunchCancelled>Lancement du missile annulé</ICBMLaunchCancelled>
 
   <!--REACTOR BUILDINGS-->
-  <ReactorUptime>Uptime: {0}</ReactorUptime>
-  <PuCreated>Pu: {0}</PuCreated>
-  <fuelCracked>Fissuré!</fuelCracked>
+  <ReactorUptime>En marche depuis : {0}</ReactorUptime>
+  <PuCreated>Pu : {0}</PuCreated>
+  <fuelCracked>Fissuré !</fuelCracked>
   <Managefuel>Gérer</Managefuel>
-  <RoofedTower>Tour bloquée par le toit</RoofedTower>
-  <TurbineRPM>RPM: {0} ({1})</TurbineRPM>
-  <TradeShipWait>Le navire commercial Rimatomics est prêt dans {0}</TradeShipWait>
-  <critsetid>Définir l'identifiant</critsetid>
-  <critCoolingCapShare>Part de la capacité de refroidissement: {0} avec {1} Turbines</critCoolingCapShare>
+  <RoofedTower>Tour bloquée par un toit</RoofedTower>
+  <TurbineRPM>Tr/min : {0} ({1})</TurbineRPM>
+  <TradeShipWait>Vaisseau marchand Rimatomics disponible dans {0}</TradeShipWait>
+  <critsetid>Définir l'ID</critsetid>
+  <critCoolingCapShare>Part du refroidissement : {0} pour {1} turbine(s)</critCoolingCapShare>
 
-  <ControlRod>Barres de commande</ControlRod>
-  <crackedRemoveNow>\nFISSURÉ! Retirer maintenant</crackedRemoveNow>
-  <critCoreTemp>Température du Coeur: {0}C</critCoreTemp>
-  <critCoreEnergy>Énergie: {0}kW</critCoreEnergy>
-  <critCoreCooling>Refroidissement: {0}</critCoreCooling>
-  <critCoreFlux>Flux de neutrons: {0}</critCoreFlux>
-  <critscramDesc>Ramène la température et le flux neutronique aux valeurs de base, mais laisse le noyau annulé</critscramDesc>
-  <critStartup>Commencez</critStartup>
-  <critShutdown>Fermer</critShutdown>
-  <critStartupDesc>Démarre le noyau, permettant aux températures et aux niveaux de flux d'augmenter</critStartupDesc>
-  <critShutdownDesc>Ferme le noyau, le laissant alimenté mais froid, pour le ravitaillement en carburant et les réparations.</critShutdownDesc>
+  <ControlRod>Barres de contrôle</ControlRod>
+  <crackedRemoveNow>\nFISSURÉ ! À retirer d'urgence</crackedRemoveNow>
+  <critCoreTemp>Temp. du cœur : {0} °C</critCoreTemp>
+  <critCoreEnergy>Énergie : {0} kW</critCoreEnergy>
+  <critCoreCooling>Refroidissement : {0}</critCoreCooling>
+  <critCoreFlux>Flux de neutrons : {0}</critCoreFlux>
+  <critscramDesc>Ramène la température et le flux de neutrons à leur niveau de base, mais laisse le cœur allumé</critscramDesc>
+  <critStartup>Démarrer</critStartup>
+  <critShutdown>Arrêter</critShutdown>
+  <critStartupDesc>Démarre le cœur : la température et le flux peuvent monter</critStartupDesc>
+  <critShutdownDesc>Arrête le cœur, qui reste alimenté mais froid, pour le rechargement et les réparations.</critShutdownDesc>
   <critManageReactor>Gérer le réacteur</critManageReactor>
   <critreactorcritical>Réacteur critique</critreactorcritical>
   <critreactorleaking>Fuite du réacteur</critreactorleaking>
-  <critreactionstable>Reacteur stable</critreactionstable>
-  <critStorageCapacity>Capacité de stockage: {0} / {1}</critStorageCapacity>
-  <critGenerated>Généré: {0} W</critGenerated>
-  <critConsumed>Consommé: {0} W</critConsumed>
-  <critPnetPct>Charge du Powernet: {0}</critPnetPct>
-  <critPowerGeneration>La production d'énergie: {0} W</critPowerGeneration>
-  <critValveOpen>Valve: Ouvert</critValveOpen>
-  <critValveClosed>Valve: Fermé</critValveClosed>
-  <critOpenValve>Ouvrir la valve</critOpenValve>
-  <critCloseValve>Fermer la Valve</critCloseValve>
-  <critToggleValve>Modifier la valve</critToggleValve>
-  <critTempBoost>Boost de température</critTempBoost>
-  <critTemp>Température</critTemp>
+  <critreactionstable>Réacteur stable</critreactionstable>
+  <critStorageCapacity>Capacité de stockage : {0} / {1}</critStorageCapacity>
+  <critGenerated>Production : {0} W</critGenerated>
+  <critConsumed>Consommation : {0} W</critConsumed>
+  <critPnetPct>Charge du réseau : {0}</critPnetPct>
+  <critPowerGeneration>Production d'électricité : {0} W</critPowerGeneration>
+  <critValveOpen>Vanne : ouverte</critValveOpen>
+  <critValveClosed>Vanne : fermée</critValveClosed>
+  <critOpenValve>Ouvrir la vanne</critOpenValve>
+  <critCloseValve>Fermer la vanne</critCloseValve>
+  <critToggleValve>Actionne la vanne</critToggleValve>
+  <critTempBoost>Hausse de température</critTempBoost>
+  <critTemp>Temp.</critTemp>
   <critCooling>Refroidissement</critCooling>
   <critTurbine>Turbine</critTurbine>
-  <critControlRod>Barres de commande</critControlRod>
-  <critTargetRod>Tiges de contrôle pour</critTargetRod>
-  <critFuelRemaining2>Carburant restant: {0}</critFuelRemaining2>
+  <critControlRod>Barres de contrôle</critControlRod>
+  <critTargetRod>Barres de contrôle à</critTargetRod>
+  <critFuelRemaining2>Combustible restant : {0}</critFuelRemaining2>
   <RimatomEmpty>Vide</RimatomEmpty>
-  <RimatomActivated>Activer</RimatomActivated>
+  <RimatomActivated>Activé</RimatomActivated>
   <RimatomCracked>Fissuré</RimatomCracked>
-  <RimatomSpent>Dépensé</RimatomSpent>
-  <RimatomNew>Nouveau</RimatomNew>
+  <RimatomSpent>Usé</RimatomSpent>
+  <RimatomNew>Neuf</RimatomNew>
   <RimatomRemove>Retirer</RimatomRemove>
-  <RimatomStore>Magasin</RimatomStore>
+  <RimatomStore>Stocker</RimatomStore>
   <UnsafeFacility>Installation dangereuse</UnsafeFacility>
-  <FacilityNoPower>Pas d'énergie</FacilityNoPower>
-  <NoActiveBenchWithProject>Pas de banc actif avec le projet requis</NoActiveBenchWithProject>
-  <NoStandableCell>Aucune cellule fixe adjacente</NoStandableCell>
+  <FacilityNoPower>Pas d'alimentation</FacilityNoPower>
+  <NoActiveBenchWithProject>Aucun poste actif avec le projet nécessaire</NoActiveBenchWithProject>
+  <NoStandableCell>Aucune case voisine accessible</NoStandableCell>
 
-  <critPlaceOnCore>Doit être placé sur un noyau fondu de type correct</critPlaceOnCore>
-  <NeedsRiver>Doit être placé au bord d'une rivière, d'un lac ou d'un océan</NeedsRiver>
-  <critMoreWater>Nécessite une plus grande étendue d'eau</critMoreWater>
-  <critActiveCore>Le noyau est toujours actif</critActiveCore>
-  <critCrackedcore>Le noyau est fissuré</critCrackedcore>
-  <critNoSlotDes>Pas de créneaux désignés</critNoSlotDes>
-  <critnoFuelRods>Aucun assemblage de carburant disponible</critnoFuelRods>
-  <critNoSpace>Pas d'espace</critNoSpace>
-  <critSpentOnly>Réglé pour le combustible usé seulement, aucun disponible</critSpentOnly>
-  <critNoPool>Pas de piscine de stockage disponible</critNoPool>
+  <critPlaceOnCore>À placer sur un cœur en fusion du même type</critPlaceOnCore>
+  <NeedsRiver>À placer au bord d'une rivière, d'un lac ou d'un océan</NeedsRiver>
+  <critMoreWater>Nécessite un plan d'eau plus grand</critMoreWater>
+  <critActiveCore>Le cœur est encore actif</critActiveCore>
+  <critCrackedcore>Le cœur est fissuré</critCrackedcore>
+  <critNoSlotDes>Aucun emplacement désigné</critNoSlotDes>
+  <critnoFuelRods>Aucun assemblage de combustible disponible</critnoFuelRods>
+  <critNoSpace>Pas de place</critNoSpace>
+  <critSpentOnly>Réglé sur le combustible usé seulement, mais il n'y en a pas</critSpentOnly>
+  <critNoPool>Aucune piscine de stockage disponible</critNoPool>
 
-  <critCoreIntegrityDesc>L'intégrité de ce noyau est si basse qu'elle peut se fissurer.</critCoreIntegrityDesc>
+  <critCoreIntegrityDesc>L'intégrité de ce cœur est si faible qu'il risque de se fissurer.</critCoreIntegrityDesc>
 
 
-  <TradeShipPrice>Envoyer un bateau de commerce ({0} argent)</TradeShipPrice>
-  <TradeShipPriceNeed>Avoir besoin {0} argent pour envoyer le navire de commerce</TradeShipPriceNeed>
-  <TradeShipCooldown>Temps de recharge des navires de commerce: {0}</TradeShipCooldown>
-  <TradeShipArrival>Arrivée du navire de commerce: {0}</TradeShipArrival>
+  <TradeShipPrice>Demander un vaisseau marchand ({0} argent)</TradeShipPrice>
+  <TradeShipPriceNeed>Il faut {0} argent pour demander un vaisseau marchand</TradeShipPriceNeed>
+  <TradeShipCooldown>Prochain vaisseau marchand possible dans : {0}</TradeShipCooldown>
+  <TradeShipArrival>Arrivée du vaisseau marchand : {0}</TradeShipArrival>
 
-  <TradeShipReq>Un navire de commerce Rimatomics a été envoyé sur votre planète.\n\nIl lui faudra 2 jours pour arriver.</TradeShipReq>
+  <TradeShipReq>Un vaisseau marchand Rimatomics est en route vers votre planète.\n\nIl arrivera dans 2 jours.</TradeShipReq>
 
-  <LowerPowerLimit>Limite de puissance inférieure</LowerPowerLimit>
+  <LowerPowerLimit>Baisser la limite de puissance</LowerPowerLimit>
   <RaisePowerLimit>Augmenter la limite de puissance</RaisePowerLimit>
-  <PowerLimitDesc>Modifier la limite de puissance de ce transformateur, utilisé pour modifier la répartition de l'alimentation sur plusieurs réseaux électriques\n\nHold Shift pour un contrôle plus fin</PowerLimitDesc>
-  <TrannyLimit>Limite de puissance: {0}kW</TrannyLimit>
-  <TurbinePower>Puissance de la turbine: {0}kW</TurbinePower>
+  <PowerLimitDesc>Modifie la limite de puissance de ce transformateur, pour répartir l'énergie entre plusieurs réseaux électriques\n\nMaintenez Maj pour un réglage plus fin</PowerLimitDesc>
+  <TrannyLimit>Limite de puissance : {0} kW</TrannyLimit>
+  <TurbinePower>Puissance des turbines : {0} kW</TurbinePower>
 
 
   <!--RESEARCH-->
   <NonBlueprintUpgrade></NonBlueprintUpgrade>
-  <BlueprintUpgradeDesc>Il s'agit d'une mise à niveau du plan directeur. Les nouvelles constructions intègreront cette mise à niveau en standard. Les bâtiments existants devront être mis à niveau manuellement à l'aide du module spécialement conçu.</BlueprintUpgradeDesc>
-  <RimatomFree>Libre</RimatomFree>
-  <RimatomPurchase>achat</RimatomPurchase>
+  <BlueprintUpgradeDesc>Cette amélioration porte sur les plans : les nouvelles constructions l'intégreront d'office, mais les bâtiments existants devront être améliorés manuellement avec le module fabriqué</BlueprintUpgradeDesc>
+  <RimatomFree>Gratuit</RimatomFree>
+  <RimatomPurchase>Acheter</RimatomPurchase>
   <RimatomPrice>Prix</RimatomPrice>
-  <RimatomUnlocks>Déverrouille la recherche</RimatomUnlocks>
-  <openResearchPanel>Panel de recherche ouvert</openResearchPanel>
+  <RimatomUnlocks>Débloque</RimatomUnlocks>
+  <openResearchPanel>Ouvrir le panneau de recherche</openResearchPanel>
   <ResearchProg>{0}/{1}</ResearchProg>
-  <ResearchPriceNeed>A besoin {0} Argent près d'un phare commercial</ResearchPriceNeed>
+  <ResearchPriceNeed>Il faut {0} argent près d'une balise orbitale</ResearchPriceNeed>
   <RimUnlocked>Sonde détectée.</RimUnlocked>
   <RimatomicsResearchAlert>Recherche Rimatomics</RimatomicsResearchAlert>
-  <RimatomicResearchAlertMess>Projet: {0}\nÉtape: {1}\nTâche: {2}</RimatomicResearchAlertMess>
+  <RimatomicResearchAlertMess>Projet : {0}\nÉtape : {1}\nTâche : {2}</RimatomicResearchAlertMess>
   <thingsUnlocked>Débloqué - </thingsUnlocked>
   <RimatomStepComplete>Étape terminée</RimatomStepComplete>
-  <RequiresFac> A besoin: </RequiresFac>
-  <StepInspect>Étape: {0}</StepInspect>
+  <RequiresFac> Nécessite : </RequiresFac>
+  <StepInspect>Étape : {0}</StepInspect>
   <ResearchComplete>Recherche terminée</ResearchComplete>
-  <StillTestingDef>Toujours tester le prototype</StillTestingDef>
+  <StillTestingDef>Prototype encore en test</StillTestingDef>
   <TabResearch>Recherche</TabResearch>
-  <CurProj>Projet: {0}</CurProj>
-  <CurStep>Étape: {0}</CurStep>
+  <CurProj>Projet : {0}</CurProj>
+  <CurStep>Étape : {0}</CurStep>
   <SkillLevel>{0} Niveau requis {1} {2}</SkillLevel>
 
 
   <DesignatorRemoveRimatomicsPipes>Déconstruire les tuyaux</DesignatorRemoveRimatomicsPipes>
-  <DesignatorRemoveRimatomicsPipesDesc>Désigner des tuyaux pour la déconstruction</DesignatorRemoveRimatomicsPipesDesc>
+  <DesignatorRemoveRimatomicsPipesDesc>Désigne des tuyaux à déconstruire</DesignatorRemoveRimatomicsPipesDesc>
 
-  <Alert_ResearchFacility>Centre de recherche manquant</Alert_ResearchFacility>
-  <RequiresFacility>{0} requis pour l'étape en cours</RequiresFacility>
+  <Alert_ResearchFacility>Installation de recherche manquante</Alert_ResearchFacility>
+  <RequiresFacility>Nécessaire pour l'étape en cours : {0}</RequiresFacility>
 
   <DesignatorRemoveColdWater>Retirer l'eau froide</DesignatorRemoveColdWater>
-  <DesignatorRemoveColdWaterDesc>Retirer les conduites d'eau froide</DesignatorRemoveColdWaterDesc>
+  <DesignatorRemoveColdWaterDesc>Retire les tuyaux d'eau froide</DesignatorRemoveColdWaterDesc>
 
-  <DesignatorRemoveCooling>Supprimer le refroidissement</DesignatorRemoveCooling>
-  <DesignatorRemoveCoolingDesc>Supprime les tuyaux de refroidissement</DesignatorRemoveCoolingDesc>
+  <DesignatorRemoveCooling>Retirer le refroidissement</DesignatorRemoveCooling>
+  <DesignatorRemoveCoolingDesc>Retire les tuyaux de refroidissement</DesignatorRemoveCoolingDesc>
 
-  <DesignatorRemoveHighVoltage>Supprimer la haute tension</DesignatorRemoveHighVoltage>
-  <DesignatorRemoveHighVoltageDesc>Supprime la haute tension</DesignatorRemoveHighVoltageDesc>
+  <DesignatorRemoveHighVoltage>Retirer la haute tension</DesignatorRemoveHighVoltage>
+  <DesignatorRemoveHighVoltageDesc>Retire les câbles haute tension</DesignatorRemoveHighVoltageDesc>
 
-  <DesignatorRemoveLoom>Retirer les câbles</DesignatorRemoveLoom>
-  <DesignatorRemoveLoomDesc>Retire les câbles</DesignatorRemoveLoomDesc>
+  <DesignatorRemoveLoom>Retirer le câblage</DesignatorRemoveLoom>
+  <DesignatorRemoveLoomDesc>Retire le câblage de console</DesignatorRemoveLoomDesc>
 
   <DesignatorRemoveSteam>Retirer la vapeur</DesignatorRemoveSteam>
-  <DesignatorRemoveSteamDesc>Retire la vapeur</DesignatorRemoveSteamDesc>
+  <DesignatorRemoveSteamDesc>Retire les tuyaux de vapeur</DesignatorRemoveSteamDesc>
 
-  <coreUpgradeFail>Impossible de mettre à niveau tant que le noyau est actif</coreUpgradeFail>
-  <powerUpgradeFail>Le bâtiment doit être mis hors tension avant la mise à niveau</powerUpgradeFail>
+  <coreUpgradeFail>Impossible d'améliorer un cœur actif</coreUpgradeFail>
+  <powerUpgradeFail>Le bâtiment doit être éteint avant d'être amélioré</powerUpgradeFail>
 
-  <RimatomicResearchCompleteDialog>{0} - achevé\n\n{1}</RimatomicResearchCompleteDialog>
+  <RimatomicResearchCompleteDialog>{0} : terminé\n\n{1}</RimatomicResearchCompleteDialog>
 
-  <rimatomicsProto>Prototype</rimatomicsProto>
+  <rimatomicsProto> (prototype)</rimatomicsProto>
 
-  <StartProject>Démarrer le projet</StartProject>
-  <ProjectInitiated>Projet initié</ProjectInitiated>
+  <StartProject>Lancer le projet</StartProject>
+  <ProjectInitiated>Projet lancé</ProjectInitiated>
   <StopProject>Arrêter le projet</StopProject>
-  <ProjectTerminated>Projet terminé</ProjectTerminated>
-  <NoBenchAvailable>Pas de banc de recherche Rimatomics disponible</NoBenchAvailable>
-  <ResearchPurchased>Recherche achetée!</ResearchPurchased>
+  <ProjectTerminated>Projet arrêté</ProjectTerminated>
+  <NoBenchAvailable>Aucun poste de recherche Rimatomics disponible</NoBenchAvailable>
+  <ResearchPurchased>Recherche achetée !</ResearchPurchased>
 
+  <nuclearFuelAllowNew>Autoriser le combustible neuf</nuclearFuelAllowNew>
+  <nuclearFuelAllowUsed>Autoriser le combustible usé</nuclearFuelAllowUsed>
+  <Weaponrankicons>Icônes de grade des armes</Weaponrankicons>
+  <WeaponrankiconsDesc>Affiche une petite icône de grade sur les armes à énergie vétéranes en vue rapprochée</WeaponrankiconsDesc>
+  <Showresearchbutton>Afficher le bouton de recherche</Showresearchbutton>
+  <ShowresearchbuttonDesc>Ajoute un bouton de recherche Rimatomics aux onglets principaux. Sinon, la recherche s'ouvre depuis l'onglet du poste de recherche</ShowresearchbuttonDesc>
+  <Mannedreactorconsole>Console de réacteur occupée</Mannedreactorconsole>
+  <MannedreactorconsoleDesc>Un colon doit occuper la console de réacteur pour ouvrir la fenêtre de contrôle. Sinon, elle s'ouvre avec un bouton</MannedreactorconsoleDesc>
+  <ThreatDetectionToggle>Détection des menaces</ThreatDetectionToggle>
+  <ThreatDetectionToggleDesc>Active ou désactive la détection des menaces</ThreatDetectionToggleDesc>
+  <AutothrotIDCount>Plusieurs cœurs ont l'ID {0} : chaque cœur doit avoir un ID unique pour activer la régulation automatique</AutothrotIDCount>
+  <AutothrotOn>Régulation automatique activée pour {0}</AutothrotOn>
+  <AutothrotOff>Régulation automatique désactivée pour {0}</AutothrotOff>
+  <AutothrotRange>Le surplus du réseau électrique doit être compris entre -5000 W et +5000 W pour activer la régulation automatique</AutothrotRange>
+  <AutothrotTip>Activer la régulation automatique\n\nAjuste le flux selon la charge du réseau électrique. Pour l'activer, le surplus du réseau raccordé à cette console doit être compris entre -5000 W et +5000 W</AutothrotTip>
+  <CoreIdMismatch>Les ID du réacteur et de la console ne correspondent pas : chaque cœur a besoin de sa propre console, avec un ID unique, pour la régulation automatique</CoreIdMismatch>
+  <FuelLifeRange>Durée de vie du combustible : {0}</FuelLifeRange>
+  <PoolLoading>Chargement</PoolLoading>
+  <PoolUnloading>Déchargement</PoolUnloading>
+  <Designateremoveallspent>Retirer tout le combustible usé</Designateremoveallspent>
+  <Designateremoveall>Retirer tout le combustible</Designateremoveall>
+  <Designateremoveallprocessable>Retirer tout le combustible retraitable</Designateremoveallprocessable>
+  <Designateinstallall>Charger tous les emplacements</Designateinstallall>
+  <Clearalldesignations>Effacer toutes les désignations</Clearalldesignations>
+  <MissingPESUpgrades>Si Preemptive Strike est actif, sa recherche sur la détection des objets aériens doit être terminée pour que l'ATOM détecte les capsules de largage en approche. Les brouilleurs fonctionnent quand même normalement.</MissingPESUpgrades>
+  <ReactorAlert>Alerte réacteur !</ReactorAlert>
+  <ShortRangeStratLaunch>Lancement tactique</ShortRangeStratLaunch>
+  <ShortRangeStratLaunchDesc>Lance un missile sur cette carte</ShortRangeStratLaunchDesc>
+  <LongRangeStratLaunch>Lancement stratégique</LongRangeStratLaunch>
+  <LongRangeStratLaunchDesc>Lance un missile sur une cible, n'importe où sur la planète</LongRangeStratLaunchDesc>
+  <HighYieldWarhead>Forte puissance</HighYieldWarhead>
+  <HighYieldWarheadDesc>Les ogives lancées depuis ce silo provoquent une énorme explosion, qui détruit tout ce qui n'est pas à l'abri dans un bunker creusé dans la montagne</HighYieldWarheadDesc>
+  <LowYieldWarhead>Faible puissance</LowYieldWarhead>
+  <LowYieldWarheadDesc>Lance des ogives de faible puissance, pour une petite explosion tactique</LowYieldWarheadDesc>
+  <RimatomicsValveLabel>Actionner la vanne</RimatomicsValveLabel>
+  <RimatomicsValveLabelDesc>Ouvre ou ferme la vanne</RimatomicsValveLabelDesc>
+  <FlareScram>SCRAM sur éruption</FlareScram>
+  <FlareScramDesc>Déclenche l'arrêt d'urgence (SCRAM) du réacteur pendant les éruptions solaires</FlareScramDesc>
+  <TargetAllShells>Viser tous les obus</TargetAllShells>
+  <TargetEnemyShells>Viser les obus ennemis</TargetEnemyShells>
+  <ThreatDetection>Détection des menaces</ThreatDetection>
+  <NextResearchStep>Étape suivante :</NextResearchStep>
+  <Rimatomics.LowCoolingCapacityDesc>Un système de refroidissement du réacteur fonctionne à capacité réduite.\n\nLes tours ne doivent pas être sous un toit et les refroidisseurs à eau ont besoin d'assez d'eau en surface. Si vous utilisez la liaison avec Bad Hygiene, vérifiez que les tours de refroidissement sont remplies d'eau.</Rimatomics.LowCoolingCapacityDesc>
+  <Rimatomics.LowCoolingCapacity>Refroidissement du réacteur faible</Rimatomics.LowCoolingCapacity>
+  <BreederHotLoading>Chargement à chaud</BreederHotLoading>
+  <BreederHotLoadingDesc>Permet de changer le combustible pendant que le cœur fonctionne</BreederHotLoadingDesc>
+  <RimatomLife>Vie</RimatomLife>
+  <Rimatomics.MissingFacility>Installation manquante</Rimatomics.MissingFacility>
 </LanguageData>

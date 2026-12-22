@@ -1,28 +1,37 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-<EnergyWeapons.ProjTypeLabel>Centre de recherche</EnergyWeapons.ProjTypeLabel>
-<EnergyWeapons.ResearchDesc>Rimatomics définit l’avenir des systèmes d’armes à haute énergie. Bénéficiez d’un avantage dominant sur le champ de bataille avec nos indicateurs de cible éprouvés au combat et nos armes à énergie de la prochaine génération offrant une conception modulaire et évolutive, avec une couverture à 360 degrés qui identifie, suit et protège des ennemis, des missiles et des mortiers. et et objectifs à long terme</EnergyWeapons.ResearchDesc>
-<EnergyWeapons.ResearchDescDisc>Toute la technologie nécessaire à l'utilisation des armes à énergie Rimatomics est disponible et des systèmes d'armes sont désormais disponibles à la vente sur le banc de recherche.</EnergyWeapons.ResearchDescDisc>
-<EnergyWeapons.ResearchLabel>Armes énergétiques</EnergyWeapons.ResearchLabel>
+<EnergyWeapons.ProjTypeLabel>Installation de recherche</EnergyWeapons.ProjTypeLabel>
+<EnergyWeapons.ResearchDesc>Rimatomics définit l'avenir des systèmes d'armes à haute énergie. Prenez l'avantage sur le champ de bataille avec nos désignateurs de cibles éprouvés au combat et nos armes à énergie de nouvelle génération : modulaires et évolutives, elles couvrent 360 degrés pour identifier, suivre et repousser les troupes ennemies, les missiles, les obus de mortier et les cibles éloignées.</EnergyWeapons.ResearchDesc>
+<EnergyWeapons.ResearchDescDisc>Toute la technologie nécessaire aux armes à énergie Rimatomics est disponible, et les systèmes d'armes sont maintenant en vente au poste de recherche.</EnergyWeapons.ResearchDescDisc>
+<EnergyWeapons.ResearchLabel>Armes à énergie</EnergyWeapons.ResearchLabel>
 
 <ADS.ProjTypeLabel>Arme à énergie</ADS.ProjTypeLabel>
-<ADS.ResearchDescDisc>Vous n'êtes plus limité à la construction d'un ADS et les prototypes existants sont maintenant prêts au combat.</ADS.ResearchDescDisc>
+<ADS.ResearchDescDisc>Vous n'êtes plus limité à un seul ADS et les prototypes existants sont maintenant prêts au combat.</ADS.ResearchDescDisc>
 
 <TeslaCoil.ProjTypeLabel>Arme à énergie</TeslaCoil.ProjTypeLabel>
-<TeslaCoil.ResearchDescDisc>Vous n'êtes plus limité à la construction d'une bobine de 1 Tesla et les prototypes existants sont maintenant prêts au combat.</TeslaCoil.ResearchDescDisc>
-<TeslaCoil.ResearchLabel>Bobine de Tesla</TeslaCoil.ResearchLabel>
+<TeslaCoil.ResearchDescDisc>Vous n'êtes plus limité à une seule bobine Tesla et les prototypes existants sont maintenant prêts au combat.</TeslaCoil.ResearchDescDisc>
+<TeslaCoil.ResearchLabel>Bobine Tesla</TeslaCoil.ResearchLabel>
 
 <HEL.ProjTypeLabel>Arme à énergie</HEL.ProjTypeLabel>
-<HEL.ResearchDescDisc>Vous n'êtes plus limité à la construction de 1 HEL et les prototypes existants sont maintenant prêts au combat.</HEL.ResearchDescDisc>
+<HEL.ResearchDescDisc>Vous n'êtes plus limité à un seul HEL et les prototypes existants sont maintenant prêts au combat.</HEL.ResearchDescDisc>
 
 <Railgun.ProjTypeLabel>Arme à énergie</Railgun.ProjTypeLabel>
-<Railgun.ResearchDescDisc>Vous n'êtes plus limité à la construction d'un Punisher et les prototypes existants sont prêts pour le combat.</Railgun.ResearchDescDisc>
+<Railgun.ResearchDescDisc>Vous n'êtes plus limité à un seul Punisher et les prototypes existants sont maintenant prêts au combat.</Railgun.ResearchDescDisc>
 
 <Obelisk.ProjTypeLabel>Arme à énergie</Obelisk.ProjTypeLabel>
-<Obelisk.ResearchDescDisc>Vous n'êtes plus limité à la construction d'un obélisque et les prototypes existants sont prêts au combat.</Obelisk.ResearchDescDisc>
+<Obelisk.ResearchDescDisc>Vous n'êtes plus limité à un seul obélisque et les prototypes existants sont maintenant prêts au combat.</Obelisk.ResearchDescDisc>
 
 <Marauder.ProjTypeLabel>Arme à énergie</Marauder.ProjTypeLabel>
-<Marauder.ResearchDescDisc>You are no longer limited to building 1 Marauder and existing prototypes are now combat ready</Marauder.ResearchDescDisc>
+<Marauder.ResearchDescDisc>Vous n'êtes plus limité à un seul Marauder et les prototypes existants sont maintenant prêts au combat.</Marauder.ResearchDescDisc>
 
+  <ADS.ResearchLabel>ADS</ADS.ResearchLabel>
+  <HEL.ResearchLabel>HEL</HEL.ResearchLabel>
+  <Railgun.ResearchLabel>Punisher</Railgun.ResearchLabel>
+  <Obelisk.ResearchLabel>Obélisque</Obelisk.ResearchLabel>
+  <Marauder.ResearchLabel>Marauder</Marauder.ResearchLabel>
+  <EnergyShields.ResearchLabel>Boucliers énergétiques</EnergyShields.ResearchLabel>
+  <EnergyShields.ProjTypeLabel>Installation de recherche</EnergyShields.ProjTypeLabel>
+  <EnergyShields.ResearchDesc>Des boucliers énergétiques qui combinent lasers, micro-ondes et arcs électriques pour créer des champs de plasma capables d'intercepter les projectiles physiques ou énergétiques. Un capteur détecte l'événement à l'origine d'une onde de choc, détermine sa direction et sa distance par rapport à la cible défendue, puis calcule un plan de tir. L'appareil atténue ensuite l'onde de choc par réflexion, réfraction, dispersion, absorption et transfert de quantité de mouvement.</EnergyShields.ResearchDesc>
+  <EnergyShields.ResearchDescDisc>Toute la technologie nécessaire aux boucliers énergétiques Rimatomics est disponible, et les systèmes de bouclier peuvent maintenant être construits.</EnergyShields.ResearchDescDisc>
 </LanguageData>

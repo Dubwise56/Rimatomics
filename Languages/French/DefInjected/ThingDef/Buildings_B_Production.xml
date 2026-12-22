@@ -1,20 +1,20 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <NuclearResearchBench.label>Banc de recherche Rimatomics</NuclearResearchBench.label>
-  <NuclearResearchBench.description>Contient des projets de recherche Rimatomics. Nécessite de la puissance.</NuclearResearchBench.description>
+  <NuclearResearchBench.label>poste de recherche Rimatomics</NuclearResearchBench.label>
+  <NuclearResearchBench.description>Contient les projets de recherche de Rimatomics. Nécessite de l'électricité.</NuclearResearchBench.description>
   
-  <TableRimatomicsMachining.label>Table d'usinage Rimatomics</TableRimatomicsMachining.label>
-  <TableRimatomicsMachining.description>Un poste de travail pour l'assemblage des technologies Rimatomics</TableRimatomicsMachining.description>
+  <TableRimatomicsMachining.label>établi d'assemblage Rimatomics</TableRimatomicsMachining.label>
+  <TableRimatomicsMachining.description>Un poste de travail pour assembler les technologies de Rimatomics.</TableRimatomicsMachining.description>
   
-  <ResearchReactor.label>Réacteur de recherche</ResearchReactor.label>
-  <ResearchReactor.description>Réacteur de recherche.</ResearchReactor.description>
+  <ResearchReactor.label>réacteur de recherche</ResearchReactor.label>
+  <ResearchReactor.description>Un réacteur de recherche.</ResearchReactor.description>
   
-  <WeaponsBench.label>Banc de recherche sur les armes</WeaponsBench.label>
-  <WeaponsBench.description>Banc de recherche sur les armes.</WeaponsBench.description>
+  <WeaponsBench.label>poste de recherche en armement</WeaponsBench.label>
+  <WeaponsBench.description>Un poste de recherche en armement.</WeaponsBench.description>
   
-  <PlutoniumProcessor.label>Processeur de plutonium</PlutoniumProcessor.label>
-  <PlutoniumProcessor.description>Machine utilisant des produits chimiques pour séparer le plutonium fissile du combustible nucléaire irradié.</PlutoniumProcessor.description>
+  <PlutoniumProcessor.label>extracteur de plutonium</PlutoniumProcessor.label>
+  <PlutoniumProcessor.description>Une machine qui sépare, à l'aide de produits chimiques, le plutonium fissile du combustible nucléaire usé.</PlutoniumProcessor.description>
   
 
 </LanguageData>

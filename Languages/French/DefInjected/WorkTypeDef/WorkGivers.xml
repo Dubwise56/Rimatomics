@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NuclearWork.labelShort>nucléaire</NuclearWork.labelShort>
+  <NuclearWork.pawnLabel>Technicien nucléaire</NuclearWork.pawnLabel>
+  <NuclearWork.gerundLabel>manutention nucléaire</NuclearWork.gerundLabel>
+  <NuclearWork.description>Déplacer et charger les matières radioactives.</NuclearWork.description>
+  <NuclearWork.verb>Manipuler</NuclearWork.verb>
+</LanguageData>
