@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  
+  <!--Radiation detectors-->
+  
+  <Geigercounter1.label>Radyasyon dedektörünü araştır</Geigercounter1.label>
+
+	<Geigercounter1.description>Yetenekli bir araştırmacı tasarımları incelemeli ve radyasyon dedektörlerinin nasıl çalıştığını öğrenmelidir.</Geigercounter1.description>
+
+	<Geigercounter2.label>Bileşenleri incele</Geigercounter2.label>
+
+	<Geigercounter2.description>Yetenekli bir zanaatkâr, mevcut malzeme ve aletleri kullanarak tüm kolonistler için radyasyon dedektörlerinin nasıl üretilip tamir edileceğini çözmelidir.</Geigercounter2.description>
+  
+  <!--Radiation suits-->
+ 
+  <RadiationSuits1.label>Radyasyon kıyafetlerini araştır</RadiationSuits1.label>
+
+	<RadiationSuits1.description>Kendi kıyafetlerimizi üretebilmeden önce yetenekli bir araştırmacı tasarımları incelemeli ve radyasyon kıyafetlerinin nasıl çalıştığını öğrenmelidir.</RadiationSuits1.description>
+
+	<RadiationSuits2.label>Bileşenleri incele</RadiationSuits2.label>
+
+	<RadiationSuits2.description>Yetenekli bir zanaatkâr, mevcut malzeme ve aletlerle radyasyon kıyafeti üretmek için planlar hazırlamalıdır.</RadiationSuits2.description>
+
+  <!--Nuclear research-->
+
+  	<NuclearResearch1.label>Nükleer reaktör teknolojisini araştır</NuclearResearch1.label>
+
+	<NuclearResearch1.description>Kendi reaktörümüzü inşa edebilmeden önce yetenekli bir araştırmacı tasarımları incelemeli ve nükleer reaktörlerin nasıl çalıştığını öğrenmelidir.</NuclearResearch1.description>
+
+	<NuclearResearchConstruct.label>Eğitim reaktörü inşa et</NuclearResearchConstruct.label>
+
+	<NuclearResearchConstruct.description>Bir eğitim reaktörü inşa et. Kolonistlerin deneyler için buna erişmesi gerekecek. Güvenli ve yanmaz bir laboratuvara inşa edilmesi önerilir.</NuclearResearchConstruct.description>
+
+	<NuclearResearchPractical.label>Araştırma ve eğitim</NuclearResearchPractical.label>
+
+	<NuclearResearchPractical.description>Reaktör kontrol yazılımını kur ve reaktörün kapasitesini test edecek tatbikatları gerçekleştir.</NuclearResearchPractical.description>
+    
+  <!--Nuclear reactor-->
+  
+  	<NuclearReactorResearchPhase.label>Nükleer reaktörleri araştır</NuclearReactorResearchPhase.label>
+
+	<NuclearReactorResearchPhase.description>Yetenekli bir araştırmacı Rimatomics nükleer reaktör tasarımlarını incelemeli ve ilk reaktörümüzün inşasına hazırlanmalıdır.</NuclearReactorResearchPhase.description>
+
+	<NuclearReactorExperiments.label>Eğitim reaktöründe deney yap, çok riskli.</NuclearReactorExperiments.label>
+
+	<NuclearReactorExperiments.description>Yetenekli bir araştırmacı eğitim reaktörü üzerinde deneyler yapmalıdır. Bu adım felaket boyutunda arıza riski taşır.</NuclearReactorExperiments.description>
+
+	<BuildReactorCore.label>Reaktör inşa et</BuildReactorCore.label>
+
+	<BuildReactorCore.description>Bir nükleer reaktör inşa et. Tamamlandıktan sonra üzerinde ek çalışmalar gerekeceğini unutma. Yakıt taşırken kolonistleri korumak için yalıtımlı bir odaya inşa edilmesi önerilir. Duvarın kalınlığı ve kullanılan malzemenin canı, ne kadar radyasyon emeceğini belirler. Radyasyon hasarı mesafeyle azaldığı için reaktörün etrafında biraz boşluk bırakmanı da öneririz.</BuildReactorCore.description>
+
+	<BuildReactorTurbine.label>Türbin jeneratörü inşa et</BuildReactorTurbine.label>
+
+	<BuildReactorTurbine.description>Bir türbin inşa etmek çok sayıda türbin kanadı gerektirir; bunlar Rimatomics işleme tezgahında üretilebilir.</BuildReactorTurbine.description>
+
+	<TestForCore.label>Reaktörü türbine bağla</TestForCore.label>
+
+	<TestForCore.description>Buhar ve soğuk su boruları kullanarak reaktörü bir türbin jeneratörüne bağla. Türbinler tehlikeli değildir ve yalıtımlı reaktör odasının dışına kurulabilirler ancak kapalı bir alanda olmaları gerekir.</TestForCore.description>
+
+	<BuildReactorCooling.label>Soğutma sistemi inşa et</BuildReactorCooling.label>
+
+	<BuildReactorCooling.description>Mevcut soğutma sistemlerinden birini inşa et ve soğutma borularıyla türbine bağla. Üç seçeneğin var: Su soğutma bir nehir veya büyük bir su kütlesi gerektirir, soğutma kuleleri dışarıya kurulmalıdır ve çok fazla güç ile alan ister, radyatörler ise en düşük soğutma kapasitesine sahiptir ama daha küçük, ucuzdur ve içeriye kurulabilir.</BuildReactorCooling.description>
+
+	<BuildTransformer.label>Trafo inşa et</BuildTransformer.label>
+
+	<BuildTransformer.description>Bir trafo inşa et ve yüksek voltaj kablolarıyla türbine bağla. Tek bir trafo türbinden gelen 200 kW'a kadar gücü kullanılabilir elektriğe dönüştürebilir. Trafolar ayrı elektrik şebekelerini beslemek için kullanılabilir. Güç sınırı ayarlamak, elektriği şebekelere daha hassas dağıtmanı sağlar.</BuildTransformer.description>
+
+	<BuildControlComputer.label>Reaktör konsolu inşa et</BuildControlComputer.label>
+
+	<BuildControlComputer.description>Bir reaktör konsolu inşa et ve veri kablolarıyla reaktöre bağla. Reaktörler bu konsoldan yönetilir. Kimlik atayarak belirli reaktörlere bağlayabilir ve reaktörleri birbirine zincirleyebilirsin. Reaktör kontrollerine erişmek için konsola bir kolonist gönder. Aynı anda birden fazla konsol açık olabilir.</BuildControlComputer.description>
+
+	<TestReactor.label>Nükleer reaktörü test et</TestReactor.label>
+
+	<TestReactor.description>Yakıt çubukları üret veya satın al ve kontrol sistemini kullanarak kolonistlerin bunları hangi yuvalara yerleştireceğini belirle. Zincirleme reaksiyon başlatmak için reaktörde en az iki çubuğu yan yana koy, kontrol sisteminden çekirdeği başlat ve veri toplanabilmesi için kontrol çubuklarını %80 veya üzerine çıkar.</TestReactor.description>
+  
+  <!--Fuel reprocessing-->
+  
+  	<Plutonium1.label>Plütonyum işlemeyi araştır</Plutonium1.label>
+
+	<Plutonium1.description>Yetenekli bir araştırmacı plütonyum işleme yöntemlerini incelemeli ve prototip bir yakıt yeniden işleme tesisi tasarlamalıdır.</Plutonium1.description>
+
+	<Plutonium2.label>Plütonyum İşleyici inşa et</Plutonium2.label>
+
+	<Plutonium2.description>Bir Plütonyum İşleyici inşa et. Radyasyon maruziyetini en aza indirmek için tercihen reaktörlere veya tükenmiş yakıt deposuna olabildiğince yakın olsun. Radyoaktif yakıtla çalışan işçiler radyasyon kıyafeti giymelidir.</Plutonium2.description>
+
+	<Plutonium3.label>Plütonyum işleyicisiyle deney yap, yüksek riskli</Plutonium3.label>
+
+	<Plutonium3.description>Düzgün çalıştığından emin olmak için prototip plütonyum işleyicisiyle deneyler yap.</Plutonium3.description>
+  
+  <!--Advanced nuclear power-->
+  
+  <AdvReactor1.label>Eğitim reaktörleriyle deney yap, yüksek riskli</AdvReactor1.label>
+
+	<AdvReactor1.description>Yetenekli bir araştırmacı eğitim reaktörü üzerinde deneyler yapmalıdır. Bu adım felaket boyutunda arıza riski taşır.</AdvReactor1.description>
+
+	<AdvReactor2.label>Nükleer reaktörleri araştır</AdvReactor2.label>
+
+	<AdvReactor2.description>İnşa edilebilmeden önce yetenekli bir araştırmacı gelişmiş reaktör tasarımını tamamlamalıdır.</AdvReactor2.description>
+
+	<AdvReactor3.label>Gelişmiş reaktör inşa et</AdvReactor3.label>
+
+	<AdvReactor3.description>Gelişmiş bir nükleer reaktör inşa et. Yakıt taşırken kolonistleri korumak için yalıtımlı bir odaya inşa edilmesi önerilir.</AdvReactor3.description>
+
+	<AdvReactor4.label>Nükleer reaktörü test et</AdvReactor4.label>
+
+	<AdvReactor4.description>Gelişmiş reaktörü çalıştır ve veri toplanabilmesi için güç üretmeye başla.</AdvReactor4.description>
+  
+ <!--RTG-->
+  
+  <RTG1.label>R.T.G'leri araştır</RTG1.label>
+
+	<RTG1.description>Kendi modellerimizi üretebilmeden önce yetenekli bir araştırmacı Radyoizotop Termoelektrik Jeneratörlerinin tasarımını incelemeli ve nasıl çalıştıklarını öğrenmelidir.</RTG1.description>
+
+	<RTG2.label>Plütonyum üret</RTG2.label>
+
+	<RTG2.description>R.T.G üretmek için gereken plütonyumu üret. Tükenmiş nükleer yakıtın plütonyum işleyicisinde yeniden işlenmesiyle elde edilebilir.</RTG2.description>
+
+	<RTG3.label>Bileşenleri incele</RTG3.label>
+
+	<RTG3.description>Yetenekli bir zanaatkâr, elimizdeki hammaddelerle radyoizotop termoelektrik jeneratör parçalarını nasıl üretebileceğimizi araştırmalıdır.</RTG3.description>
+  
+  <!--ICBM-->
+  
+	<ICBM1.label>Nükleer silahları araştır</ICBM1.label>
+
+	<ICBM1.description>Kendi silahlarımızı üretebilmeden önce yetenekli bir araştırmacı nükleer silahların tasarımını incelemeli ve nasıl çalıştıklarını öğrenmelidir.</ICBM1.description>
+
+	<ICBM2.label>Plütonyum üret</ICBM2.label>
+
+	<ICBM2.description>Bomba üretmek için gereken plütonyumu üret. Tükenmiş nükleer yakıtın plütonyum işleyicisinde yeniden işlenmesiyle elde edilebilir.</ICBM2.description>
+
+	<ICBM3.label>Eğitim reaktörüyle deney yap</ICBM3.label>
+
+	<ICBM3.description>Nükleer silah yapmaya kalkışmadan önce nükleer fiziği daha iyi anlamak için eğitim reaktörüyle deneyler yap.</ICBM3.description>
+
+	<ICBM4.label>Silah konsolu inşa et</ICBM4.label>
+
+	<ICBM4.description>Bir silah konsolu inşa et. Bu konsol, tüm enerji silahlarını çalıştırmak için gereken insanlı bir hedefleme bilgisayarından oluşur. Aynı güç şebekesini paylaştığı tüm Rimatomics silahlarına otomatik olarak bağlanır, silahlara gömülü sensörlerle düşmanları tespit eder ve onları hedef almak için TACS sistemini kullanır. Yer ve hava hedeflerini gerçek zamanlı görüntüleyebilir ve şebekeye bağlı PPC kapasitörlerindeki enerji seviyelerini izleyebilir.</ICBM4.description>
+
+	<ICBM5.label>TACS inşa et</ICBM5.label>
+
+	<ICBM5.description>Bir TACS inşa et. Bu sistem hem yer hem de hava hedeflerini takip etmek için birkaç farklı teknoloji kullanır. Canlı ve robotik hedeflere, havan mermileri ve railgun atışları gibi belirli mermilere kilitlenebilir veya uzun menzilli balistik füzeleri çok uzaktan tespit edebilir.</ICBM5.description>
+
+	<ICBM6.label>Kurtarıcı inşa et</ICBM6.label>
+
+	<ICBM6.description>Bir Kurtarıcı inşa et. Fırlatma sistemlerini çalıştırmak için elektrik kablolarıyla silah konsoluna bağlanmalıdır.</ICBM6.description>
+
+	<ICBM7.label>Veri topla</ICBM7.label>
+
+	<ICBM7.description>Veri toplamak için herhangi bir hedefe stratejik bir balistik füze fırlat. Toplanan veri miktarı fırlatmanın başarısına bağlıdır. Hedefin başarıyla vurulması ve füzenin patlaması maksimum veriyi sağlar.</ICBM7.description>
+  
+  
+</LanguageData>

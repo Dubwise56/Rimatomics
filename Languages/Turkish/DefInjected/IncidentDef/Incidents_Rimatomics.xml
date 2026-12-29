@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Transformer Explosion -->
+  <TransformerExplosion.label>trafo patlaması</TransformerExplosion.label>
+  <!-- EN: Transformer Explosion -->
+  <TransformerExplosion.letterLabel>trafo patlaması</TransformerExplosion.letterLabel>
+  <!-- EN: Overcurrent in a transformer has caused the circuits to fry. -->
+  <TransformerExplosion.letterText>Bir trafodaki aşırı akım devrelerinin yanmasına sebep oldu.</TransformerExplosion.letterText>
+  <!-- EN: ? -->
+  <notNothing.label>?</notNothing.label>
+  <!-- EN: ? -->
+  <notNothing.letterLabel>?</notNothing.letterLabel>
+  <!-- EN: ? -->
+  <notNothing.letterText>?</notNothing.letterText>
+</LanguageData>

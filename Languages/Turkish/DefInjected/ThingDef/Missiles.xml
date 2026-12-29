@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Rocket Engine -->
+  <RocketEngine.label>Roket motoru</RocketEngine.label>
+  <!-- EN: Engines for building rocket propelled machines. -->
+  <RocketEngine.description>Roket itişli makineler inşa etmek için kullanılan bir motor.</RocketEngine.description>
+  <!-- EN: Missile Fuselage -->
+  <MissileFuselage.label>Füze gövdesi</MissileFuselage.label>
+  <!-- EN: Fuselage for building strategic missiles. -->
+  <MissileFuselage.description>Stratejik füzeler için gerekli olan füze gövdesi.</MissileFuselage.description>
+  <!-- EN: Nuclear Warhead -->
+  <FissionWarhead.label>Nükleer savaş başlığı</FissionWarhead.label>
+  <!-- EN: An explosive device that derives its destructive force from nuclear reactions. -->
+  <FissionWarhead.description>Yıkıcı gücünü nükleer reaksiyondan alan patlayıcı bir cihaz.</FissionWarhead.description>
+  <!-- EN: strategic missile -->
+  <ICBM_Fission.label>Stratejik füze</ICBM_Fission.label>
+  <!-- EN: warhead incoming -->
+  <NuclearWarheadIncoming.label>Savaş başlığı geliyor!</NuclearWarheadIncoming.label>
+  <!-- EN: strategic missile strike -->
+  <ICBMStrike.label>Stratejik füze saldırısı</ICBMStrike.label>
+</LanguageData>

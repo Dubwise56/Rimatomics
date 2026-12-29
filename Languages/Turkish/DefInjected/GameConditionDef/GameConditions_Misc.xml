@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: meltdown fallout -->
+  <RadioactiveFallout.label>Nükleer Çekirdek Serpintisi</RadioactiveFallout.label>
+  <!-- EN: A plume of radioactive smoke and ash from a reactor meltdown has been ejected into the air and will settle in the surrounding area. -->
+  <RadioactiveFallout.description>Erimiş çekirdekten yayılan bir radyoaktif duman ve kül bulutu atmosfere dağıldı ve çevre araziye yayılacak.</RadioactiveFallout.description>
+  <!-- EN: nuclear blast fallout -->
+  <NuclearFallout.label>Nükleer patlama serpintisi</NuclearFallout.label>
+  <!-- EN: A plume of radioactive smoke and ash from a nuclear blast has been ejected into the air and will settle in the surrounding area. -->
+  <NuclearFallout.description>Nükleer patlamadan yayılan bir radyoaktif duman ve kül bulutu atmosfere dağıldı ve çevre araziye yayılacak.</NuclearFallout.description>
+</LanguageData>

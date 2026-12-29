@@ -1,0 +1,338 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!--NEW-->
+  <ChooseWhereToStrike>Vurulacak yeri seçin</ChooseWhereToStrike>
+  <TowerInVacuum>Çalışamaz: Vakum</TowerInVacuum>
+  <nuclearFuelAllowNew>Yeni yakıta izin ver</nuclearFuelAllowNew>
+  <nuclearFuelAllowUsed>Kullanılmış yakıta izin ver</nuclearFuelAllowUsed>
+  <Weaponrankicons>Silah rütbe ikonları</Weaponrankicons>
+  <WeaponrankiconsDesc>Yakınlaştırıldığında enerji silahlarının üzerinde kıdem rütbe simgelerini göster.</WeaponrankiconsDesc>
+  <Showresearchbutton>Araştırma düğmesini göster</Showresearchbutton>
+  <ShowresearchbuttonDesc>Ana sekmelere Rimatomics araştırma sekmesini ekle. Eğer devre dışı bırakılırsa hala araştırma sekmesinden açılabilir.</ShowresearchbuttonDesc>
+  <Mannedreactorconsole>Reaktör konsolu kullanılmalı</Mannedreactorconsole>
+  <MannedreactorconsoleDesc>Reaktör kontrol penceresinin açılması için bir kolonistin konsolu kullanması gerekir. Eğer devre dışı bırakılırsa pencere düğmeyle açılabilir.</MannedreactorconsoleDesc>
+  <ThreatDetectionToggle>Tehdit Tespiti</ThreatDetectionToggle>
+  <ThreatDetectionToggleDesc>Tehdit tespiti modunu aç/kapat.</ThreatDetectionToggleDesc>
+  <AutothrotIDCount>Birden fazla çekirdek {0} olarak atanmış; her çekirdek benzersiz bir kimliğe sahip olmalıdır.</AutothrotIDCount>
+  <AutothrotOn>Oto-regülasyon, {0} için aktif</AutothrotOn>
+  <AutothrotOff>Oto-regülasyon, {0} için inaktif</AutothrotOff>
+  <AutothrotRange>Oto-regülasyonun devreye girmesi için şebekedeki fazla güç, belirlenen aralığa ({0} - {1}) en fazla 5000 W uzaklıkta olmalıdır.</AutothrotRange>
+  <AutothrotTip>Oto-regülasyonu devreye sok.\n\nBu reaktörün trafoları aracılığıyla beslediği her şebekedeki fazla gücü {0} ile {1} arasında tutmak için akışı otomatik olarak ayarlar.</AutothrotTip>
+  <AutothrotLost>Oto-regülasyon, {0} için inaktif: Konsol reaktörünü kaybetti veya reaktör durdu.</AutothrotLost>
+  <AutothrotStatusOff>Oto-regülasyon inaktif.</AutothrotStatusOff>
+  <AutothrotStatus>Oto-regülasyon: {0}.\n{2} adet trafo üzerinde fazlalık {1} güç var. {3} ile {4} arasında tutuluyor.</AutothrotStatus>
+  <AutothrotState_Off>İnaktif</AutothrotState_Off>
+  <AutothrotState_Holding>Dengede</AutothrotState_Holding>
+  <AutothrotState_Raising>Akış artırılıyor</AutothrotState_Raising>
+  <AutothrotState_Lowering>Akış azaltılıyor</AutothrotState_Lowering>
+  <AutothrotState_Settling>Reaktörün stabilleşmesi bekleniyor</AutothrotState_Settling>
+  <AutothrotState_WarmingUp>Çekirdeğin ısınması bekleniyor</AutothrotState_WarmingUp>
+  <AutothrotState_Overheating>Çekirdek aşırı ısınıyor, akış azaltılıyor</AutothrotState_Overheating>
+  <AutothrotState_TurbineLimit>Türbinler tam kapasitede</AutothrotState_TurbineLimit>
+  <AutothrotState_TransformerLimit>Trafolar tam kapasitede</AutothrotState_TransformerLimit>
+  <AutothrotBatteries>Bataryalar {0} dolu.</AutothrotBatteries>
+  <AutothrotCharging>Bataryalar şarj ediliyor ({0} dolu), dolana kadar güç belirlenen aralığın üzerinde tutuluyor.</AutothrotCharging>
+  
+  <AutothrotChargeOn>Önce bataryaları şarj et</AutothrotChargeOn>
+  <AutothrotChargeOff>Önce bataryaları şarj etmeyi durdur</AutothrotChargeOff>
+  <AutothrotBand>{0}-{1}k</AutothrotBand>
+  <AutothrotBandTip>Oto-regülasyon aralığı: {0} ile {1} arası fazla güç.\n\nOto-regülasyon, şebekedeki fazla gücü bu aralıkta tutar. Daha yüksek bir aralık seçmek, bataryaları şarj etmek için yedek güç bırakır. Değiştirmek için tıkla.</AutothrotBandTip>
+  <AutothrotBandOption>{0} ile {1} arası fazla güçte tut</AutothrotBandOption>
+  <AutothrotBandDefault>{0} (varsayılan)</AutothrotBandDefault>
+  <CoreIdMismatch>Reaktör ve konsol kimliği uyuşmuyor. Oto-regülasyon için her reaktörün kendine ait bir konsolu olmalıdır.</CoreIdMismatch>
+  <FuelLifeRange>{0} Yakıt ömrü</FuelLifeRange>
+  <PoolLoading>Yükleniyor</PoolLoading>
+  <PoolUnloading>Çıkarılıyor</PoolUnloading>
+
+  <Designateremoveallspent>Tüm tükenmiş yakıtları kaldır</Designateremoveallspent>
+  <Designateremoveall>Tüm yakıtları kaldır</Designateremoveall>
+  <Designateremoveallprocessable>Tüm işlenebilir yakıtları kaldır</Designateremoveallprocessable>
+  <Designateinstallall>Tüm yuvalara yakıt yerleştir</Designateinstallall>
+  <Clearalldesignations>Tüm işaretleri kaldır</Clearalldesignations>
+  <MissingPESUpgrades>Eğer Preemptive Strike modu aktifse, ATOM'un gelen iniş kapsüllerini tespit edebilmesi için Gökyüzü Cisim Tespiti araştırmasının tamamlanmış olması gerekir. Saptırıcılar normal şekilde çalışmaya devam edecektir.</MissingPESUpgrades>
+  <ReactorAlert>Reaktör Alarmı!</ReactorAlert>
+  <ShortRangeStratLaunch>Taktiksel fırlatma</ShortRangeStratLaunch>
+  <ShortRangeStratLaunchDesc>Bu harita üzerinde taktiksel bir füze ateşle.</ShortRangeStratLaunchDesc>
+  <LongRangeStratLaunch>Stratejik Fırlatma</LongRangeStratLaunch>
+  <LongRangeStratLaunchDesc>Gezegen üzerindeki herhangi bir yere stratejik bir füze ateşle.</LongRangeStratLaunchDesc>
+  <HighYieldWarhead>Yüksek yıkım gücü</HighYieldWarhead>
+  <HighYieldWarheadDesc>Devasa bir bölgede yok edici bir patlamaya sebep olan yüksek yıkım gücüne sahip savaş başlıkları ateşler. Bu geniş tahribata karşı yalnızca derin mağara sığınakları anlamlı bir koruma sağlar.</HighYieldWarheadDesc>
+  <LowYieldWarhead>Düşük yıkım gücü</LowYieldWarhead>
+  <LowYieldWarheadDesc>Daha küçük bir alanda etki gösteren, düşük yıkım gücüne sahip taktiksel savaş başlığı ateşler.</LowYieldWarheadDesc>
+  <RimatomicsValveLabel>Valfi aç/kapat</RimatomicsValveLabel>
+  <RimatomicsValveLabelDesc>Valfi açık veya kapalı hale getir.</RimatomicsValveLabelDesc>
+
+  <FlareScram>Güneş SCRAM</FlareScram>
+  <FlareScramDesc>Güneş patlaması sırasında SCRAM'i devreye sokar</FlareScramDesc>
+  <TargetAllShells>Tüm havan mermilerini hedef al</TargetAllShells>
+  <TargetEnemyShells>Düşman havan mermilerini hedef al</TargetEnemyShells>
+  <ThreatDetection>Tehdit tespiti</ThreatDetection>
+  <NextResearchStep>Sonraki Adım:</NextResearchStep>
+  <!--ALERTS-->
+  <Rimatomics.LowCoolingCapacity>Düşük reaktör soğutması</Rimatomics.LowCoolingCapacity>
+  <Rimatomics.LowCoolingCapacityDesc>Bir reaktör soğutma binası düşük kapasitede çalışıyor.\n\nKulelerin üstünde çatı olmaması ve su soğutucuların yeterli yüzey suyuna erişimi olması gerekir. Eğer Dubs Bad Hygiene modunu kullanıyorsan, soğutma kulelerinin suyla dolu olduğundan emin ol.</Rimatomics.LowCoolingCapacityDesc>
+  <AlertNeedsTurbine>Çekirdeğin türbine ihtiyacı var</AlertNeedsTurbine>
+  <AlertNeedsTurbineDesc>Bir reaktörün türbine bağlanması gerekiyor. Aksi takdirde çekirdeğin aşırı ısınması ve erimesiyle sonuçlanabilir.</AlertNeedsTurbineDesc>
+  <AlertNeedsCooling>Türbinin soğutmaya ihtiyacı var</AlertNeedsCooling>
+  <AlertNeedsCoolingDesc>Bir türbinin soğutma sistemine bağlanması gerekiyor. Aksi takdirde çekirdeğin aşırı ısınması ve erimesiyle sonuçlanabilir.</AlertNeedsCoolingDesc>
+  <AlertCoreMelt>Çekirdek erimesi</AlertCoreMelt>
+  <AlertCoreMeltDesc>Reaktörün çekirdeğinde erime yaşanıyor. Derhal bölgeyi tahliye et.</AlertCoreMeltDesc>
+  <AlertCoreOverheat>Reaktör sıcaklığı</AlertCoreOverheat>
+  <AlertCoreOverheatDesc>Reaktör aşırı ısınmadan dolayı hasar görüyor.</AlertCoreOverheatDesc>
+  <AlertCracked>Çatlamış çekirdek</AlertCracked>
+  <AlertCrackedDesc>Yüksek sıcaklıklarda uzun süre çalışmanın verdiği yapısal stres, çekirdeğin çatlamasına sebep oldu. Reaktörün sökülüp tekrar inşa edilmesi gerekiyor, aksi takdirde ölümcül dozda radyasyon yaymaya ve daha az güç üretip yakıt çubuklarına zarar vermeye devam edecektir.</AlertCrackedDesc>
+
+  <CRACKEDFUEL>    ::ÇATLAMIŞ YAKIT::</CRACKEDFUEL>
+  <NOCOOLING>    ::SOĞUTMA EKSİK::</NOCOOLING>
+  <OVERHEATING>    ::AŞIRI ISINMA:: {0}</OVERHEATING>
+  <COREMELT>    ::ÇEKİRDEK ERİMEK ÜZERE::</COREMELT>
+  <EVACUATE>    ::DERHAL TAHLİYE EDİN::</EVACUATE>
+  <CONTROLRODJAM>    ::KONTROL ÇUBUKLARINDA SIKIŞMA::</CONTROLRODJAM>
+  <ReactorAlerts>Reaktör Uyarıları:</ReactorAlerts>
+  <RADIATIONLEAK>    ::RADYASYON SIZINTISI::</RADIATIONLEAK>
+  <RADIATIONLEAKSYSTEM>    ::SİSTEMDE RADYASYON SIZINTISI::</RADIATIONLEAKSYSTEM>
+
+  <PodsScrambledOK>Düşman iniş kapsülleri TACS tarafından saptırıldı</PodsScrambledOK>
+  <PodsScrambledDesc>Düşman iniş kapsüllerinin yönlendiricileri, TACS tarafından {0} kW enerji kullanılarak saptırıldı.</PodsScrambledDesc>
+  <PodsScrambledFail>Düşman kapsülleri saptırılamadı</PodsScrambledFail>
+  <PodsScrambledFailDesc>Düşman iniş kapsüllerini saptırmak için gereken {0} kW enerji karşılanamadı.</PodsScrambledFailDesc>
+  <ScrambleDropPods>İniş kapsüllerini saptır</ScrambleDropPods>
+  <ScrambleDropPodsDesc>Bağlı PPC'lerden çekilen yüksek enerjili bir darbeyle düşman iniş kapsüllerinin yönlendiricilerini saptırarak yağmacıların haritanın merkezine inmesini engelle.</ScrambleDropPodsDesc>
+
+  <!--CONSOLE-->
+  <TemperatureTip>Sıcaklık\n\nYüksek sıcaklıklar çekirdeğe zarar verip yakıt çubuklarını çatlatabilir. Çekirdek, çalışır haldeyken 0 HP'ye ulaştığı anda patlar.</TemperatureTip>
+  <FuelTip>Yakıt\n\nÇekirdeğe yüklenmiş toplam yakıt. Bitişik yakıt çubukları zincirleme reaksiyona girer ve daha fazla enerji üretir.\nYakıtın gücü zamanla azalır, ta ki tamamen tükenene kadar.</FuelTip>
+  <CoolingTip>Soğutma\n\nŞu anda kullanılan soğutma kapasitesi. Eğer gösterge kırmızı olursa, soğutmayı artır veya güç çıkışını düşür.</CoolingTip>
+  <TurbineTip>Türbin\n\nŞu anda kullanılan türbin kapasitesi. Eğer gösterge kırmızı olursa, türbin ekle veya güç çıkışını düşür.\n\nTürbinlerin ayrıca elektriği normal şebekeye aktarabilmek için trafolara ihtiyacı vardır.</TurbineTip>
+  <PowerTip>Güç\n\nReaktörün brüt güç çıkışı. Buna türbinler ve trafolar aracılığıyla gerçekten iletilen güç miktarı dahil değildir.</PowerTip>
+  <RadiationTip>Radyasyon\n\nZarar görmüş bir çekirdek radyasyon yayar. Çekirdeğin bütünlüğü bozuldukça radyasyon yayılımı artar.</RadiationTip>
+  <CoreNotBuilt>Kurulmamış</CoreNotBuilt>
+  <Dragtoincreasefluxlevel>Daha fazla güç üretmek için akış seviyesini sürükleyerek artır</Dragtoincreasefluxlevel>
+  <MOX>MOX</MOX>
+  <Used>Kullanılmış</Used>
+  <AbortTest>DURDUR</AbortTest>
+  <reactorSCRAM>SCRAM</reactorSCRAM>
+  <reactorSTART>BAŞLAT</reactorSTART>
+  <BreederTest>Üretkenlik Testi</BreederTest>
+  <InstallAll>Hepsini yükle</InstallAll>
+  <ShutdownCold>Kapalı ve Soğuk</ShutdownCold>
+  <StartingUp>Başlatılıyor</StartingUp>
+  <ShuttingDown>Durduruluyor</ShuttingDown>
+  <RimatomActive>Aktif</RimatomActive>
+  <ReactorBreakdown>Kimlik: {0}\nDurum: {1}\nMaksimum güç: {2}W\nDönüşüm oranı: {3}\n\n{4}</ReactorBreakdown>
+  <SlotBreakdown>Tahmini ömür: {0}\nMaksimum güç: {1}W\nŞu anki güç: {2}W\nYakıt Ömrü: {3}\nPu Verimi: {4}</SlotBreakdown>
+  <cycleScreensDesc>Bu ağdaki tüm reaktörleri gözlemle</cycleScreensDesc>
+  <cycleScreens>Hepsini Gözlemle</cycleScreens>
+  <AutoScram>Otomatik SCRAM</AutoScram>
+  <AutoScramDesc>Sıcaklık tehlikeli seviyelere geldiğinde, veya güneş patlaması yaşandığında otomatik olarak SCRAM'i tetikle</AutoScramDesc>
+  <FlareSCRAMletterText>Bir güneş patlaması reaktörde SCRAM'i tetikledi</FlareSCRAMletterText>
+  <SCRAMletterText>Çekirdeğin aşırı ısınması SCRAM'i tetikledi</SCRAMletterText>
+  <CantUseReactorConsole>Entelektüel 8 gerekiyor</CantUseReactorConsole>
+  <!--PROCESSING-->
+
+  <ProcessingProgress>İlerleme: {0} {1}</ProcessingProgress>
+  <ContainsFuel>{0}/{1} Nükleer yakıt barındırıyor.</ContainsFuel>
+  <ContainsChemfuel>{0}/{1} Kimyasal yakıt barındırıyor.</ContainsChemfuel>
+  <critSpentfuelonly>Sadece tükenmiş yakıt</critSpentfuelonly>
+  <critAnyfuel>Herhangi bir yakıt</critAnyfuel>
+  <critProg>İlerleme: {0}</critProg>
+  <critRemovePlutonium>İşlem başarıyla tamamlandı, materyali çıkar</critRemovePlutonium>
+  <critEnouPU>Tekrar işlenebilir</critEnouPU>
+  <NoChemfuel>Kimyasal yakıt yok</NoChemfuel>
+
+  <!--ENERGY WEAPONS-->
+  <VeteranBonus>Bonus: Bekleme süresi -%{0}</VeteranBonus>
+  <AnUnknownForce>bilinmeyen bir güç</AnUnknownForce>
+  <ATOMattackGround>karadan</ATOMattackGround>
+  <ATOMattackPods>iniş kapsülleriyle</ATOMattackPods>
+  <ATOMdetection>Tehdit tespit edildi!</ATOMdetection>
+  <ATOMdetectionDesc>TACS olası bir tehdit tespit etti. Öngörülene göre {0}, {1} bölgesine yaklaşık {2} içinde saldıracak.</ATOMdetectionDesc>
+  <ScadLivesMatter>SCAD HP: {0}</ScadLivesMatter>
+  <Detonating>Patlatılıyor...</Detonating>
+  <KillCounter>Toplam öldürme: {0}</KillCounter>
+  <energyWepLoadedShell>Yüklenen: {0}</energyWepLoadedShell>
+  <MessageRailgunCantTargetMyMap>Kendi bulunduğun bölgeyi hedef alamazsın.</MessageRailgunCantTargetMyMap>
+  <needsRadar>TACS gerekiyor</needsRadar>
+  <ICBMNeedConsole>Bir kolonist tarafından kontrol edilen bir SACS silah konsolu gerekiyor</ICBMNeedConsole>
+  <ICBMNeedMissile>Fırlatmak için bir füze gerekiyor</ICBMNeedMissile>
+  <ICBMAlreadyLaunching>Zaten fırlatılıyor</ICBMAlreadyLaunching>
+
+  <MissileRangeBad>Hedef menzil dışında</MissileRangeBad>
+  <MissileTargetInvalid>Füze hedefi geçerli değil</MissileTargetInvalid>
+  <EnergyWeaponNeedsMannedConsole>Bir kolonist tarafından kontrol edilen silah konsolu gerekiyor</EnergyWeaponNeedsMannedConsole>
+  <EnergyWeaponNeedConsole>Silah konsolu bağlantısı gerekiyor</EnergyWeaponNeedConsole>
+  <MissingPPC>PPC eksik</MissingPPC>
+  <PulseSize>Darbe: {0} Wd / Hasar: {1}</PulseSize>
+  <critCommandFireMission>Ateş görevi</critCommandFireMission>
+  <critCommandFireMissionDesc>Uzun menzilli topçu atışı.</critCommandFireMissionDesc>
+  <criticbmAttack>Düşman fraksiyon {0}, yakındaki bir üsten füze saldırısı başlatmaya hazırlanıyor. Fırlatmadan önce {1} günün var.</criticbmAttack>
+  <critMagazine>Şarjör: {0}</critMagazine>
+  <critNoSabotRounds>Sabot mühimmatı yok</critNoSabotRounds>
+  <SiloMissingPart>Gereken parça: {0}</SiloMissingPart>
+  <critBombDet>Bomba patladı.</critBombDet>
+  <critBombDetFac>Bomba patladı ve {0} yok edildi.</critBombDetFac>
+  <SetCamoMode>Kamuflaj ayarla</SetCamoMode>
+  <critCountdown>Geri sayım: {0}</critCountdown>
+  <critArm>Kur</critArm>
+
+  <MessageRailgunNeedsMap>Harita oluşturulmadı. Önce kolonistlerini bölgeyi keşfetmesi için gönder.</MessageRailgunNeedsMap>
+  <MessageRailgunTargetInvalid>Hedef geçerli değil</MessageRailgunTargetInvalid>
+  <NextPart>Sıradaki parça: {0}, {1} gerek</NextPart>
+  <SiloFull>Silo dolu</SiloFull>
+  <SiloMagazine>Füze sayısı: {0}/{1}</SiloMagazine>
+  <ICBMReady>Füze fırlatmaya hazır</ICBMReady>
+  <TestFireHELSOnOwnShells>Veri toplamak için kendi havan mermilerimizi vur.</TestFireHELSOnOwnShells>
+  <OpenRadar>Hedef takip ekranını aç</OpenRadar>
+  <NoSabotToExtract>Çıkarılacak sabot mermisi yok</NoSabotToExtract>
+  <CancelICBMLaunch>Fırlatmayı iptal et</CancelICBMLaunch>
+  <CancelICBMLaunchDesc>Fırlatmayı iptal et</CancelICBMLaunchDesc>
+  <ICBMLaunchCancelled>Fırlatma iptal edildi</ICBMLaunchCancelled>
+
+  <!--REACTOR BUILDINGS-->
+  <ReactorUptime>Çalıştığı süre: {0}</ReactorUptime>
+  <PuCreated>Pu: {0}</PuCreated>
+  <fuelCracked>Çatladı!</fuelCracked>
+  <Managefuel>Yönet</Managefuel>
+  <RoofedTower>Engellendi: Üzerinde çatı var</RoofedTower>
+  <TurbineRPM>Devir: {0} ({1})</TurbineRPM>
+  <TradeShipWait>Rimatomics ticaret gemisinin gelmesine: {0}</TradeShipWait>
+  <critsetid>Kimliği ayarla</critsetid>
+  <critCoolingCapShare>Soğutma paylaşımı: {1} türbin arasında {0}</critCoolingCapShare>
+	<BreederHotLoading>Sıcak Yükleme</BreederHotLoading>
+	<BreederHotLoadingDesc>Yakıtın, çekirdek çalışıyorken değiştirilmesine izin ver</BreederHotLoadingDesc>
+  <ControlRod>Kontrol çubukları</ControlRod>
+  <crackedRemoveNow>\nÇATLADI! Derhal çıkar</crackedRemoveNow>
+  <critCoreTemp>Çekirdek sıcaklığı: {0}C</critCoreTemp>
+  <critCoreEnergy>Enerji: {0} kW</critCoreEnergy>
+  <critCoreCooling>Soğutma: {0}</critCoreCooling>
+  <critCoreFlux>Nötron akışı: {0}</critCoreFlux>
+  <critscramDesc>Sıcaklığı ve nötron akışını derhal normal değerlere çek. Çekirdek aktif kalacak.</critscramDesc>
+  <critStartup>Başlat</critStartup>
+  <critShutdown>Kapat</critShutdown>
+  
+  <critStartupDesc>Çekirdeği başlat, nötron akışının ve sıcaklığının artmasına izin ver</critStartupDesc>
+  <critShutdownDesc>Çekirdeği kapat. Yakıt transferine ve tamirlere izin vermek için soğutulacak ama enerjisi açık kalacak.</critShutdownDesc>
+  <critManageReactor>Reaktörü yönet</critManageReactor>
+  <critreactorcritical>REAKTÖR KRİTİK</critreactorcritical>
+  <critreactorleaking>REAKTÖR SIZDIRIYOR</critreactorleaking>
+  <critreactionstable>Reaktör stabil</critreactionstable>
+  <critStorageCapacity>Depolama kapasitesi: {0} / {1}</critStorageCapacity>
+  <critGenerated>Üretilen: {0} W</critGenerated>
+  <critConsumed>Tüketilen: {0} W</critConsumed>
+  <critPnetPct>Şebeke yükü: {0}</critPnetPct>
+  <critPowerGeneration>Güç çıkışı: {0} W</critPowerGeneration>
+  <critValveOpen>Valf: Açık</critValveOpen>
+  <critValveClosed>Valf: Kapalı</critValveClosed>
+  <critOpenValve>Valfi aç</critOpenValve>
+  <critCloseValve>Valfi kapat</critCloseValve>
+  <critToggleValve>Valfi aç/kapat</critToggleValve>
+  <critTempBoost>Sıcaklığı artır</critTempBoost>
+  <critTemp>Sıcaklık</critTemp>
+  <critCooling>Soğutma</critCooling>
+  <critTurbine>Türbin</critTurbine>
+  <critControlRod>Kontrol çubukları</critControlRod>
+  <critTargetRod>Kontrol çubuklarını</critTargetRod>
+  <critFuelRemaining2>Kalan yakıt: {0}</critFuelRemaining2>
+  <RimatomEmpty>Boş</RimatomEmpty>
+  <RimatomActivated>Aktif</RimatomActivated>
+  <RimatomCracked>Çatlak</RimatomCracked>
+  <RimatomSpent>Tükenmiş</RimatomSpent>
+  <RimatomNew>Yeni</RimatomNew>
+
+  <RimatomRemove>Kaldır</RimatomRemove>
+  <RimatomStore>Depola</RimatomStore>
+  <RimatomLife>Ömür</RimatomLife>
+  <UnsafeFacility>Tehlikeli Tesis</UnsafeFacility>
+  <FacilityNoPower>Güç Yok</FacilityNoPower>
+  <NoActiveBenchWithProject>Gerekli projeye sahip aktif bir Rimatomics araştırma tezgahı yok.</NoActiveBenchWithProject>
+  <NoStandableCell>Bitişikte durulabilecek bir hücre yok</NoStandableCell>
+
+  <critPlaceOnCore>Uygun tipteki bir erimiş çekirdeğin üzerine konulmalı</critPlaceOnCore>
+  <NeedsRiver>Bir nehir, göl veya okyanusun bitişiğine konulmalı</NeedsRiver>
+  <critMoreWater>Daha büyük bir su kütlesi gerekiyor</critMoreWater>
+  <critActiveCore>Çekirdek hâlâ aktif</critActiveCore>
+  <critCrackedcore>Çekirdek çatladı</critCrackedcore>
+  <critNoSlotDes>Önceden belirlenmiş bir yuva yok</critNoSlotDes>
+  <critnoFuelRods>Hazırda yakıt düzeneği yok</critnoFuelRods>
+  <critNoSpace>Yer yok</critNoSpace>
+  <critSpentOnly>Sadece tükenmiş yakıtlar için ayarlandı ama hazırda yok</critSpentOnly>
+  <critNoPool>Hazırda depolama havuzu yok.</critNoPool>
+  <critCoreIntegrityDesc>Bu çekirdeğin bütünlüğü çok zayıf. Çatlama riski var.</critCoreIntegrityDesc>
+
+
+<TradeShipPrice>Takas gemisi çağır ({0} gümüş)</TradeShipPrice>
+  <TradeShipPriceNeed>Takas gemisi çağırmak için {0} gümüşe ihtiyacın var</TradeShipPriceNeed>
+  <TradeShipCooldown>Takas gemisi bekleme süresi: {0}</TradeShipCooldown>
+  <TradeShipArrival>Takas gemisinin gelmesine: {0}</TradeShipArrival>
+
+  <TradeShipReq>Bir Rimatomics takas gemisi gezegenine sevk edildi.\n\n2 gün içinde ulaşacak.</TradeShipReq>
+
+  <LowerPowerLimit>Güç Sınırını Düşür</LowerPowerLimit>
+  <RaisePowerLimit>Güç Sınırını Artır</RaisePowerLimit>
+  <PowerLimitDesc>Bu trafo için güç sınırını değiştir. Pek çok şebekenin güç dağıtımını değiştirmek için kullanılır.\n\nİnce ayar için Shift'e basılı tut</PowerLimitDesc>
+  <TrannyLimit>Güç sınırı: {0}kW</TrannyLimit>
+  <TurbinePower>Türbin gücü: {0}kW</TurbinePower>
+
+
+  <!--RESEARCH-->
+  <NonBlueprintUpgrade></NonBlueprintUpgrade>
+<BlueprintUpgradeDesc>Bu bir taslak geliştirmesidir. Yeni yapılar standart olarak bu güncellemeyle birlikte gelir ama halihazırda var olan yapılar modüller yardımıyla manuel olarak güncellenmelidir</BlueprintUpgradeDesc>
+  <RimatomFree>Bedava</RimatomFree>
+  <RimatomPurchase>Satın al</RimatomPurchase>
+  <RimatomPrice>Fiyat</RimatomPrice>
+  <RimatomUnlocks>Açar:</RimatomUnlocks>
+  <openResearchPanel>Araştırma panelini aç</openResearchPanel>
+  <ResearchProg>{0}/{1}</ResearchProg>
+  <ResearchPriceNeed>{0} gümüşü bir adet yörüngesel ticaret feneri yakınına koy</ResearchPriceNeed>
+  <RimUnlocked>Araştırma açıldı.</RimUnlocked>
+  <RimatomicsResearchAlert>Rimatomics Araştırma</RimatomicsResearchAlert>
+  <RimatomicResearchAlertMess>Proje: {0}\nAdım: {1}\nGörev: {2}</RimatomicResearchAlertMess>
+  <thingsUnlocked>Açıldı - </thingsUnlocked>
+  <RimatomStepComplete>Adım başarıyla tamamlandı</RimatomStepComplete>
+  <RequiresFac> Gerekenler: </RequiresFac>
+  <StepInspect>Adım: {0}</StepInspect>
+  <ResearchComplete>Araştırma tamamlandı</ResearchComplete>
+  <StillTestingDef>Hâlâ prototip test ediliyor</StillTestingDef>
+  <TabResearch>Araştırma</TabResearch>
+  <CurProj>Proje: {0}</CurProj>
+  <CurStep>Adım: {0}</CurStep>
+	<Rimatomics.MissingFacility>Eksik Tesis</Rimatomics.MissingFacility>
+
+  <DesignatorRemoveRimatomicsPipes>Boruları sök</DesignatorRemoveRimatomicsPipes>
+  <DesignatorRemoveRimatomicsPipesDesc>Boruları sökmek için işaretle</DesignatorRemoveRimatomicsPipesDesc>
+
+  <Alert_ResearchFacility>Araştırma tesisi eksik</Alert_ResearchFacility>
+  <RequiresFacility>Mevcut aşamayı tamamlamak için {0} gerekiyor</RequiresFacility>
+
+  <DesignatorRemoveColdWater>Soğuk su borusunu sök</DesignatorRemoveColdWater>
+  <DesignatorRemoveColdWaterDesc>Soğuk su borularını sök</DesignatorRemoveColdWaterDesc>
+
+  <DesignatorRemoveCooling>Soğutma borularını sök</DesignatorRemoveCooling>
+  <DesignatorRemoveCoolingDesc>Soğutma borularını sök</DesignatorRemoveCoolingDesc>
+
+  <DesignatorRemoveHighVoltage>Yüksek voltaj kablolarını sök</DesignatorRemoveHighVoltage>
+  <DesignatorRemoveHighVoltageDesc>Yüksek voltaj kablolarını sök</DesignatorRemoveHighVoltageDesc>
+
+  <DesignatorRemoveLoom>Veri kablolarını sök</DesignatorRemoveLoom>
+  <DesignatorRemoveLoomDesc>Veri kablolarını sök</DesignatorRemoveLoomDesc>
+
+  <DesignatorRemoveSteam>Buhar borularını sök</DesignatorRemoveSteam>
+  <DesignatorRemoveSteamDesc>Buhar borularını sök</DesignatorRemoveSteamDesc>
+
+  <coreUpgradeFail>Çekirdek aktifken güncellenemiyor</coreUpgradeFail>
+  <powerUpgradeFail>Yapının elektriği güncellenmeden önce kesilmeli</powerUpgradeFail>
+
+  <RimatomicResearchCompleteDialog>{0} - Tamamlandı\n\n{1}</RimatomicResearchCompleteDialog>
+
+  <rimatomicsProto>Prototip</rimatomicsProto>
+
+  <StartProject>Projeyi başlat</StartProject>
+  <ProjectInitiated>Proje başlatılıyor</ProjectInitiated>
+  <StopProject>Projeyi durdur</StopProject>
+  <ProjectTerminated>Proje iptal edildi</ProjectTerminated>
+  <NoBenchAvailable>Rimatomics araştırma tezgahı bulunamadı</NoBenchAvailable>
+  <ResearchPurchased>Araştırma satın alındı!</ResearchPurchased>
+
+  
+</LanguageData>

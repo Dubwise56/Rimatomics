@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: R.T.G -->
+  <RimatomicsRTG.label>R.T.G</RimatomicsRTG.label>
+  <!-- EN: An electrical generator that uses an array of thermocouples to convert the heat released by the decay of a suitable radioactive material into electricity. -->
+  <RimatomicsRTG.description>Uygun bir radyoaktif maddenin bozunmasıyla açığa çıkan ısıyı, bir dizi termokupl kullanarak elektriğe dönüştüren elektrik jeneratörü.</RimatomicsRTG.description>
+  <!-- EN: Reactor Type A -->
+  <ReactorCoreA.label>A tipi reaktör</ReactorCoreA.label>
+  <!-- EN: Rimatomics thermal reactor core with 21 fuel assembly capacity. A reactor core contains the fuel components where nuclear reactions take place and heat is generated -->
+  <ReactorCoreA.description>Rimatomics'in 21 yakıt montaj kapasiteli termal reaktör çekirdeği. Reaktör çekirdekleri, nükleer reaksiyonların gerçekleştiği ve ısının üretildiği yakıt bileşenlerini barındırır.</ReactorCoreA.description>
+  <!-- EN: Reactor Type X -->
+  <ReactorCoreB.label>X tipi reaktör</ReactorCoreB.label>
+  <!-- EN: An advanced breeder reactor design which can generate more fissile material than it consumes. -->
+  <ReactorCoreB.description>Tükettiğinden fazla fisyonlanabilir madde üretebilen gelişmiş bir üretken reaktör tasarımı.</ReactorCoreB.description>
+  <!-- EN: Reactor Type V -->
+  <ReactorCoreC.label>V tipi reaktör</ReactorCoreC.label>
+  <!-- EN: A massive advanced breeder reactor design which can generate more fissile material than it consumes. -->
+  <ReactorCoreC.description>Tükettiğinden fazla fisyonlanabilir madde üretebilen gelişmiş, devasa bir üretken reaktör tasarımı.</ReactorCoreC.description>
+  <!-- EN: Thor Turbine -->
+  <Turbine.label>Thor Türbini</Turbine.label>
+  <!-- EN: A turbine driven by steam which turns a generator to produce electricity. The Thor has a maximum power output of 100 Kilowatts -->
+  <Turbine.description>Buharla dönerek jeneratörden elektrik üreten bir türbin. Thor, maksimum 100 Kilowatt'lık bir güç çıkışı sağlayabilir.</Turbine.description>
+  <!-- EN: Zeus Turbine -->
+  <BigTurbine.label>Zeus Türbini</BigTurbine.label>
+  <!-- EN: A turbine driven by steam which turns a generator to produce electricity. The Zeus has a maximum power output of 1 Megawatt -->
+  <BigTurbine.description>Buharla dönerek jeneratörden elektrik üreten bir türbin. Zeus, maksimum 1 Megawatt'lık bir güç çıkışı sağlayabilir.</BigTurbine.description>
+  <!-- EN: Radiator -->
+  <CoolingRadiator.label>Radyatör</CoolingRadiator.label>
+  <!-- EN: Small air coolers designed to provide cooling for small nuclear reactors when resources or space is limited.\n25kW cooling capacity -->
+  <CoolingRadiator.description>Kaynak veya alan sıkıntısı olduğunda küçük nükleer reaktörleri soğutmak için tasarlanan küçük hava soğutucuları.\n25kW soğutma kapasitesine sahiptir.</CoolingRadiator.description>
+  <!-- EN: Water Cooling -->
+  <CoolingWater.label>Su soğutma</CoolingWater.label>
+  <!-- EN: Provides large amounts of cooling to nuclear reactors by using cold water from rivers, lakes or oceans.\n250kW cooling capacity -->
+  <CoolingWater.description>Nehirler, göller veya okyanuslardaki soğuk su yardımıyla nükleer reaktörleri yüksek miktarlarda soğutur.\n250kW soğutma kapasitesine sahiptir.</CoolingWater.description>
+  <!-- EN: Cooling Tower -->
+  <CoolingTower.label>Soğutma Kulesi</CoolingTower.label>
+  <!-- EN: Very large air coolers designed to provide large amounts of cooling for nuclear reactors when no natural bodies of water are available.\n250kW cooling capacity -->
+  <CoolingTower.description>Doğal su kaynakları olmadığında devasa miktarda soğutma sağlamak için tasarlanan soğutucular.\n250kW soğutma kapasitesine sahiptir.</CoolingTower.description>
+  <!-- EN: High Voltage Transformer -->
+  <Transformer.label>Yüksek Gerilim Trafosu</Transformer.label>
+  <!-- EN: Provides the final voltage transformation from Turbine Generators, stepping down the voltage used in high voltage lines to the level used by power conduits -->
+  <Transformer.description>Türbin jeneratöründen çıkan son voltajı dönüştürür. Yüksek voltaj hatlarında kullanılan voltajı şebekede kullanılabilir seviyeye indirir.</Transformer.description>
+  <!-- EN: reactor console -->
+  <ReactorControl.label>Reaktör konsolu</ReactorControl.label>
+  <!-- EN: Computer system designed to control nuclear reactors. Send a colonist to man the station to access the controls, multiple controls can be open at the same time -->
+  <ReactorControl.description>Nükleer reaktörü kontrol etmek için tasarlanan bilgisayar sistemi. Kontrollere erişmek için bir kolonisti görevlendir. Birden fazla kontrol paneli aynı anda kullanılabilir.</ReactorControl.description>
+  <!-- EN: Storage Pool -->
+  <storagePool.label>Depolama Havuzu</storagePool.label>
+  <!-- EN: A storage pool for safely storing spent nuclear fuel rods, water in the pool absorbs radiation, fuel must be manually removed from the pool before it can be used -->
+  <storagePool.description>Tükenmiş nükleer yakıt çubuklarını güvenlice saklamak için bir depolama havuzu. Havuzun içindeki su radyasyonu absorbe eder. Yakıt, kullanılmadan önce havuzdan manuel olarak çıkarılmalıdır.</storagePool.description>
+  <!-- EN: Radiation Detector -->
+  <RadiationDetector.label>Geiger sayacı</RadiationDetector.label>
+  <!-- EN: Radiation detector, can be placed near reactors to detect radiation leaks -->
+  <RadiationDetector.description>Radyasyon dedektörü. Radyasyon sızıntılarını tespit etmek için reaktörlerin yanına yerleştirilebilir.</RadiationDetector.description>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: radiation sensitivity -->
+  <Radiation.label>radyasyon hassasiyeti</Radiation.label>
+  <!-- EN: Multiplier on the impact of radiation buildup on this character. -->
+  <Radiation.description>Bu karakterdeki radyasyon birikiminin etkisini belirleyen çarpan.</Radiation.description>
+  <!-- EN: Crafting research speed -->
+  <CraftingResearchSpeed.label>zanaat araştırma hızı</CraftingResearchSpeed.label>
+  <!-- EN: This person does Crafting research at this speed. -->
+  <CraftingResearchSpeed.description>Bu kişi zanaat araştırmalarını bu hızda yapar.</CraftingResearchSpeed.description>
+  <!-- EN: Construction research speed -->
+  <ConstructionResearchSpeed.label>inşaat araştırma hızı</ConstructionResearchSpeed.label>
+  <!-- EN: This person does Construction research at this speed. -->
+  <ConstructionResearchSpeed.description>Bu kişi inşaat araştırmalarını bu hızda yapar.</ConstructionResearchSpeed.description>
+</LanguageData>

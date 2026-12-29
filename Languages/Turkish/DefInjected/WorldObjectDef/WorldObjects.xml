@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: strategic missile -->
+  <ICBMfission.label>stratejik füze</ICBMfission.label>
+  <!-- EN: A strategic missile is a rocket powered guided ballistic missile primarily designed for nuclear weapons delivery, this one is tipped with a fission warhead. -->
+  <ICBMfission.description>Nükleer silahların atışı için tasarlanmış, roket itkili güdümlü balistik bir füze. Bunun ise ucunda bir fisyon savaş başlığı var.</ICBMfission.description>
+  <!-- EN: Sabot -->
+  <Sabot.label>Sabot</Sabot.label>
+  <!-- EN: Railgun Sabot Round -->
+  <Sabot.description>Railgun Sabot mermisi</Sabot.description>
+  <!-- EN: Nuclear Fallout -->
+  <Fallout.label>Nükleer Serpinti</Fallout.label>
+  <!-- EN: Nuclear fallout is the residual radioactive material propelled into the air by nuclear blasts or a nuclear reactor meltdown. -->
+  <Fallout.description>Nükleer serpinti, nükleer patlama veya nükleer çekirdeğin erimesi ile oluşan kuvvet sonucu atmosfere saçılan radyoaktif artık materyallerdir.</Fallout.description>
+</LanguageData>

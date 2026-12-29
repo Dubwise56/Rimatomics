@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Research energy weapons -->
+  <EnergyWeapons1.label>Enerji silahlarını araştır</EnergyWeapons1.label>
+  <!-- EN: A skilled researcher needs to study how Rimatomics energy weapons work -->
+  <EnergyWeapons1.description>Yetenekli bir araştırmacı, Rimatomics enerji silahlarının nasıl çalıştığını incelemelidir.</EnergyWeapons1.description>
+  <!-- EN: Construct a Weapons Research Bench -->
+  <ConstructWeaponBenchStep.label>Silah araştırma tezgahı inşa et</ConstructWeaponBenchStep.label>
+  <!-- EN: Construct a Weapons Research Bench, equipped with specialized equipment for prototyping and testing a wide range of energy weapons, it is a required facility for most energy weapons research and testing, colonists will need access to the bench for experimentation, it is advised to build it in a secure fireproof lab. -->
+  <ConstructWeaponBenchStep.description>Geniş bir yelpazedeki enerji silahlarının prototiplenmesi ve test edilmesi için özel ekipmanlarla donatılmış bir Silah araştırma tezgahı inşa et. Çoğu enerji silahı araştırması ve testi için gerekli bir tesistir. Kolonistlerin deneyler için tezgaha erişmesi gerekecektir. Güvenli ve yanmaz bir laboratuvara inşa edilmesi önerilir.</ConstructWeaponBenchStep.description>
+  <!-- EN: Experiment with energy weapons -->
+  <EnergyWeapExperiments.label>Enerji silahlarıyla deney yap</EnergyWeapExperiments.label>
+  <!-- EN: Researchers must perform experiments using the new weapons research bench and lay the foundations for future projects, Rimatomics energy weapons are not plug and play and the technology must be tested and understood.\nExperimentation steps can be dangerous -->
+  <EnergyWeapExperiments.description>Araştırmacılar yeni silah araştırma tezgahını kullanarak deneyler yapmalı ve gelecekteki projelerin temelini atmalıdır. Rimatomics enerji silahları tak-çalıştır değildir; teknolojinin test edilip anlaşılması gerekir.\nDeney adımları tehlikeli olabilir.</EnergyWeapExperiments.description>
+  <!-- EN: Construct a Semi Automated Command Station (SACS) -->
+  <EnergyWeapons5.label>SACS inşa et</EnergyWeapons5.label>
+  <!-- EN: Construct a SACS, this console is a target acquisition computer required by all energy weapons, it networks to all Rimatomics energy weapons that share the same power net, then it assigns targets using the onboard sensors of the weapons combined with the Target Acquisition System (TACS).\n\nThe main display features a real time ground target and aerial projectile tracker, and a gauge displays the total stored PPC energy on the net.\nSome weapons require the console to be manned to function, this will be displayed in the inspect tab for the weapon -->
+  <EnergyWeapons5.description>Bir SACS inşa et. Bu konsol, tüm enerji silahları için gereken bir hedef tespit bilgisayarıdır. Aynı güç şebekesini paylaştığı tüm Rimatomics enerji silahlarına bağlanır ve silahların gömülü sensörlerini TACS ile birleştirerek hedef ataması yapar.\n\nAna ekranda gerçek zamanlı yer hedefi ve hava mermisi takipçisi bulunur; bir gösterge ise şebekede depolanan toplam PPC enerjisini gösterir.\nBazı silahların çalışması için konsolun bir kolonist tarafından kullanılması gerekir; bu bilgi silahın inceleme sekmesinde görüntülenir.</EnergyWeapons5.description>
+  <!-- EN: Construct a Target Acquisition and Communications System (TACS) -->
+  <EnergyWeapons6.label>TACS inşa et</EnergyWeapons6.label>
+  <!-- EN: Construct a TACS. The system uses a combination of technologies to track land and air based targets, this includes living or robotic targets, projectiles such as mortar shells or railgun sabot rounds, and long range tracking of ballistic missiles. The information is routed to a SACS console where targets are selected and tracking information can be displayed -->
+  <EnergyWeapons6.description>Bir TACS inşa et. Bu sistem, hem yer hem de hava hedeflerini takip etmek için birkaç farklı teknoloji kullanır. Canlı veya robotik hedeflere, havan mermileri ya da railgun sabot mühimmatları gibi mermilere ve uzun menzilli balistik füzelere kilitlenebilir. Bilgiler, hedeflerin seçildiği ve takip verilerinin görüntülendiği SACS konsoluna yönlendirilir.</EnergyWeapons6.description>
+  <!-- EN: Construct a Pulsed Power Container (PPC) -->
+  <EnergyWeapons7.label>PPC inşa et</EnergyWeapons7.label>
+  <!-- EN: Construct a Pulsed Power Container (PPC) and connect it to the same power net as the SACS.\n\nThese ultra-capacitors are much more efficient than standard batteries and are designed to provide the large jolts of power required by Rimatomics energy weapons. They are housed in a waterproof container and charged with excess power like a standard battery. We recommend using transformers to create isolated powernets for your PPC's and weapon arrays -->
+  <EnergyWeapons7.description>Bir PPC inşa et ve SACS ile aynı güç şebekesine bağla.\n\nBu ultra kapasitörler standart pillerden çok daha verimlidir ve Rimatomics enerji silahlarının ihtiyaç duyduğu yüksek anlık gücü sağlamak üzere tasarlanmıştır. Su geçirmez bir muhafaza içindedirler ve standart bir pil gibi fazla güçle şarj olurlar. PPC'ler ve silah dizilimleri için izole güç şebekeleri oluşturmak amacıyla trafo kullanmanı öneririz.</EnergyWeapons7.description>
+  <!-- EN: Research the ADS -->
+  <ADS1.label>ADS'yi araştır</ADS1.label>
+  <!-- EN: A skilled researcher needs to study the designs and learn how the ADS works before we can build our own -->
+  <ADS1.description>Kendi modellerimizi inşa edebilmeden önce yetenekli bir araştırmacı tasarımları incelemeli ve ADS'nin nasıl çalıştığını öğrenmelidir.</ADS1.description>
+  <!-- EN: Experiment with energy weapons -->
+  <ADS2.label>Enerji silahlarıyla deney yap</ADS2.label>
+  <!-- EN: Researchers must perform experiments using the new weapons research bench and lay the foundations for future projects, Rimatomics energy weapons are not plug and play and the technology must be tested and understood.\nExperimentation steps can be dangerous -->
+  <ADS2.description>Araştırmacılar yeni silah araştırma tezgahını kullanarak deneyler yapmalı ve gelecekteki projelerin temelini atmalıdır. Rimatomics enerji silahları tak-çalıştır değildir; teknolojinin test edilip anlaşılması gerekir.\nDeney adımları tehlikeli olabilir.</ADS2.description>
+  <!-- EN: Construct a prototype ADS -->
+  <ADS4.label>Prototip ADS inşa et</ADS4.label>
+  <!-- EN: Construct a prototype version of the ADS. Prototype weapons have a high chance of failure! Recommend using isolated power nets and keeping safe distance with adequate fireproofing -->
+  <ADS4.description>ADS'nin prototip bir sürümünü inşa et. Prototip silahların arızalanma ihtimali yüksektir! İzole güç şebekeleri kullanılması, yeterli yangın yalıtımı yapılması ve güvenli mesafede durulması önerilir.</ADS4.description>
+  <!-- EN: Gather weapons data -->
+  <ADS5.label>Silah verisi topla</ADS5.label>
+  <!-- EN: Test fire the ADS on any living targets to gather weapons data -->
+  <ADS5.description>Silah verisi toplamak için ADS'yi herhangi bir canlı hedef üzerinde test et.</ADS5.description>
+  <!-- EN: Research tesla coils -->
+  <TeslaCoil1.label>Tesla Bobinlerini araştır</TeslaCoil1.label>
+  <!-- EN: A skilled researcher needs to study the designs and learn how the tesla coil works before we can build our own -->
+  <TeslaCoil1.description>Kendi modellerimizi inşa edebilmeden önce yetenekli bir araştırmacı tasarımları incelemeli ve Tesla Bobininin nasıl çalıştığını öğrenmelidir.</TeslaCoil1.description>
+  <!-- EN: Experiment with energy weapons -->
+  <TeslaCoil2.label>Enerji silahlarıyla deney yap</TeslaCoil2.label>
+  <!-- EN: Researchers must perform experiments using the new weapons research bench and lay the foundations for future projects, Rimatomics energy weapons are not plug and play and the technology must be tested and understood.\nExperimentation steps can be dangerous -->
+  <TeslaCoil2.description>Araştırmacılar yeni silah araştırma tezgahını kullanarak deneyler yapmalı ve gelecekteki projelerin temelini atmalıdır. Rimatomics enerji silahları tak-çalıştır değildir; teknolojinin test edilip anlaşılması gerekir.\nDeney adımları tehlikeli olabilir.</TeslaCoil2.description>
+  <!-- EN: Construct a prototype Tesla Coil -->
+  <TeslaCoil4.label>Prototip Tesla Bobini inşa et</TeslaCoil4.label>
+  <!-- EN: Construct a prototype version of the Tesla Coil. Prototype weapons have a high chance of failure! Recommend using isolated power nets and keeping safe distance with adequate fireproofing -->
+  <TeslaCoil4.description>Tesla Bobini'nin prototip bir sürümünü inşa et. Prototip silahların arızalanma ihtimali yüksektir! İzole güç şebekeleri kullanılması, yeterli yangın yalıtımı yapılması ve güvenli mesafede durulması önerilir.</TeslaCoil4.description>
+  <!-- EN: Gather weapons data -->
+  <TeslaCoil5.label>Silah verisi topla</TeslaCoil5.label>
+  <!-- EN: Test fire the Tesla coil on any targets to gather weapons data -->
+  <TeslaCoil5.description>Silah verisi toplamak için Tesla Bobini'ni herhangi bir hedef üzerinde test et.</TeslaCoil5.description>
+  <!-- EN: Research the HEL -->
+  <HEL1.label>HEL'i araştır</HEL1.label>
+  <!-- EN: A skilled researcher needs to study the designs and learn how the HEL works before we can build our own -->
+  <HEL1.description>Kendi modellerimizi inşa edebilmeden önce yetenekli bir araştırmacı tasarımları incelemeli ve HEL'in nasıl çalıştığını öğrenmelidir.</HEL1.description>
+  <!-- EN: Experiment with energy weapons -->
+  <HEL2.label>Enerji silahlarıyla deney yap</HEL2.label>
+  <!-- EN: Researchers must perform experiments using the new weapons research bench and lay the foundations for future projects, Rimatomics energy weapons are not plug and play and the technology must be tested and understood.\nExperimentation steps can be dangerous -->
+  <HEL2.description>Araştırmacılar yeni silah araştırma tezgahını kullanarak deneyler yapmalı ve gelecekteki projelerin temelini atmalıdır. Rimatomics enerji silahları tak-çalıştır değildir; teknolojinin test edilip anlaşılması gerekir.\nDeney adımları tehlikeli olabilir.</HEL2.description>
+  <!-- EN: Construct a prototype HEL -->
+  <HEL4.label>Prototip HEL inşa et</HEL4.label>
+  <!-- EN: Construct a prototype version of the HEL. Prototype weapons have a high chance of failure! Recommend using isolated power nets and keeping safe distance with adequate fireproofing -->
+  <HEL4.description>HEL'in prototip bir sürümünü inşa et. Prototip silahların arızalanma ihtimali yüksektir! İzole güç şebekeleri kullanılması, yeterli yangın yalıtımı yapılması ve güvenli mesafede durulması önerilir.</HEL4.description>
+  <!-- EN: Gather weapons data -->
+  <HEL5.label>Silah verisi topla</HEL5.label>
+  <!-- EN: Test fire the HEL on artillary targets to gather weapons data, you can use the weapons console to change its target aquisition to include friendly shells -->
+  <HEL5.description>Silah verisi toplamak için HEL'i topçu mermisi hedefleri üzerinde test et. Hedef tespit ayarlarını dost mermileri de kapsayacak şekilde değiştirmek için silah konsolunu kullanabilirsin.</HEL5.description>
+  <!-- EN: Research the Punisher -->
+  <Railgun1.label>Punisher'ı araştır</Railgun1.label>
+  <!-- EN: A skilled researcher needs to study the designs and learn how the Punisher works before we can build our own -->
+  <Railgun1.description>Kendi modellerimizi inşa edebilmeden önce yetenekli bir araştırmacı tasarımları incelemeli ve Punisher'ın nasıl çalıştığını öğrenmelidir.</Railgun1.description>
+  <!-- EN: Experiment with energy weapons -->
+  <Railgun2.label>Enerji silahlarıyla deney yap</Railgun2.label>
+  <!-- EN: Researchers must perform experiments using the new weapons research bench and lay the foundations for future projects, Rimatomics energy weapons are not plug and play and the technology must be tested and understood.\nExperimentation steps can be dangerous -->
+  <Railgun2.description>Araştırmacılar yeni silah araştırma tezgahını kullanarak deneyler yapmalı ve gelecekteki projelerin temelini atmalıdır. Rimatomics enerji silahları tak-çalıştır değildir; teknolojinin test edilip anlaşılması gerekir.\nDeney adımları tehlikeli olabilir.</Railgun2.description>
+  <!-- EN: Construct a prototype Punisher -->
+  <Railgun4.label>Prototip Punisher inşa et</Railgun4.label>
+  <!-- EN: Construct a prototype version of the Punisher. Prototype weapons have a high chance of failure! Recommend using isolated power nets and keeping safe distance with adequate fireproofing -->
+  <Railgun4.description>Punisher'ın prototip bir sürümünü inşa et. Prototip silahların arızalanma ihtimali yüksektir! İzole güç şebekeleri kullanılması, yeterli yangın yalıtımı yapılması ve güvenli mesafede durulması önerilir.</Railgun4.description>
+  <!-- EN: Gather weapons data -->
+  <Railgun5.label>Silah verisi topla</Railgun5.label>
+  <!-- EN: Test fire the Punisher on any targets to gather weapons data. You can craft Sabot rounds at a Rimatomics machining table -->
+  <Railgun5.description>Silah verisi toplamak için Punisher'ı herhangi bir hedef üzerinde test et. Sabot mühimmatlarını Rimatomics işleme tezgahında üretebilirsin.</Railgun5.description>
+  <!-- EN: Gather weapons data -->
+  <Railgun6.label>Silah verisi topla</Railgun6.label>
+  <!-- EN: Test the fire mission functionality of the Punisher. You must send scouts to another map, then select the prototype Punisher and click Fire Mission -->
+  <Railgun6.description>Punisher'ın Fire Mission işlevselliğini test et. Başka bir haritaya gözcüler göndermeli, ardından prototip Punisher'ı seçip Fire Mission'a tıklamalısın.</Railgun6.description>
+  <!-- EN: Research the Obelisk -->
+  <Obelisk1.label>Dikilitaş'ı araştır</Obelisk1.label>
+  <!-- EN: A skilled researcher needs to study the designs and learn how the Obelisk works before we can build our own -->
+  <Obelisk1.description>Kendi modellerimizi inşa edebilmeden önce yetenekli bir araştırmacı tasarımları incelemeli ve Dikilitaş'ın nasıl çalıştığını öğrenmelidir.</Obelisk1.description>
+  <!-- EN: Experiment with energy weapons -->
+  <Obelisk2.label>Enerji silahlarıyla deney yap</Obelisk2.label>
+  <!-- EN: Researchers must perform experiments using the new weapons research bench and lay the foundations for future projects, Rimatomics energy weapons are not plug and play and the technology must be tested and understood.\nExperimentation steps can be dangerous -->
+  <Obelisk2.description>Araştırmacılar yeni silah araştırma tezgahını kullanarak deneyler yapmalı ve gelecekteki projelerin temelini atmalıdır. Rimatomics enerji silahları tak-çalıştır değildir; teknolojinin test edilip anlaşılması gerekir.\nDeney adımları tehlikeli olabilir.</Obelisk2.description>
+  <!-- EN: Construct an Obelisk -->
+  <Obelisk4.label>Dikilitaş inşa et</Obelisk4.label>
+  <!-- EN: Construct a prototype version of the Obelisk, Prototype weapons have a high chance of failure! Recommend using isolated power nets and keeping safe distance with adequate fireproofing -->
+  <Obelisk4.description>Dikilitaş'ın prototip bir sürümünü inşa et. Prototip silahların arızalanma ihtimali yüksektir! İzole güç şebekeleri kullanılması, yeterli yangın yalıtımı yapılması ve güvenli mesafede durulması önerilir.</Obelisk4.description>
+  <!-- EN: Gather weapons data -->
+  <Obelisk5.label>Silah verisi topla</Obelisk5.label>
+  <!-- EN: Test fire the Obelisk on any targets to collect data -->
+  <Obelisk5.description>Veri toplamak için Dikilitaş'ı herhangi bir hedef üzerinde test et.</Obelisk5.description>
+  <!-- EN: Research the Marauder -->
+  <Marauder1.label>Yağmacı'yı araştır</Marauder1.label>
+  <!-- EN: A skilled researcher needs to study the designs and learn how the Marauder works before we can build our own -->
+  <Marauder1.description>Kendi modellerimizi inşa edebilmeden önce yetenekli bir araştırmacı tasarımları incelemeli ve Yağmacı'nın nasıl çalıştığını öğrenmelidir.</Marauder1.description>
+  <!-- EN: Experiment with energy weapons -->
+  <Marauder2.label>Enerji silahlarıyla deney yap</Marauder2.label>
+  <!-- EN: Researchers must perform experiments using the new weapons research bench and lay the foundations for future projects, Rimatomics energy weapons are not plug and play and the technology must be tested and understood.\nExperimentation steps can be dangerous -->
+  <Marauder2.description>Araştırmacılar yeni silah araştırma tezgahını kullanarak deneyler yapmalı ve gelecekteki projelerin temelini atmalıdır. Rimatomics enerji silahları tak-çalıştır değildir; teknolojinin test edilip anlaşılması gerekir.\nDeney adımları tehlikeli olabilir.</Marauder2.description>
+  <!-- EN: Construct a prototype Marauder -->
+  <Marauder4.label>Prototip Yağmacı inşa et</Marauder4.label>
+  <!-- EN: Construct a prototype version of the Marauder. Prototype weapons have a high chance of failure! Recommend using isolated power nets and keeping safe distance with adequate fireproofing -->
+  <Marauder4.description>Yağmacı'nın prototip bir sürümünü inşa et. Prototip silahların arızalanma ihtimali yüksektir! İzole güç şebekeleri kullanılması, yeterli yangın yalıtımı yapılması ve güvenli mesafede durulması önerilir.</Marauder4.description>
+  <!-- EN: Gather weapons data -->
+  <Marauder5.label>Silah verisi topla</Marauder5.label>
+  <!-- EN: Test fire the Marauder to gather weapons data. -->
+  <Marauder5.description>Silah verisi toplamak için Yağmacı'yı test et.</Marauder5.description>
+  <!-- EN: Research energy weapons -->
+  <EnergyShields1.label>Enerji kalkanlarını araştır</EnergyShields1.label>
+  <!-- EN: A skilled researcher needs to study how Rimatomics energy shields work -->
+  <EnergyShields1.description>Yetenekli bir araştırmacı, Rimatomics enerji kalkanlarının nasıl çalıştığını incelemelidir.</EnergyShields1.description>
+  <!-- EN: Experiment with energy weapons -->
+  <EnergyShields2.label>Enerji silahlarıyla deney yap</EnergyShields2.label>
+  <!-- EN: Researchers must perform practical experiments using the weapons research bench, Rimatomics energy shields are not plug and play and the technology must be tested and understood.\nExperimentation steps can be dangerous -->
+  <EnergyShields2.description>Araştırmacılar silah araştırma tezgahını kullanarak pratik deneyler yapmalıdır. Rimatomics enerji kalkanları tak-çalıştır değildir; teknolojinin test edilip anlaşılması gerekir.\nDeney adımları tehlikeli olabilir.</EnergyShields2.description>
+</LanguageData>

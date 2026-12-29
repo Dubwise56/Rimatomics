@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Flash blindness -->
+  <FlashBlindness.label>Geçici körlük</FlashBlindness.label>
+  <!-- EN: Flash blindness -->
+  <FlashBlindness.description>Çok parlak bir ışık kaynağına maruziyetten doğan bir körlük. Birkaç saat içinde düzelicek.</FlashBlindness.description>
+  <!-- EN: rectal core -->
+  <RectalCoring.label>Rektal kanser</RectalCoring.label>
+  <!-- EN: rectal core -->
+  <RectalCoring.description>Var olan kanser türleri arasında en ölümcül ve tehlikeli olanı. Tedavisi yok.</RectalCoring.description>
+  <!-- EN: extreme -->
+  <RectalCoring.stages.0.label>Kritik</RectalCoring.stages.0.label>
+  <!-- EN: exsanguination -->
+  <Exsanguination.label>Kan kaybı</Exsanguination.label>
+  <!-- EN: exsanguination -->
+  <Exsanguination.description>Kan kaybı</Exsanguination.description>
+  <!-- EN: extreme -->
+  <Exsanguination.stages.0.label>extreme</Exsanguination.stages.0.label>
+  <!-- EN: Fatal Radiation Exposure -->
+  <FatalRad.label>Radyasyona ölümcül derecede maruziyet</FatalRad.label>
+  <!-- EN: Fatal Radiation Exposure -->
+  <FatalRad.description>Radyasyona ölümcül derecede maruziyet</FatalRad.description>
+  <!-- EN: initial -->
+  <FatalRad.stages.0.label>Hafif</FatalRad.stages.0.label>
+  <!-- EN: advanced -->
+  <FatalRad.stages.1.label>Gelişmiş</FatalRad.stages.1.label>
+  <!-- EN: near death -->
+  <FatalRad.stages.2.label>Ölüm Döşeği</FatalRad.stages.2.label>
+  <!-- EN: dead -->
+  <FatalRad.stages.3.label>Ölü</FatalRad.stages.3.label>
+  <!-- EN: radiation sickness -->
+  <RimatomicsRadiation.description>radyasyon zehirlenmesi</RimatomicsRadiation.description>
+  <!-- EN: radiation sickness -->
+  <RimatomicsRadiation.label>radyasyon zehirlenmesi</RimatomicsRadiation.label>
+  <!-- EN: initial-hidden -->
+  <RimatomicsRadiation.stages.0.label>hafif-gizli</RimatomicsRadiation.stages.0.label>
+  <!-- EN: initial -->
+  <RimatomicsRadiation.stages.1.label>hafif</RimatomicsRadiation.stages.1.label>
+  <!-- EN: minor -->
+  <RimatomicsRadiation.stages.2.label>minör</RimatomicsRadiation.stages.2.label>
+  <!-- EN: moderate -->
+  <RimatomicsRadiation.stages.3.label>Orta</RimatomicsRadiation.stages.3.label>
+  <!-- EN: serious -->
+  <RimatomicsRadiation.stages.4.label>Ciddi</RimatomicsRadiation.stages.4.label>
+  <!-- EN: extreme -->
+  <RimatomicsRadiation.stages.5.label>Aşkın</RimatomicsRadiation.stages.5.label>
+  <!-- EN: radiation buildup -->
+  <RadiationIncurable.description>Radyasyon birikimi</RadiationIncurable.description>
+  <!-- EN: radiation buildup -->
+  <RadiationIncurable.label>Radyasyon birikimi</RadiationIncurable.label>
+  <!-- EN: initial-hidden -->
+  <RadiationIncurable.stages.0.label>hafif-gizli</RadiationIncurable.stages.0.label>
+  <!-- EN: initial -->
+  <RadiationIncurable.stages.1.label>hafif</RadiationIncurable.stages.1.label>
+  <!-- EN: minor -->
+  <RadiationIncurable.stages.2.label>minör</RadiationIncurable.stages.2.label>
+  <!-- EN: moderate -->
+  <RadiationIncurable.stages.3.label>orta</RadiationIncurable.stages.3.label>
+  <!-- EN: serious -->
+  <RadiationIncurable.stages.4.label>ciddi</RadiationIncurable.stages.4.label>
+  <!-- EN: extreme -->
+  <RadiationIncurable.stages.5.label>aşkın</RadiationIncurable.stages.5.label>
+  <!-- EN: Radiation damage -->
+  <RadiationMechanoid.description>Radyasyon hasarı</RadiationMechanoid.description>
+  <!-- EN: radiation damage -->
+  <RadiationMechanoid.label>radyasyon hasarı</RadiationMechanoid.label>
+  <!-- EN: initial-hidden -->
+  <RadiationMechanoid.stages.0.label>initial-hidden</RadiationMechanoid.stages.0.label>
+  <!-- EN: initial -->
+  <RadiationMechanoid.stages.1.label>hafif</RadiationMechanoid.stages.1.label>
+  <!-- EN: minor -->
+  <RadiationMechanoid.stages.2.label>minör</RadiationMechanoid.stages.2.label>
+  <!-- EN: moderate -->
+  <RadiationMechanoid.stages.3.label>orta</RadiationMechanoid.stages.3.label>
+  <!-- EN: serious -->
+  <RadiationMechanoid.stages.4.label>ciddi</RadiationMechanoid.stages.4.label>
+  <!-- EN: extreme -->
+  <RadiationMechanoid.stages.5.label>aşkın</RadiationMechanoid.stages.5.label>
+  <!-- EN: active denial burn -->
+  <ADSPain.label>ADS yarası</ADSPain.label>
+  <!-- EN: Intense burning pain in the skin from an active denial system beam. It causes no real injury and fades within a few hours. -->
+  <ADSPain.description>ADS lazeri tarafından deriye verilen yoğun bir acı. Hiçbir gerçek yaraya sebep olmaz ve birkaç saate tamamen iyileşir.</ADSPain.description>
+  
+  <!-- EN: minor -->
+  <ADSPain.stages.0.label>hafif</ADSPain.stages.0.label>
+  <!-- EN: moderate -->
+  <ADSPain.stages.1.label>orta</ADSPain.stages.1.label>
+  <!-- EN: serious -->
+  <ADSPain.stages.2.label>ciddi</ADSPain.stages.2.label>
+  <!-- EN: extreme -->
+  <ADSPain.stages.3.label>aşkın</ADSPain.stages.3.label>
+</LanguageData>

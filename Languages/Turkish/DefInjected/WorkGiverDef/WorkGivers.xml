@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Load sabot rounds -->
+  <LoadRailgunMagazine.label>Sabot mermisini doldur</LoadRailgunMagazine.label>
+  <!-- EN: load -->
+  <LoadRailgunMagazine.verb>doldur</LoadRailgunMagazine.verb>
+  <!-- EN: loading -->
+  <LoadRailgunMagazine.gerund>dolduruluyor</LoadRailgunMagazine.gerund>
+  <!-- EN: Load silo -->
+  <LoadSilo.label>Siloyu doldur</LoadSilo.label>
+  <!-- EN: load -->
+  <LoadSilo.verb>doldur</LoadSilo.verb>
+  <!-- EN: loading -->
+  <LoadSilo.gerund>dolduruluyor</LoadSilo.gerund>
+  <!-- EN: Load fuel -->
+  <LoadFuelModule.label>Yakıtı yükle</LoadFuelModule.label>
+  <!-- EN: load fuel into -->
+  <LoadFuelModule.verb>yakıt yükle</LoadFuelModule.verb>
+  <!-- EN: loading fuel into -->
+  <LoadFuelModule.gerund>yakıt yükleniyor</LoadFuelModule.gerund>
+  <!-- EN: Load spent fuel -->
+  <LoadSpentFuel.label>Tükenmiş yakıtı yükle</LoadSpentFuel.label>
+  <!-- EN: load -->
+  <LoadSpentFuel.verb>yükle</LoadSpentFuel.verb>
+  <!-- EN: loading -->
+  <LoadSpentFuel.gerund>yükleniyor</LoadSpentFuel.gerund>
+  <!-- EN: Load chemfuel -->
+  <LoadProcChemFuel.label>Kimyakıt doldur</LoadProcChemFuel.label>
+  <!-- EN: load -->
+  <LoadProcChemFuel.verb>doldur</LoadProcChemFuel.verb>
+  <!-- EN: loading -->
+  <LoadProcChemFuel.gerund>dolduruluyor</LoadProcChemFuel.gerund>
+  <!-- EN: Remove plutonium -->
+  <UnloadPlutonium.label>Plütonyumu çıkar</UnloadPlutonium.label>
+  <!-- EN: unload -->
+  <UnloadPlutonium.verb>çıkar</UnloadPlutonium.verb>
+  <!-- EN: unloading -->
+  <UnloadPlutonium.gerund>çıkarılıyor</UnloadPlutonium.gerund>
+  <!-- EN: Remove fuel -->
+  <RemoveFuelModule.label>Yakıtı çıkar</RemoveFuelModule.label>
+  <!-- EN: remove fuel from -->
+  <RemoveFuelModule.verb>yakıtı çıkar</RemoveFuelModule.verb>
+  <!-- EN: removing fuel from -->
+  <RemoveFuelModule.gerund>yakıt çıkarılıyor</RemoveFuelModule.gerund>
+  <!-- EN: Upgrade Rimatomics buildings -->
+  <UpgradeBuilding.label>Rimatomics yapılarını yükselt</UpgradeBuilding.label>
+  <!-- EN: Upgrade -->
+  <UpgradeBuilding.verb>yükselt</UpgradeBuilding.verb>
+  <!-- EN: upgrading -->
+  <UpgradeBuilding.gerund>yükseltiliyor</UpgradeBuilding.gerund>
+  <!-- EN: Do bills at nuclear machining table -->
+  <DoBillsTableNuclear.label>Rimatomics işleme tezgahında çalış</DoBillsTableNuclear.label>
+  <!-- EN: work -->
+  <DoBillsTableNuclear.verb>çalış</DoBillsTableNuclear.verb>
+  <!-- EN: working at -->
+  <DoBillsTableNuclear.gerund>çalışılıyor</DoBillsTableNuclear.gerund>
+  <!-- EN: Do research -->
+  <RimatomicsCrafting.label>Araştırma yap</RimatomicsCrafting.label>
+  <!-- EN: research -->
+  <RimatomicsCrafting.verb>araştır</RimatomicsCrafting.verb>
+  <!-- EN: researching at -->
+  <RimatomicsCrafting.gerund>araştırılıyor</RimatomicsCrafting.gerund>
+  <!-- EN: Do rimatomics research -->
+  <RimatomicsResearch.label>Rimatomics araştırması yap</RimatomicsResearch.label>
+  <!-- EN: rimatomics research -->
+  <RimatomicsResearch.verb>Rimatomics araştırması yap</RimatomicsResearch.verb>
+  <!-- EN: researching at -->
+  <RimatomicsResearch.gerund>araştırılıyor</RimatomicsResearch.gerund>
+  <!-- EN: Do Supervise research -->
+  <RimatomicsSuperviseResearch.label>Araştırmayı denetle</RimatomicsSuperviseResearch.label>
+  <!-- EN: Supervise research -->
+  <RimatomicsSuperviseResearch.verb>araştırmayı denetle</RimatomicsSuperviseResearch.verb>
+  <!-- EN: researching at -->
+  <RimatomicsSuperviseResearch.gerund>denetleniyor</RimatomicsSuperviseResearch.gerund>
+  <!-- EN: Do Rimatomics construction -->
+  <RimatomicsConstruction.label>Rimatomics inşaatı yap</RimatomicsConstruction.label>
+  <!-- EN: Construct -->
+  <RimatomicsConstruction.verb>inşa et</RimatomicsConstruction.verb>
+  <!-- EN: Constructing -->
+  <RimatomicsConstruction.gerund>inşa ediliyor</RimatomicsConstruction.gerund>
+</LanguageData>

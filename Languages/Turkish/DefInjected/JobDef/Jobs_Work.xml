@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Researching at TargetA. -->
+  <RimatomicsResearch.reportString>TargetA üzerinde araştırma yapıyor.</RimatomicsResearch.reportString>
+  <!-- EN: Constructing TargetA. -->
+  <SuperviseConstruction.reportString>TargetA inşa ediyor.</SuperviseConstruction.reportString>
+  <!-- EN: Researching at TargetA. -->
+  <SuperviseResearch.reportString>TargetA üzerinde araştırma yapıyor.</SuperviseResearch.reportString>
+  <!-- EN: Upgrading TargetA. -->
+  <UpgradeBuilding.reportString>TargetA yapısını güncelliyor.</UpgradeBuilding.reportString>
+  <!-- EN: Fleeing TargetA. -->
+  <FleeADS.reportString>TargetA'den kaçıyor.</FleeADS.reportString>
+  <!-- EN: Loading railgun magazine. -->
+  <LoadRailgunMagazine.reportString>Railgun'u dolduruyor.</LoadRailgunMagazine.reportString>
+  <!-- EN: Loading Silo. -->
+  <LoadSilo.reportString>Silo'yu dolduruyor.</LoadSilo.reportString>
+  <!-- EN: Using reactor console. -->
+  <UseReactorConsole.reportString>Reaktör konsolunu kullanıyor.</UseReactorConsole.reportString>
+  <!-- EN: Hauling TargetB to TargetA. -->
+  <HaulModuletoCore.reportString>TargetB'yı TargetA'a götürüyor.</HaulModuletoCore.reportString>
+  <!-- EN: removing fuel rods from TargetA. -->
+  <RemoveFuelModule.reportString>TargetA içindeki yakıt çubuklarını çıkarıyor.</RemoveFuelModule.reportString>
+  <!-- EN: hauling TargetB to TargetA. -->
+  <LoadSpentFuel.reportString>TargetB'yı TargetA'a götürüyor.</LoadSpentFuel.reportString>
+  <!-- EN: removing plutonium from TargetA. -->
+  <UnloadPlutonium.reportString>Plütonyumu TargetA içinden alıyor.</UnloadPlutonium.reportString>
+</LanguageData>

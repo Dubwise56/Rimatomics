@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Rimatomics Trader Cooldown -->
+  <RimatomicsTraderCooldown.label>Rimatomics Ticaret gemisi bekleme süresi</RimatomicsTraderCooldown.label>
+  <!-- EN: Hile -->
+  <RimatomicsTraderCooldown.options.0.label>Hile</RimatomicsTraderCooldown.options.0.label>
+  <!-- EN: 2 gün -->
+  <RimatomicsTraderCooldown.options.1.label>2 gün</RimatomicsTraderCooldown.options.1.label>
+  <!-- EN: 5 gün -->
+  <RimatomicsTraderCooldown.options.2.label>5 gün</RimatomicsTraderCooldown.options.2.label>
+  <!-- EN: 10 gün -->
+  <RimatomicsTraderCooldown.options.3.label>10 gün</RimatomicsTraderCooldown.options.3.label>
+  <!-- EN: 15 gün -->
+  <RimatomicsTraderCooldown.options.4.label>15 gün</RimatomicsTraderCooldown.options.4.label>
+  <!-- EN: 20 gün -->
+  <RimatomicsTraderCooldown.options.5.label>20 gün</RimatomicsTraderCooldown.options.5.label>
+  <!-- EN: 25 gün -->
+  <RimatomicsTraderCooldown.options.6.label>25 gün</RimatomicsTraderCooldown.options.6.label>
+  <!-- EN: 30 gün -->
+  <RimatomicsTraderCooldown.options.7.label>30 gün</RimatomicsTraderCooldown.options.7.label>
+  <!-- EN: Radiation Strength -->
+  <RadiationStrength.label>Radyasyon etkisi</RadiationStrength.label>
+  <!-- EN: Hile -->
+  <RadiationStrength.options.0.label>Hile</RadiationStrength.options.0.label>
+  <!-- EN: 25% -->
+  <RadiationStrength.options.1.label>25%</RadiationStrength.options.1.label>
+  <!-- EN: 50% -->
+  <RadiationStrength.options.2.label>50%</RadiationStrength.options.2.label>
+  <!-- EN: 75% -->
+  <RadiationStrength.options.3.label>75%</RadiationStrength.options.3.label>
+  <!-- EN: 100% -->
+  <RadiationStrength.options.4.label>100%</RadiationStrength.options.4.label>
+  <!-- EN: 125% -->
+  <RadiationStrength.options.5.label>125%</RadiationStrength.options.5.label>
+  <!-- EN: 150% -->
+  <RadiationStrength.options.6.label>150%</RadiationStrength.options.6.label>
+  <!-- EN: 200% -->
+  <RadiationStrength.options.7.label>200%</RadiationStrength.options.7.label>
+  <!-- EN: 300% -->
+  <RadiationStrength.options.8.label>300%</RadiationStrength.options.8.label>
+  <!-- EN: 500% -->
+  <RadiationStrength.options.9.label>500%</RadiationStrength.options.9.label>
+  <!-- EN: 700% -->
+  <RadiationStrength.options.10.label>700%</RadiationStrength.options.10.label>
+  <!-- EN: 1000% -->
+  <RadiationStrength.options.11.label>1000%</RadiationStrength.options.11.label>
+  <!-- EN: Fuel Burn Rate -->
+  <FuelBurnRate.label>Yakıt yanma hızı</FuelBurnRate.label>
+  <!-- EN: Hile -->
+  <FuelBurnRate.options.0.label>Hile</FuelBurnRate.options.0.label>
+  <!-- EN: 25% -->
+  <FuelBurnRate.options.1.label>25%</FuelBurnRate.options.1.label>
+  <!-- EN: 50% -->
+  <FuelBurnRate.options.2.label>50%</FuelBurnRate.options.2.label>
+  <!-- EN: 75% -->
+  <FuelBurnRate.options.3.label>75%</FuelBurnRate.options.3.label>
+  <!-- EN: 100% -->
+  <FuelBurnRate.options.4.label>100%</FuelBurnRate.options.4.label>
+  <!-- EN: 125% -->
+  <FuelBurnRate.options.5.label>125%</FuelBurnRate.options.5.label>
+  <!-- EN: 150% -->
+  <FuelBurnRate.options.6.label>150%</FuelBurnRate.options.6.label>
+  <!-- EN: 200% -->
+  <FuelBurnRate.options.7.label>200%</FuelBurnRate.options.7.label>
+  <!-- EN: 300% -->
+  <FuelBurnRate.options.8.label>300%</FuelBurnRate.options.8.label>
+  <!-- EN: 500% -->
+  <FuelBurnRate.options.9.label>500%</FuelBurnRate.options.9.label>
+  <!-- EN: 700% -->
+  <FuelBurnRate.options.10.label>700%</FuelBurnRate.options.10.label>
+  <!-- EN: 1000% -->
+  <FuelBurnRate.options.11.label>1000%</FuelBurnRate.options.11.label>
+  <!-- EN: Pulse Size Scaling -->
+
+  <PulseSizeScaling.label>Atım boyutu çarpanı</PulseSizeScaling.label>
+  <!-- EN: Hile -->
+  <PulseSizeScaling.options.0.label>Hile</PulseSizeScaling.options.0.label>
+  <!-- EN: 25% -->
+  <PulseSizeScaling.options.1.label>25%</PulseSizeScaling.options.1.label>
+  <!-- EN: 50% -->
+  <PulseSizeScaling.options.2.label>50%</PulseSizeScaling.options.2.label>
+  <!-- EN: 75% -->
+  <PulseSizeScaling.options.3.label>75%</PulseSizeScaling.options.3.label>
+  <!-- EN: 100% -->
+  <PulseSizeScaling.options.4.label>100%</PulseSizeScaling.options.4.label>
+  <!-- EN: 125% -->
+  <PulseSizeScaling.options.5.label>125%</PulseSizeScaling.options.5.label>
+  <!-- EN: 150% -->
+  <PulseSizeScaling.options.6.label>150%</PulseSizeScaling.options.6.label>
+  <!-- EN: 200% -->
+  <PulseSizeScaling.options.7.label>200%</PulseSizeScaling.options.7.label>
+  <!-- EN: 300% -->
+  <PulseSizeScaling.options.8.label>300%</PulseSizeScaling.options.8.label>
+  <!-- EN: 500% -->
+  <PulseSizeScaling.options.9.label>500%</PulseSizeScaling.options.9.label>
+  <!-- EN: 700% -->
+  <PulseSizeScaling.options.10.label>700%</PulseSizeScaling.options.10.label>
+  <!-- EN: 1000% -->
+  <PulseSizeScaling.options.11.label>1000%</PulseSizeScaling.options.11.label>
+  <!-- EN: Plutonium Processing Speed -->
+  <PlutoniumProcessingSpeed.label>Plütonyum işleme hızı</PlutoniumProcessingSpeed.label>
+  <!-- EN: 10% -->
+  <PlutoniumProcessingSpeed.options.0.label>10%</PlutoniumProcessingSpeed.options.0.label>
+  <!-- EN: 25% -->
+  <PlutoniumProcessingSpeed.options.1.label>25%</PlutoniumProcessingSpeed.options.1.label>
+  <!-- EN: 50% -->
+  <PlutoniumProcessingSpeed.options.2.label>50%</PlutoniumProcessingSpeed.options.2.label>
+  <!-- EN: 75% -->
+  <PlutoniumProcessingSpeed.options.3.label>75%</PlutoniumProcessingSpeed.options.3.label>
+  <!-- EN: 100% -->
+  <PlutoniumProcessingSpeed.options.4.label>100%</PlutoniumProcessingSpeed.options.4.label>
+  <!-- EN: 125% -->
+  <PlutoniumProcessingSpeed.options.5.label>125%</PlutoniumProcessingSpeed.options.5.label>
+  <!-- EN: 150% -->
+  <PlutoniumProcessingSpeed.options.6.label>150%</PlutoniumProcessingSpeed.options.6.label>
+  <!-- EN: 200% -->
+  <PlutoniumProcessingSpeed.options.7.label>200%</PlutoniumProcessingSpeed.options.7.label>
+  <!-- EN: 300% -->
+  <PlutoniumProcessingSpeed.options.8.label>300%</PlutoniumProcessingSpeed.options.8.label>
+  <!-- EN: 500% -->
+  <PlutoniumProcessingSpeed.options.9.label>500%</PlutoniumProcessingSpeed.options.9.label>
+  <!-- EN: 700% -->
+  <PlutoniumProcessingSpeed.options.10.label>700%</PlutoniumProcessingSpeed.options.10.label>
+  <!-- EN: 1000% -->
+  <PlutoniumProcessingSpeed.options.11.label>1000%</PlutoniumProcessingSpeed.options.11.label>
+</LanguageData>

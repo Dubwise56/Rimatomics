@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: unfinished Rimatomics item -->
+  <UnfinishedRimatomics.label>tamamlanmamış Rimatomics eşyası</UnfinishedRimatomics.label>
+  <!-- EN: An unfinished Rimatomics item. -->
+  <UnfinishedRimatomics.description>Tamamlanmamış bir Rimatomics eşyası.</UnfinishedRimatomics.description>
+  <!-- EN: Control Rod Actuator -->
+  <ControlRodActuator.label>Kontrol Çubuğu Aktüatörü</ControlRodActuator.label>
+  <!-- EN: Upgrade parts for the Rimatomics nuclear reactor -->
+  <ControlRodActuator.description>Rimatomics nükleer reaktörü için yükseltme parçası</ControlRodActuator.description>
+  <!-- EN: ATOM -->
+  <ATOM.label>ATOM</ATOM.label>
+  <!-- EN: Upgrade module for TACS -->
+  <ATOM.description>TACS için yükseltme modülü</ATOM.description>
+  <!-- EN: SCAD -->
+  <SCAD.label>SCAD</SCAD.label>
+  <!-- EN: Upgrade parts for Rimatomics energy weapons -->
+  <SCAD.description>Rimatomics enerji silahları için yükseltme parçası</SCAD.description>
+  <!-- EN: MEPS -->
+  <MEPS.label>MEPS</MEPS.label>
+  <!-- EN: Upgrade parts for Rimatomics energy weapons -->
+  <MEPS.description>Rimatomics enerji silahları için yükseltme parçası</MEPS.description>
+  <!-- EN: ALC -->
+  <ALC.label>ALC</ALC.label>
+  <!-- EN: Upgrade parts for Rimatomics energy weapons -->
+  <ALC.description>Rimatomics enerji silahları için yükseltme parçası</ALC.description>
+  <!-- EN: ERS -->
+  <ERS.label>ERS</ERS.label>
+  <!-- EN: Upgrade parts for Rimatomics energy weapons -->
+  <ERS.description>Rimatomics enerji silahları için yükseltme parçası</ERS.description>
+  <!-- EN: Drive Actuator -->
+  <DriveActuator.label>Tahrik Aktüatörü</DriveActuator.label>
+  <!-- EN: Upgrade parts for Rimatomics energy weapons -->
+  <DriveActuator.description>Rimatomics enerji silahları için yükseltme parçası</DriveActuator.description>
+  <!-- EN: Targeting Chip -->
+  <TargetingChip.label>Hedefleme Çipi</TargetingChip.label>
+  <!-- EN: Upgrade parts for the Rimatomics Railgun -->
+  <TargetingChip.description>Rimatomics Railgun için yükseltme parçası</TargetingChip.description>
+  <!-- EN: Beam Splitter -->
+  <BeamSplitter.label>Işın Ayırıcı</BeamSplitter.label>
+  <!-- EN: Upgrade parts for the Rimatomics Obelisk. -->
+  <BeamSplitter.description>Rimatomics Obelisk için yükseltme parçası.</BeamSplitter.description>
+  <!-- EN: Lens Module -->
+  <LenseModule.label>Lens Modülü</LenseModule.label>
+  <!-- EN: Upgrade parts for the Rimatomics Obelisk. -->
+  <LenseModule.description>Rimatomics Obelisk için yükseltme parçası.</LenseModule.description>
+</LanguageData>

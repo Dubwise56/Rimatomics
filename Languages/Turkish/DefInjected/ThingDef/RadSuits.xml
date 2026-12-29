@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: radiation mask -->
+  <Apparel_RadiationMask.label>Radyasyon maskesi</Apparel_RadiationMask.label>
+  <!-- EN: Protect against radiation through shielding in the lining, but more importantly by preventing direct contact with or inhalation of radioactive particles or gas. -->
+  <Apparel_RadiationMask.description>Astarındaki koruma katmanıyla, ama daha da önemlisi radyoaktif parçacık veya gazlarla doğrudan teması ve bunların solunmasını engelleyerek radyasyona karşı koruma sağlar.</Apparel_RadiationMask.description>
+  <!-- EN: MOPP mask(Desert) -->
+  <Apparel_MoppMaskDesert.label>MOPP maskesi (Çöl kamuflajlı)</Apparel_MoppMaskDesert.label>
+  <!-- EN: MOPP mask(Woodland) -->
+  <Apparel_MoppMaskWoodland.label>MOPP maskesi (Orman kamuflajlı)</Apparel_MoppMaskWoodland.label>
+  <!-- EN: MOPP mask(Snow) -->
+  <Apparel_MoppMaskSnow.label>MOPP maskesi (Kar kamuflajlı)</Apparel_MoppMaskSnow.label>
+  <!-- EN: radiation suit -->
+  <Apparel_RadiationSuit.label>Radyasyon giysisi</Apparel_RadiationSuit.label>
+  <!-- EN: A suit that protects against radiation through shielding in the lining. -->
+  <Apparel_RadiationSuit.description>Astarındaki koruma katmanıyla radyasyona karşı koruma sağlayan bir giysi.</Apparel_RadiationSuit.description>
+  <!-- EN: MOPP suit(Desert) -->
+  <Apparel_MoppSuitDesert.label>MOPP giysisi (Çöl kamuflajlı)</Apparel_MoppSuitDesert.label>
+  <!-- EN: MOPP suit(Woodland) -->
+  <Apparel_MoppSuitWoodland.label>MOPP giysisi (Orman kamuflajlı)</Apparel_MoppSuitWoodland.label>
+  <!-- EN: MOPP suit(Snow) -->
+  <Apparel_MoppSuitSnow.label>MOPP giysisi (Kar kamuflajlı)</Apparel_MoppSuitSnow.label>
+</LanguageData>
