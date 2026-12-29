@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Upgrade -->
+  <ATOMProject.ProjTypeLabel>Yükseltme</ATOMProject.ProjTypeLabel>
+  <!-- EN: The Advanced Threat Detection module (ATOM) is an upgrade module for the TACS, when installed it it significantly increases the power usage increasing its range and scanning power, and making it possible to detect threats at much greater distances, acting as an early warning system for potential attacks. Airborne attacks will leave little room for warning, and smaller groups of ground units will be hard to detect, but large ground based fighting forces will be easily detected. False positives may be possible when using the system. -->
+  <ATOMProject.ResearchDesc>Gelişmiş Tehdit Algılama modülü (ATOM), TACS için bir yükseltme modülüdür; kurulduğunda güç tüketimini önemli ölçüde artırarak menzilini ve tarama gücünü yükseltir ve tehditlerin çok daha uzak mesafelerden tespit edilmesini sağlayarak olası saldırılar için erken uyarı sistemi görevi görür. Hava saldırıları uyarı için çok az zaman bırakır ve küçük kara birliklerini tespit etmek zor olur, ancak büyük kara kuvvetleri kolayca tespit edilir. Sistemi kullanırken yanlış alarmlar (hatalı pozitifler) oluşabilir.</ATOMProject.ResearchDesc>
+  <!-- EN: You can now produce ATOM modules at the Rimatomics machining table, to install them select a TACS and toggle the ATOM button\n\nThe ATOM module must be manually installed in each new TACS -->
+  <ATOMProject.ResearchDescDisc>Artık Rimatomics işleme tezgahında ATOM modülleri üretebilirsiniz. Kurmak için bir TACS seçin ve ATOM düğmesini açın.\n\nATOM modülü her yeni TACS'e manuel olarak kurulmalıdır.</ATOMProject.ResearchDescDisc>
+  <!-- EN: ATOM -->
+  <ATOMProject.ResearchLabel>ATOM</ATOMProject.ResearchLabel>
+  
+  <!-- EN: Upgrade -->
+  <ResearchALC.ProjTypeLabel>Yükseltme</ResearchALC.ProjTypeLabel>
+  <!-- EN: The Advanced Liquid Cooler (ALC) is a universal cooling system designed to work with all Rimatomics energy weapons, by increasing the cooling capacity of the weapon and its power deliver systems, cooldown times can be reduced. -->
+  <ResearchALC.ResearchDesc>Gelişmiş Sıvı Soğutucu (ALC), tüm Rimatomics enerji silahlarıyla çalışmak üzere tasarlanmış evrensel bir soğutma sistemidir. Silahın ve güç iletim sistemlerinin soğutma kapasitesini artırarak bekleme sürelerini kısaltır.</ResearchALC.ResearchDesc>
+  <!-- EN: You can now produce ALC modules at the Rimatomics machining table, to install them into a Rimatomics energy weapon select the weapon and toggle the ALC button on -->
+  <ResearchALC.ResearchDescDisc>Artık Rimatomics işleme tezgahında ALC modülleri üretebilirsiniz. Bir Rimatomics enerji silahına kurmak için silahı seçin ve ALC düğmesini açın.</ResearchALC.ResearchDescDisc>
+  <!-- EN: ALC -->
+  <ResearchALC.ResearchLabel>ALC</ResearchALC.ResearchLabel>
+  <!-- EN: Cooldown -15% -->
+  <ResearchALC.stats.0>Bekleme Süresi -%15</ResearchALC.stats.0>
+  
+  <!-- EN: Upgrade -->
+  <ResearchControlRodActuators.ProjTypeLabel>Yükseltme</ResearchControlRodActuators.ProjTypeLabel>
+  <!-- EN: Increase the speed of the control rods, this increases the responsiveness of flux level changes, and increases the shutdown speed -->
+  <ResearchControlRodActuators.ResearchDesc>Kontrol çubuklarının hızını artırır; bu da akı seviyesi değişikliklerine verilen tepki hızını ve reaktörün kapatılma hızını yükseltir.</ResearchControlRodActuators.ResearchDesc>
+  <!-- EN: You can now produce the Control Rod Actuators at the Rimatomics machining table, to install them into a reactor core select the core and toggle the Control Rod Actuators, the reactor must then be shut down before it can be installed -->
+  <ResearchControlRodActuators.ResearchDescDisc>Artık Rimatomics işleme tezgahında Kontrol Çubuğu Eyleyicileri üretebilirsiniz. Bir reaktör çekirdeğine kurmak için çekirdeği seçin ve Kontrol Çubuğu Eyleyicileri seçeneğini açın; kurulumdan önce reaktörün kapatılması gerekir.</ResearchControlRodActuators.ResearchDescDisc>
+  <!-- EN: Control Rod Actuators -->
+  <ResearchControlRodActuators.ResearchLabel>Kontrol Çubuğu Eyleyicileri</ResearchControlRodActuators.ResearchLabel>
+  <!-- EN: Increases the responsiveness of control rods -->
+  <ResearchControlRodActuators.stats.0>Kontrol çubuklarının tepki hızını artırır</ResearchControlRodActuators.stats.0>
+  
+  <!-- EN: Upgrade -->
+  <ResearchDriveActuator.ProjTypeLabel>Yükseltme</ResearchDriveActuators.ProjTypeLabel>
+  <!-- EN: Improve stabilization accuracy and slew rates for turret based Rimatomics energy weapons. This high torque motor eliminates the need for a gearbox between the motor and load and provides low drive inertia for superior stabilization performance and high stiffness with a backlash free coupling -->
+  <ResearchDriveActuator.ResearchDesc>Taret tabanlı Rimatomics enerji silahları için dengeleme hassasiyetini ve dönüş hızlarını geliştirir. Bu yüksek torklu motor, motor ile yük arasındaki dişli kutusu ihtiyacını ortadan kaldırır; boşluksuz kaplin ile yüksek rijitlik ve üstün dengeleme performansı için düşük tahrik ataleti sağlar.</ResearchDriveActuator.ResearchDesc>
+  <!-- EN: You can now produce Drive Actuators at the Rimatomics machining table, to install them into a turret based energy weapon, select the weapon and designate the Drive Actuator for installation -->
+  <ResearchDriveActuator.ResearchDescDisc>Artık Rimatomics işleme tezgahında Tahrik Eyleyicileri üretebilirsiniz. Taret tabanlı bir enerji silahına kurmak için silahı seçin ve kurulum için Tahrik Eyleyicisi'ni işaretleyin.</ResearchDriveActuator.ResearchDescDisc>
+  <!-- EN: Drive Actuator -->
+  <ResearchDriveActuator.ResearchLabel>Tahrik Eyleyicisi</ResearchDriveActuator.ResearchLabel>
+  <!-- EN: Turret speed 200% -->
+  <ResearchDriveActuator.stats.0>Taret hızı %200</ResearchDriveActuator.stats.0>
+  
+  <!-- EN: Upgrade -->
+  <ResearchERS.ProjTypeLabel>Yükseltme</ResearchERS.ProjTypeLabel>
+  <!-- EN: The Energy Recovery System (ERS) uses a combination of energy recovery techniques to harvest waste kinetic and heat energy and return it to PPC's after a weapon has been fired. -->
+  <ResearchERS.ResearchDesc>Enerji Geri Kazanım Sistemi (ERS), bir silah ateşlendikten sonra boşa giden kinetik ve ısı enerjisini toplamak ve PPC'lere geri döndürmek için çeşitli enerji geri kazanım tekniklerini kullanır.</ResearchERS.ResearchDesc>
+  <!-- EN: You can now produce ERS modules at the Rimatomics machining table, to install them into a Rimatomics energy weapon select the weapon and toggle the ERS button on -->
+  <ResearchERS.ResearchDescDisc>Artık Rimatomics işleme tezgahında ERS modülleri üretebilirsiniz. Bir Rimatomics enerji silahına kurmak için silahı seçin ve ERS düğmesini açın.</ResearchERS.ResearchDescDisc>
+  <!-- EN: ERS -->
+  <ResearchERS.ResearchLabel>ERS</ResearchERS.ResearchLabel>
+  <!-- EN: Pulse Size -15% -->
+  <ResearchERS.stats.0>Darbe Boyutu -%15</ResearchERS.stats.0>
+  
+  <!-- EN: Upgrade -->
+  <ResearchGuidenceSystem.ProjTypeLabel>Yükseltme</ResearchGuidenceSystem.ProjTypeLabel>
+  <!-- EN: Increase the range and reliability of strategic missiles, Test the system by test launching missiles on any target to gather data for analysis. -->
+  <ResearchGuidenceSystem.ResearchDesc>Stratejik füzelerin menzilini ve güvenilirliğini artırın. Analiz için veri toplamak amacıyla herhangi bir hedefe deneme füzesi fırlatarak sistemi test edin.</ResearchGuidenceSystem.ResearchDesc>
+  <!-- EN: The Guidance system upgrades are now complete, all strategic missiless are now automatically equipped with these upgrades and the maximum range is unlimited. -->
+  <ResearchGuidenceSystem.ResearchDescDisc>Güdüm sistemi yükseltmeleri artık tamamlandı. Tüm stratejik füzeler artık bu yükseltmelerle otomatik olarak donatılıyor ve maksimum menzil sınırsız hale geldi.</ResearchGuidenceSystem.ResearchDescDisc>
+  <!-- EN: Guidance System -->
+  <ResearchGuidenceSystem.ResearchLabel>Güdüm Sistemi</ResearchGuidenceSystem.ResearchLabel>
+  
+  <!-- EN: Upgrade -->
+  <ResearchMEPS.ProjTypeLabel>Yükseltme</ResearchMEPS.ProjTypeLabel>
+  <!-- EN: The Modular Electric Power System (MEPS) is an ultra-capacitor that can interface with the power delivery system of any Rimatomics energy weapon to boost its maximum power, the extra power may be handled differently by each energy weapon -->
+  <ResearchMEPS.ResearchDesc>Modüler Elektrik Güç Sistemi (MEPS), maksimum gücünü artırmak için herhangi bir Rimatomics enerji silahının güç iletim sistemine bağlanabilen bir süper kapasitördür; bu ek güç her enerji silahı tarafından farklı şekillerde kullanılabilir.</ResearchMEPS.ResearchDesc>
+  <!-- EN: You can now produce MEPS modules at the Rimatomics machining table, to install them into a Rimatomics energy weapon select the weapon and toggle the MEPS button on\n\nThe MEPS must be manually installed in each new building -->
+  <ResearchMEPS.ResearchDescDisc>Artık Rimatomics işleme tezgahında MEPS modülleri üretebilirsiniz. Bir Rimatomics enerji silahına kurmak için silahı seçin ve MEPS düğmesini açın.\n\nMEPS her yeni yapıya manuel olarak kurulmalıdır.</ResearchMEPS.ResearchDescDisc>
+  <!-- EN: MEPS -->
+  <ResearchMEPS.ResearchLabel>MEPS</ResearchMEPS.ResearchLabel>
+  
+  <!-- EN: Upgrade -->
+  <ResearchObelisk_BeamSplitter.ProjTypeLabel>Yükseltme</ResearchObelisk_BeamSplitter.ProjTypeLabel>
+  <!-- EN: The Obelisks laser can be split using a beam splitter, the secondary beam is tuned to a particular wavelength and polarization state which disables personal shields, the primary beam is delayed by a fraction of a second and then delivered with full power to the target -->
+  <ResearchObelisk_BeamSplitter.ResearchDesc>Dikilitaş'ın lazeri bir ışın bölücü kullanılarak bölünebilir. İkincil ışın, kişisel kalkanları devre dışı bırakan belirli bir dalga boyuna ve polarizasyon durumuna ayarlanır; birincil ışın ise saniyenin kesri kadar geciktirilir ve ardından hedefe tam güçle iletilir.</ResearchObelisk_BeamSplitter.ResearchDesc>
+  <!-- EN: You can now produce Beam splitters's at the Rimatomics machining table, to install them into an Obelisk, select the Obelisk and designate the Beam splitter for installation -->
+  <ResearchObelisk_BeamSplitter.ResearchDescDisc>Artık Rimatomics işleme tezgahında Işın Bölücü üretebilirsiniz. Bir Dikilitaş'a kurmak için Dikilitaş'ı seçin ve kurulum için Işın Bölücü'yü işaretleyin.</ResearchObelisk_BeamSplitter.ResearchDescDisc>
+  <!-- EN: Obelisk Beam Splitter -->
+  <ResearchObelisk_BeamSplitter.ResearchLabel>Dikilitaş Işın Bölücü</ResearchObelisk_BeamSplitter.ResearchLabel>
+  <!-- EN: Breaks shields and spreads the damage -->
+  <ResearchObelisk_BeamSplitter.stats.0>Kalkanları kırar ve hasarı yayar</ResearchObelisk_BeamSplitter.stats.0>
+  
+  <!-- EN: Upgrade -->
+  <ResearchObelisk_LenseModule.ProjTypeLabel>Yükseltme</ResearchObelisk_LenseModule.ProjTypeLabel>
+  <!-- EN: The effective range of the Obelisk can be increased by improving the focusing and collimating of the main beam -->
+  <ResearchObelisk_LenseModule.ResearchDesc>Ana ışının odaklanması ve paralelleştirilmesi geliştirilerek Dikilitaş'ın etkili menzili artırılabilir.</ResearchObelisk_LenseModule.ResearchDesc>
+  <!-- EN: You can now produce Lens Module's at the Rimatomics machining table, to install them into an Obelisk, select the Obelisk and designate the Lens Module for installation -->
+  <ResearchObelisk_LenseModule.ResearchDescDisc>Artık Rimatomics işleme tezgahında Mercek Modülü üretebilirsiniz. Bir Dikilitaş'a kurmak için Dikilitaş'ı seçin ve kurulum için Mercek Modülü'nü işaretleyin.</ResearchObelisk_LenseModule.ResearchDescDisc>
+  <!-- EN: Obelisk Lens Module -->
+  <ResearchObelisk_LenseModule.ResearchLabel>Dikilitaş Mercek Modülü</ResearchObelisk_LenseModule.ResearchLabel>
+  <!-- EN: Range +10 -->
+  <ResearchObelisk_LenseModule.stats.0>Menzil +10</ResearchObelisk_LenseModule.stats.0>
+  <!-- EN: Min Range +10 -->
+  <ResearchObelisk_LenseModule.stats.1>Min. Menzil +10</ResearchObelisk_LenseModule.stats.1>
+  
+  <!-- EN: Upgrade -->
+  <ResearchRailgun_TargetingChip.ProjTypeLabel>Yükseltme</ResearchRailgun_TargetingChip.ProjTypeLabel>
+  <!-- EN: Increase the range and accuracy of the Railgun, Test the system on any targets to gather data for analysis. -->
+  <ResearchRailgun_TargetingChip.ResearchDesc>Raylı topun menzilini ve isabet oranını artırın. Analiz için veri toplamak amacıyla sistemi herhangi bir hedef üzerinde test edin.</ResearchRailgun_TargetingChip.ResearchDesc>
+  <!-- EN: You can now produce Targeting chips at the Rimatomics machining table, to install them into a Railgun, select a Railgun and designate the Targeting chip for installation -->
+  <ResearchRailgun_TargetingChip.ResearchDescDisc>Artık Rimatomics işleme tezgahında Hedefleme Çipi üretebilirsiniz. Bir Raylı Topa kurmak için Raylı Topu seçin ve kurulum için Hedefleme Çipi'ni işaretleyin.</ResearchRailgun_TargetingChip.ResearchDescDisc>
+  <!-- EN: Targeting Chip -->
+  <ResearchRailgun_TargetingChip.ResearchLabel>Hedefleme Çipi</ResearchRailgun_TargetingChip.ResearchLabel>
+  <!-- EN: Fire Mission Spread -50% -->
+  <ResearchRailgun_TargetingChip.stats.0>Ateş Görevi Dağılımı -%50</ResearchRailgun_TargetingChip.stats.0>
+  <!-- EN: Range +10 Tiles -->
+  <ResearchRailgun_TargetingChip.stats.1>Menzil +10 Kare</ResearchRailgun_TargetingChip.stats.1>
+  
+  <!-- EN: Upgrade -->
+  <ResearchSCAD.ProjTypeLabel>Yükseltme</ResearchSCAD.ProjTypeLabel>
+  <!-- EN: The SuperCapacitor Arc Defense system (SCAD) is an additional armour layer which is applied to Rimatomics energy weapons, Comprised of structural composite supercapacitors, the armour protects the weapon by charging with the plating and then releasing an electromagnetic arc discharge which deflects or vaporises incoming projectiles, reducing total damage received by up to 90%. The SCAD is a consumable system with limited uses and will need replacing. -->
+  <ResearchSCAD.ResearchDesc>Süper Kapasitör Ark Savunma sistemi (SCAD), Rimatomics enerji silahlarına uygulanan ek bir zırh katmanıdır. Yapısal kompozit süper kapasitörlerden oluşan bu zırh, kaplama ile şarj olarak ve ardından gelen mermileri saptıran veya buharlaştıran bir elektromanyetik ark deşarjı salarak silahı korur ve alınan toplam hasarı %90'a kadar azaltır. SCAD, sınırlı kullanıma sahip tek kullanımlık bir sistemdir ve değiştirilmesi gerekir.</ResearchSCAD.ResearchDesc>
+  <!-- EN: You can now produce SCAD modules at the Rimatomics machining table, to install them into a Rimatomics energy weapon select the weapon and toggle the SCAD button\n\nThe SCAD must be manually installed in each new building -->
+  <ResearchSCAD.ResearchDescDisc>Artık Rimatomics işleme tezgahında SCAD modülleri üretebilirsiniz. Bir Rimatomics enerji silahına kurmak için silahı seçin ve SCAD düğmesini açın.\n\nSCAD her yeni yapıya manuel olarak kurulmalıdır.</ResearchSCAD.ResearchDescDisc>
+  <!-- EN: SCAD -->
+  <ResearchSCAD.ResearchLabel>SCAD</ResearchSCAD.ResearchLabel>
+  <!-- EN: Adds shielding -->
+  <ResearchSCAD.stats.0>Kalkan ekler</ResearchSCAD.stats.0>
+  
+</LanguageData>

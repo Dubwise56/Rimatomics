@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Energy Weapon -->
+  <ADS.ProjTypeLabel>Enerji Silahı</ADS.ProjTypeLabel>
+  <ADS.ResearchDesc>ADS, alan engelleme, çevre güvenliği ve kalabalık kontrolü için tasarlanmış ölümcül olmayan, hedefe yönelik bir enerji silahıdır. Yaydığı milimetre dalgaları, hedefin derisindeki suyu kaynatarak dayanılmaz bir acıya neden olur. Çalışabilmesi için enerji silahları konsolu, gözetleme radarı ve PPC ile birlikte kullanılması gerekir.</ADS.ResearchDesc>
+  <!-- EN: You are no longer limited to building 1 ADS and existing prototypes are now combat ready -->
+  <ADS.ResearchDescDisc>Artık 1 adet ADS inşa etmekle sınırlı değilsiniz ve mevcut prototipler artık savaşa hazır.</ADS.ResearchDescDisc>
+  <!-- EN: ADS -->
+  <ADS.ResearchLabel>ADS</ADS.ResearchLabel>
+  
+  <!-- EN: Research Facility -->
+  <EnergyShields.ProjTypeLabel>Araştırma Tesisi</EnergyShields.ProjTypeLabel>
+  <!-- EN: Energy shields that uses a combination of lasers, microwaves and arc discharges to create plasma fields which can intercept physical or energy based projectile weapons. A sensor detects a shockwave-producing event, determining a direction and distance of the shockwave relative to a defended target and calculates a firing plan, the device then attenuates the shockwave event using reflection, refraction, dispersion, absorption and momentum transfer -->
+  <EnergyShields.ResearchDesc>Fiziksel veya enerji tabanlı mermileri engelleyebilen plazma alanları oluşturmak için lazer, mikrodalga ve ark deşarjı kombinasyonu kullanan enerji kalkanları. Bir sensör, şok dalgası üreten bir olayı algılar, şok dalgasının korunan hedefe göre yönünü ve mesafesini belirler ve bir ateşleme planı hesaplar; ardından cihaz yansıma, kırılma, dağılma, soğurma ve momentum transferi kullanarak şok dalgasını zayıflatır.</EnergyShields.ResearchDesc>
+  <!-- EN: All of the required technology for using Rimatomics energy shields is available and shield systems are now available for construction -->
+  <EnergyShields.ResearchDescDisc>Rimatomics enerji kalkanlarını kullanmak için gereken tüm teknolojiler mevcut ve kalkan sistemleri artık inşa edilebilir.</EnergyShields.ResearchDescDisc>
+  <!-- EN: Energy Shields -->
+  <EnergyShields.ResearchLabel>Enerji Kalkanları</EnergyShields.ResearchLabel>
+  
+  <!-- EN: Research Facility -->
+  <EnergyWeapons.ProjTypeLabel>Araştırma Tesisi</EnergyWeapons.ProjTypeLabel>
+  <!-- EN: Rimatomics defines the future for high energy weapons systems, Gain a dominant battlefield advantage with our combat proven target designators and next generation energy weapons featuring modular, scalable designs, with 360 degree coverage that identifies, tracks, and defends against enemy troops, missiles, mortars, and long range targets -->
+  <EnergyWeapons.ResearchDesc>Rimatomics, yüksek enerjili silah sistemlerinin geleceğini belirliyor. Düşman birliklerini, füzeleri, havan mermilerini ve uzun menzilli hedefleri tespit eden, takip eden ve bunlara karşı savunma yapan 360 derece görüş açısına sahip, modüler ve ölçeklenebilir tasarımlı yeni nesil enerji silahları ve savaşta kanıtlanmış hedef işaretleyicilerle savaş alanında ezici bir üstünlük kazanın.</EnergyWeapons.ResearchDesc>
+  <!-- EN: All of the required technology for using Rimatomics energy weapons is available and weapon systems are now available for purchase at the research bench -->
+  <EnergyWeapons.ResearchDescDisc>Rimatomics enerji silahlarını kullanmak için gereken tüm teknolojiler mevcut ve silah sistemleri artık Rimatomics araştırma tezgahında satın alınabilir.</EnergyWeapons.ResearchDescDisc>
+  <!-- EN: Energy Weapons -->
+  <EnergyWeapons.ResearchLabel>Enerji Silahları</EnergyWeapons.ResearchLabel>
+  
+  <!-- EN: Energy Weapon -->
+  <HEL.ProjTypeLabel>Enerji Silahı</HEL.ProjTypeLabel>
+  <HEL.ResearchDesc>HEL, havadan gelen mermileri yok etmek için yüksek enerjili lazerler kullanır; gelişmiş sürümleri balistik füzeleri düşürebilir. Çalışabilmesi için enerji silahları konsolu, radar sistemi ve PPC ile birlikte kullanılması gerekir.</HEL.ResearchDesc>
+  <!-- EN: You are no longer limited to building 1 HEL and existing prototypes are now combat ready -->
+  <HEL.ResearchDescDisc>Artık 1 adet HEL inşa etmekle sınırlı değilsiniz ve mevcut prototipler artık savaşa hazır.</HEL.ResearchDescDisc>
+  <!-- EN: HEL -->
+  <HEL.ResearchLabel>HEL</HEL.ResearchLabel>
+  
+  <!-- EN: Energy Weapon -->
+  <Marauder.ProjTypeLabel>Enerji Silahı</Marauder.ProjTypeLabel>
+  <Marauder.ResearchDesc>Yağmacı raylı topu, bir dizi yüksek hızlı plazma halkasını aşırı yüksek hızlarda çok uzak mesafelere fırlatmak için yüksek enerjili elektromanyetik darbeler kullanır. Çalışabilmesi için enerji silahları konsolu, radar sistemi ve PPC ile birlikte kullanılması gerekir.</Marauder.ResearchDesc>
+  <!-- EN: You are no longer limited to building 1 Marauder and existing prototypes are now combat ready -->
+  <Marauder.ResearchDescDisc>Artık 1 adet Yağmacı inşa etmekle sınırlı değilsiniz ve mevcut prototipler artık savaşa hazır.</Marauder.ResearchDescDisc>
+  <!-- EN: Marauder -->
+  <Marauder.ResearchLabel>Yağmacı</Marauder.ResearchLabel>
+  
+  <!-- EN: Energy Weapon -->
+  <Obelisk.ProjTypeLabel>Enerji Silahı</Obelisk.ProjTypeLabel>
+  <Obelisk.ResearchDesc>Dikilitaş, hedefleri yakmak için odaklanmış bir lazer kullanır; yüksek enerji tüketimine, yüksek isabet oranına ve uzun menzile sahiptir. Menzili ve enerji tüketimi ayarlanabilir. Çalışabilmesi için enerji silahları konsolu, gözetleme radarı ve PPC ile birlikte kullanılması gerekir.</Obelisk.ResearchDesc>
+  <!-- EN: You are no longer limited to building 1 Obelisk and existing prototypes are now combat ready -->
+  <Obelisk.ResearchDescDisc>Artık 1 adet Dikilitaş inşa etmekle sınırlı değilsiniz ve mevcut prototipler artık savaşa hazır.</Obelisk.ResearchDescDisc>
+  <!-- EN: Obelisk -->
+  <Obelisk.ResearchLabel>Dikilitaş</Obelisk.ResearchLabel>
+  
+  <!-- EN: Energy Weapon -->
+  <Railgun.ProjTypeLabel>Enerji Silahı</Railgun.ProjTypeLabel>
+  <Railgun.ResearchDesc>Punisher raylı topu, mermileri çok uzak mesafelere fırlatmak için yüksek enerjili elektromanyetik darbeler kullanır ve devasa bir ateş alanına sahiptir. 25 harita karesine kadar uzun menzilli topçu desteği sağlayabilir. Çalışabilmesi için enerji silahları konsolu, radar sistemi ve PPC ile birlikte kullanılması gerekir.</Railgun.ResearchDesc>
+  <!-- EN: You are no longer limited to building 1 Punisher and existing prototypes are now combat ready -->
+  <Railgun.ResearchDescDisc>Artık 1 adet Punisher inşa etmekle sınırlı değilsiniz ve mevcut prototipler artık savaşa hazır.</Railgun.ResearchDescDisc>
+  <!-- EN: Punisher -->
+  <Railgun.ResearchLabel>Punisher</Railgun.ResearchLabel>
+  
+  <!-- EN: Energy Weapon -->
+  <TeslaCoil.ProjTypeLabel>Enerji Silahı</TeslaCoil.ProjTypeLabel>
+  <TeslaCoil.ResearchDesc>Tesla Bobini, kısa menzilde hedeflere hızla ölümcül elektrik akımı gönderebilen basit ama etkili bir enerji silahıdır. Çalışabilmesi için enerji silahları konsolu, radar sistemi ve PPC ile birlikte kullanılması gerekir.</TeslaCoil.ResearchDesc>
+  <!-- EN: You are no longer limited to building 1 Tesla coil and existing prototypes are now combat ready -->
+  <TeslaCoil.ResearchDescDisc>Artık 1 adet Tesla Bobini inşa etmekle sınırlı değilsiniz ve mevcut prototipler artık savaşa hazır.</TeslaCoil.ResearchDescDisc>
+  <!-- EN: Tesla Coil -->
+  <TeslaCoil.ResearchLabel>Tesla Bobini</TeslaCoil.ResearchLabel>
+  
+</LanguageData>

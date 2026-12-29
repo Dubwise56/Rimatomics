@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Sabot Round -->
+  <RailgunSabot.label>Sabot Mermisi</RailgunSabot.label>
+  <!-- EN: A kinetic energy projectile fired from a railgun. -->
+  <RailgunSabot.description>Bir railgun'dan ateşlenen yüksek kinetik enerjili mermi.</RailgunSabot.description>
+  <!-- EN: Sabot Round -->
+  <Bullet_Sabot.label>Sabot mermisi</Bullet_Sabot.label>
+  <!-- EN: DU Sabot Round -->
+  <RailgunSabotDU.label>DU Sabot mermisi</RailgunSabotDU.label>
+  <!-- EN: A kinetic energy projectile fired from a railgun, inert and safe to stockpile. -->
+  <RailgunSabotDU.description>Bir railgun'dan ateşlenen yüksek kinetik enerjili mermi. Etkisiz halde ve güvenle depolanabilir.</RailgunSabotDU.description>
+  <!-- EN: DU Sabot Round -->
+  <Bullet_Sabot_DU.label>DU Sabot mermisi</Bullet_Sabot_DU.label>
+  <!-- EN: sabot incoming -->
+  <SabotRoundIncoming.label>Yaklaşan sabot mermisi!</SabotRoundIncoming.label>
+  <!-- EN: DU sabot incoming -->
+  <DUSabotRoundIncoming.label>Yaklaşan DU sabot mermisi!</DUSabotRoundIncoming.label>
+</LanguageData>

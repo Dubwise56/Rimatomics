@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: CoreBlast -->
+  <CoreBlast.label>Çekirdek Patlaması</CoreBlast.label>
+  <!-- EN: Arc Discharge -->
+  <ArcDischarge.label>Ark Deşarjı</ArcDischarge.label>
+  <!-- EN: Laser Discharge -->
+  <LaserDischarge.label>Lazer Deşarjı</LaserDischarge.label>
+</LanguageData>

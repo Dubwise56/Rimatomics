@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Liberator -->
+  <MissileSilo.label>Kurtarıcı</MissileSilo.label>
+  <!-- EN: The RA-1776b Liberator is a self contained all-in-one strategic missile manufacturing and launching facility with a 5 missile magazine capacity. Requires a manned SACS to function. -->
+  <MissileSilo.description>RA-1776b Kurtarıcı, 5 füzelik şarjör kapasitesine sahip, kendi kendine yeten, hepsi bir arada bir stratejik füze üretim ve fırlatma tesisidir. Çalışması için bir kolonist tarafından kullanılan bir SACS gerektirir.</MissileSilo.description>
+  <!-- EN: notReal -->
+  <notReal.label>notReal</notReal.label>
+</LanguageData>

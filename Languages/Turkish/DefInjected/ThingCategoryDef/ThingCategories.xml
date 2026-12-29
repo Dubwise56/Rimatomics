@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: nuclear -->
+  <BuildingsNuclear.label>nükleer</BuildingsNuclear.label>
+  <!-- EN: nuclear waste -->
+  <NuclearWaste.label>nükleer atık</NuclearWaste.label>
+  <!-- EN: nuclear fuel -->
+  <NuclearFuel.label>nükleer yakıt</NuclearFuel.label>
+  <!-- EN: Rimatomics Product -->
+  <RimatomicsProduct.label>Rimatomics ürünleri</RimatomicsProduct.label>
+  <!-- EN: Sabot Rounds -->
+  <SabotRounds.label>Sabot mermileri</SabotRounds.label>
+  <!-- EN: hazmat -->
+  <Hazmat.label>hazmat</Hazmat.label>
+  <!-- EN: mopp -->
+  <Mopp.label>mopp</Mopp.label>
+</LanguageData>

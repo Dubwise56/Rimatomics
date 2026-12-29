@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Reinforced DU Wall -->
+  <RadiationShielding.label>Güçlendirilmiş DU duvar</RadiationShielding.label>
+  <!-- EN: Very strong wall that is reinforced with depleted uranium, providing full shielding against radiation -->
+  <RadiationShielding.description>Seyreltilmiş uranyumla Güçlendirilmiş çok güçlü bir duvar. Radyasyona karşı tam koruma sağlar.</RadiationShielding.description>
+  <!-- EN: Sarcophagus Type A -->
+  <ReactorSacrophagus.label>A tipi Lahit</ReactorSacrophagus.label>
+  <!-- EN: Sarcophagus Type X -->
+  <ReactorSacrophagusB.label>X tipi Lahit</ReactorSacrophagusB.label>
+  <!-- EN: Sarcophagus Type V -->
+  <ReactorSacrophagusC.label>V tipi Lahit</ReactorSacrophagusC.label>
+
+  
+  <ReactorSacrophagus.description>Çekirdek erimesi olayı geçirmiş bir nükleer reaktörün erimiş çekirdeğini hapsetmek için tasarlanmış beton bir yapı.</ReactorSacrophagus.description>
+  <!-- EN: DU Blast door -->
+  <DU_Blastdoor.label>DU Zırhlı kapı</DU_Blastdoor.label>
+  <!-- EN: Very strong blast doors that are reinforced with depleted uranium, providing full shielding against radiation. -->
+  <DU_Blastdoor.description>Seyreltilmiş uranyumla Güçlendirilmiş çok güçlü bir kapı. Radyasyona karşı tam koruma sağlar.</DU_Blastdoor.description>
+</LanguageData>

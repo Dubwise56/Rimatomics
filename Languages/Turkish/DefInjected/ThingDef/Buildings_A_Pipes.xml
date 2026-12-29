@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: coolant pipe -->
+  <coolingPipe.label>soğutma borusu</coolingPipe.label>
+  <!-- EN: Pipes for pumping coolant from the turbine to cooling systems. -->
+  <coolingPipe.description>Türbinlerden soğutma sistemlerine soğutucu taşıyan boru. Duvarların ve diğer yapıların altına koyulabilir.</coolingPipe.description>
+  <!-- EN: coolant pipe (hidden) -->
+  <coolingPipeHidden.label>soğutma borusu (gizli)</coolingPipeHidden.label>
+  <!-- EN: Hidden pipes for pumping coolant from the turbine to cooling systems. -->
+  <coolingPipeHidden.description>Türbinlerden soğutma sistemlerine soğutucu taşıyan gizli boru. Duvarların ve diğer yapıların altına koyulabilir.</coolingPipeHidden.description>
+  <!-- EN: Coolant valve -->
+  <coolantValve.label>soğutma valfi</coolantValve.label>
+  <!-- EN: Opens or closes connections between coolant pipes. -->
+  <coolantValve.description>Soğutma boruları arasındaki bağlantıyı açar veya kapatır.</coolantValve.description>
+  <!-- EN: Steam pipe -->
+  <steamPipe.label>buhar borusu</steamPipe.label>
+  <!-- EN: Pipes for pumping high pressure steam from the reactor to turbines. -->
+  <steamPipe.description>Reaktörden çıkan yüksek basınçlı buharı türbinlere taşıyan boru. Duvarların ve diğer yapıların altına koyulabilir.</steamPipe.description>
+  <!-- EN: steam water pipe (hidden) -->
+  <steamPipeHidden.label>buhar borusu (gizli)</steamPipeHidden.label>
+  <!-- EN: Hidden pipes for pumping high pressure steam from the reactor to turbines. -->
+  <steamPipeHidden.description>Reaktörden çıkan yüksek basınçlı buharı türbinlere taşıyan gizli boru. Duvarların ve diğer yapıların altına koyulabilir.</steamPipeHidden.description>
+  <!-- EN: Steam valve -->
+  <steamValve.label>buhar valfi</steamValve.label>
+  <!-- EN: Opens or closes connections between steam pipes. -->
+  <steamValve.description>Buhar boruları arasındaki bağlantıyı açar veya kapatır.</steamValve.description>
+  <!-- EN: cold water pipe -->
+  <waterPipe.label>soğuk su borusu</waterPipe.label>
+  <waterPipe.description>Soğuk suyu türbinlerden veya soğutuculardan çekirdeğe taşıyan boru. Duvarların ve diğer yapıların altına koyulabilir.</waterPipe.description>
+  <!-- EN: cold water pipe (hidden) -->
+  <waterPipeHidden.label>soğuk su borusu (gizli)</waterPipeHidden.label>
+  <!-- EN: Hidden pipes for pumping cold water from the turbine or heat exchanger back to the core. -->
+  <waterPipe.description>Soğuk suyu türbinlerden veya soğutuculardan çekirdeğe taşıyan gizli boru. Duvarların ve diğer yapıların altına koyulabilir.</waterPipe.description>
+  <!-- EN: Cold water valve -->
+  <waterValve.label>soğuk su valfi</waterValve.label>
+  <!-- EN: Opens or closes connections between cold water pipes. -->
+  <waterValve.description>Soğuk su boruları arasındaki bağlantıyı açar veya kapatır.</waterValve.description>
+  <!-- EN: High Voltage -->
+  <HighVoltage.label>yüksek voltaj kablosu</HighVoltage.label>
+  <!-- EN: Cable for transporting high voltage power from turbines to transformers. -->
+  <HighVoltage.description>Türbinlerden trafolara yüksek voltaj taşıyan kablo. Duvarların ve diğer yapıların altına koyulabilir.</HighVoltage.description>
+  <!-- EN: high voltage (hidden) -->
+  <HighVoltageHidden.label>yüksek voltaj kablosu (gizli)</HighVoltageHidden.label>
+  <!-- EN: Hidden cable for transporting high voltage power from turbines to transformers. -->
+  <HighVoltageHidden.description>Türbinlerden trafolara yüksek voltaj taşıyan gizli kablo. Duvarların ve diğer yapıların altına koyulabilir.</HighVoltageHidden.description>
+  <!-- EN: Console Loom -->
+  <controllerLoom.label>veri kablosu</controllerLoom.label>
+  <!-- EN: Wiring loom for transmitting signals between a core and a control console. -->
+  <controllerLoom.description>Çekirdek ile kontrol konsolu arasında veri iletişimi sağlayan kablo. Duvarların ve diğer yapıların altına koyulabilir.</controllerLoom.description>
+  <!-- EN: console loom (hidden) -->
+  <controllerLoomHidden.label>veri kablosu (gizli)</controllerLoomHidden.label>
+  <!-- EN: Hidden wiring loom for transmitting signals between a core and a control console. -->
+  <controllerLoomHidden.description>Çekirdek ile kontrol konsolu arasında veri iletişimi sağlayan gizli kablo. Duvarların ve diğer yapıların altına koyulabilir.</controllerLoomHidden.description>
+</LanguageData>

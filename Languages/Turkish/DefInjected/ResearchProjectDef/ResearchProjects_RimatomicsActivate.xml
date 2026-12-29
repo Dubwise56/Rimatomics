@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Rimatomics -->
+  <RimatomicsActivate.label>Rimatomics</RimatomicsActivate.label>
+  <!-- EN: A probe has been detected in orbit! It seems to be sending signals to the surface; maybe we can decipher its message. -->
+  <RimatomicsActivate.description>Yörünge üzerinde bir sonda tespit ettik! Görünüşe göre yüzeye bazı mesajlar gönderiyor. Belki de mesajların şifresini çözüp dinleyebiliriz.</RimatomicsActivate.description>
+</LanguageData>

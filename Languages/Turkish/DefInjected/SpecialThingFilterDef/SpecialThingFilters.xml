@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Allow New Fuel -->
+  <NuclearFuelNew.label>Yeni yakıt çubuklarına izin ver</NuclearFuelNew.label>
+  <!-- EN: Allow new fuel to be stored here. -->
+  <NuclearFuelNew.description>Yeni yakıt çubuklarının burada depolanmasına izin ver.</NuclearFuelNew.description>
+  <!-- EN: Allow Used Fuel -->
+  <NuclearFuelUsed.label>Kullanılmış yakıt çubuklarına izin ver</NuclearFuelUsed.label>
+  <!-- EN: Allow used fuel to be stored here. -->
+  <NuclearFuelUsed.description>Kullanılmış yakıt çubuklarının burada depolanmasına izin ver.</NuclearFuelUsed.description>
+  <!-- EN: Allow Cracked -->
+  <NuclearFuelCracked.label>Çatlamış yakıt çubuklarına izin ver</NuclearFuelCracked.label>
+  <!-- EN: Allow cracked fuel rods to be stored here. -->
+  <NuclearFuelCracked.description>Çatlamış yakıt çubuklarının burada depolanmasına izin ver.</NuclearFuelCracked.description>
+  <!-- EN: Allow Non Cracked -->
+  <NuclearFuelNotCracked.label>Çatlamamış yakıt çubuklarına izin ver</NuclearFuelNotCracked.label>
+  <!-- EN: Allow non cracked fuel rods to be stored here. -->
+  <NuclearFuelNotCracked.description>Çatlamamış yakıt çubuklarının burada depolanmasına izin ver.</NuclearFuelNotCracked.description>
+  <!-- EN: Allow Processable -->
+  <NuclearFuelProcessable.label>İşlenebilir yakıt çubuklarına izin ver</NuclearFuelProcessable.label>
+  <!-- EN: Allow processable fuel to be stored here. -->
+  <NuclearFuelProcessable.description>İşlenebilir yakıt çubuklarının burada depolanmasına izin ver.</NuclearFuelProcessable.description>
+  <!-- EN: Allow Non Processable -->
+  <NuclearFuelNotProcessable.label>İşlenemez yakıt çubuklarına izin ver</NuclearFuelNotProcessable.label>
+  <!-- EN: Allow non processable fuel to be stored here. -->
+  <NuclearFuelNotProcessable.description>İşlenemez yakıt çubuklarının burada depolanmasına izin ver.</NuclearFuelNotProcessable.description>
+</LanguageData>

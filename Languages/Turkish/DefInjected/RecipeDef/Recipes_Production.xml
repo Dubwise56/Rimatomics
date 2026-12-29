@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: smelt turbine blades -->
+  <SmeltBlades.label>Türbin kanatlarını erit</SmeltBlades.label>
+  <!-- EN: Use heat and strong electromagnets to break turbine blades into useful resources. -->
+  <SmeltBlades.description>Isı ve güçlü elektromıknatısların yardımıyla türbin kanatlarını kullanışlı kaynaklara dönüştür.</SmeltBlades.description>
+  <!-- EN: Smelting turbine blade. -->
+  <SmeltBlades.jobString>Türbin kanadı eritiyor.</SmeltBlades.jobString>
+  <!-- EN: Make MOX fuel rods -->
+  <MakeMoxFuelRods.label>MOX yakıt çubuğu üret.</MakeMoxFuelRods.label>
+  <!-- EN: Construct MOX fuel rods. -->
+  <MakeMoxFuelRods.description>MOX yakıt çubuğu üret.</MakeMoxFuelRods.description>
+  <!-- EN: Making MOX fuel rods. -->
+  <MakeMoxFuelRods.jobString>MOX yakıt çubuğu üretiyor</MakeMoxFuelRods.jobString>
+  <!-- EN: Dismantle warhead -->
+  <DismantleWarhead.label>Savaş başlığını sök</DismantleWarhead.label>
+  <!-- EN: Salvaging useful materials from a warhead -->
+  <DismantleWarhead.description>Savaş başlığını söküp kullanışlı kaynaklara dönüştür.</DismantleWarhead.description>
+  <!-- EN: Dismantling warhead. -->
+  <DismantleWarhead.jobString>Savaş başlığını söküyor.</DismantleWarhead.jobString>
+
+  <!-- EN: Make Uranium Fuel rods -->
+  <MakeFuelRods.label>Uranyum yakıt çubuğu üret</MakeFuelRods.label>
+  <!-- EN: Construct Uranium Fuel rods. -->
+  <MakeFuelRods.description>Uranyum yakıt çubuğu üret.</MakeFuelRods.description>
+  <!-- EN: Making nuclear fuel rods. -->
+  <MakeFuelRods.jobString>Uranyum yakıt çubuğu üretiyor.</MakeFuelRods.jobString>
+</LanguageData>

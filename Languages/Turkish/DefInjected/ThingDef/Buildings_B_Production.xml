@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Rimatomics research bench -->
+  <NuclearResearchBench.label>Rimatomics araştırma tezgahı</NuclearResearchBench.label>
+  <!-- EN: Contains Rimatomics research projects. Requires power. -->
+  <NuclearResearchBench.description>Rimatomics araştırma projelerini barındırır. Elektrikle çalışır.</NuclearResearchBench.description>
+  <!-- EN: Rimatomics machining table -->
+  <TableRimatomicsMachining.label>Rimatomics işleme tezgahı</TableRimatomicsMachining.label>
+  <!-- EN: A work station for assembling Rimatomics technologies -->
+  <TableRimatomicsMachining.description>Rimatomics teknolojilerini montajlamada kullanılan bir çalışma istasyonu.</TableRimatomicsMachining.description>
+  <!-- EN: Research Reactor -->
+  <ResearchReactor.label>Eğitim reaktörü</ResearchReactor.label>
+  <!-- EN: Research reactor. -->
+  <ResearchReactor.description>Asıl reaktörü kullanmadan önce eğitim ve test amaçlı kullanılan bir reaktör.</ResearchReactor.description>
+  <!-- EN: Weapons Research Bench -->
+  <WeaponsBench.label>Silah araştırma tezgahı</WeaponsBench.label>
+  <!-- EN: Weapons research bench. -->
+  <WeaponsBench.description>Rimatomics silah projelerini barındırır. Elektrikle çalışır.</WeaponsBench.description>
+  <!-- EN: Plutonium Processor -->
+  <PlutoniumProcessor.label>Plütonyum işleyici</PlutoniumProcessor.label>
+  <!-- EN: A machine that uses chemicals to separate fissionable plutonium from spent nuclear fuel. -->
+  <PlutoniumProcessor.description>Kimyasallar kullanarak tükenmiş nükleer yakıtı ayırıp fisyonlanabilir plütonyum elde eden bir makine.</PlutoniumProcessor.description>
+</LanguageData>

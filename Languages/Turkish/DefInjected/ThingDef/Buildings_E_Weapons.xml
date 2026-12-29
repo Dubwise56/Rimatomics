@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: PPC -->
+  <PPC.label>PPC</PPC.label>
+  <!-- EN: The RA-P3 Pulsed Power Capacitor, stores large amounts of energy in a bank of ultra capacitors, which can be discharged in a single pulse by compatible Rimatomics energy weapons -->
+  <PPC.description>RA-P3 Darbeli Güç Kapasitörü, bir dizi ultra kapasitörde yüksek miktarda enerji depolar. Bu enerji, uyumlu Rimatomics enerji silahları tarafından tek bir darbe halinde boşaltılabilir.</PPC.description>
+  <!-- EN: SACS -->
+  <PPCWeaponsConsole.label>SACS</PPCWeaponsConsole.label>
+  <!-- EN: The RA-c85 Semi Automated Command Station, is required by all Rimatomics energy weapons, may require manning for certain weapons to function fully. -->
+  <PPCWeaponsConsole.description>RA-c85 Yarı Otomatik Komuta İstasyonu, tüm Rimatomics enerji silahları için gereklidir. Bazı silahların tam kapasite çalışması için bir kolonist tarafından kullanılması gerekebilir.</PPCWeaponsConsole.description>
+  <!-- EN: TACS -->
+  <RadarDish.label>TACS</RadarDish.label>
+  <!-- EN: The RA-92 Target Acquisition and Communication System, uses a combination of technologies to track land and air based targets and communicate with weapon systems. -->
+  <RadarDish.description>RA-92 Hedef Tespit ve İletişim Sistemi, kara ve hava hedeflerini takip etmek ve silah sistemleriyle iletişim kurmak için çeşitli teknolojilerin birleşimini kullanır.</RadarDish.description>
+  <!-- EN: ADS -->
+  <PPCADS.label>ADS</PPCADS.label>
+  <!-- EN: The RA-22 Active Denial System (ADS) is a non-lethal, directed-energy weapon designed for area denial and crowd control. It heats the skin of targeted human subjects causing them to break rank and flee. Does not require line of sight. Requires a manned SACS. -->
+  <PPCADS.description>RA-22 Aktif Caydırma Sistemi (ADS), alan engelleme ve kalabalık kontrolü için tasarlanmış ölümcül olmayan bir yönlendirilmiş enerji silahıdır. Hedef alınan insanların derisini ısıtarak düzenlerini bozmalarına ve kaçmalarına neden olur. Görüş hattı gerektirmez. Bir kolonist tarafından kullanılan bir SACS gerektirir.</PPCADS.description>
+  <!-- EN: ADS Dish -->
+  <ADS_Dish.label>ADS Çanağı</ADS_Dish.label>
+  <!-- EN: ADS Dish. -->
+  <ADS_Dish.description>ADS Çanağı.</ADS_Dish.description>
+  <!-- EN: Tesla Coil -->
+  <PPCTeslaCoil.label>Tesla Bobini</PPCTeslaCoil.label>
+  <!-- EN: The RA-42T Tesla Coil delivers a huge electrical arc discharge to its targets resulting in severe burns or death. 100% accurate, medium range, sets targets on fire. Automatic targeting and firing. Manned SACS required for manual targeting. -->
+  <PPCTeslaCoil.description>RA-42T Tesla Bobini, hedeflerine devasa bir elektrik arkı boşaltarak ağır yanıklara veya ölüme yol açar. %100 isabetli, orta menzilli, hedefleri ateşe verir. Otomatik hedefleme ve ateşleme yapar. Manuel hedefleme için başında bir kolonist bulunan SACS gereklidir.</PPCTeslaCoil.description>
+  <!-- EN: Tesla Coil Arc Discharger -->
+  <Tesla_Coil_Arc_Discharger.label>Tesla Bobini Ark Boşaltıcı</Tesla_Coil_Arc_Discharger.label>
+  <!-- EN: Tesla Coil Arc Discharger. -->
+  <Tesla_Coil_Arc_Discharger.description>Tesla Bobini Ark Boşaltıcı.</Tesla_Coil_Arc_Discharger.description>
+  <!-- EN: HEL -->
+  <PPCHEL.label>HEL</PPCHEL.label>
+  <!-- EN: The RA-702 High Energy Laser (HEL) destroys enemy airborne projectiles such as mortar shells. When a mortar is fired the system will check if the shell will pass through the range of a HEL, and attempt to track the target and fire once it is in range. -->
+  <PPCHEL.description>RA-702 Yüksek Enerjili Lazer (HEL), havan mermileri gibi havadaki düşman mühimmatlarını imha eder. Bir havan ateşlendiğinde sistem, merminin HEL'in menzilinden geçip geçmeyeceğini kontrol eder ve menzile girdiğinde hedefi takip edip ateş etmeye çalışır.</PPCHEL.description>
+  <!-- EN: HEL Laser -->
+  <HEL_Laser.label>HEL Lazeri</HEL_Laser.label>
+  <!-- EN: HEL Laser. -->
+  <HEL_Laser.description>HEL Lazeri.</HEL_Laser.description>
+  <!-- EN: Punisher -->
+  <PPCRailgun.label>Punisher</PPCRailgun.label>
+  <!-- EN: The RA-1802D Punisher is a 25 round magazine fed railgun platform which uses large electromagnetic pulses to launch sabot projectiles to extreme velocities and ranges. Requires line of sight. Fire mission does not require line of sight. Manned SACS required for manual targeting. Requires a manned SACS. -->
+  <PPCRailgun.description>RA-1802D Punisher, sabot mühimmatlarını yüksek elektromanyetik darbelerle aşırı hızlara ve menzillere fırlatan 25 mermilik şarjör beslemeli bir railgun platformudur. Görüş hattı gerektirir. Fire Mission görüş hattı gerektirmez. Manuel hedefleme için başında bir kolonist bulunan SACS gereklidir. Bir kolonist tarafından kullanılan bir SACS gerektirir.</PPCRailgun.description>
+  <!-- EN: Punisher Railgun -->
+  <Railgun_Cannon.label>Punisher Railgun</Railgun_Cannon.label>
+  <!-- EN: Railgun Railgun. -->
+  <Railgun_Cannon.description>Punisher Railgun.</Railgun_Cannon.description>
+  <!-- EN: Obelisk -->
+  <PPCObelisk.label>Dikilitaş</PPCObelisk.label>
+  <!-- EN: The RA-2152-X Obelisk is a directed energy weapon that uses a focused solid state laser to vaporize targets. 100% accurate with long range and devastating power. Automatic targeting and firing. Manned SACS required for manual targeting -->
+  <PPCObelisk.description>RA-2152-X Dikilitaş, hedefleri buharlaştırmak için odaklanmış katı hal lazeri kullanan bir yönlendirilmiş enerji silahıdır. Uzun menzilli, yıkıcı güce sahip ve %100 isabetlidir. Otomatik hedefleme ve ateşleme yapar. Manuel hedefleme için başında bir kolonist bulunan SACS gereklidir.</PPCObelisk.description>
+  <!-- EN: Obelisk Laser -->
+  <Obelisk_Laser.label>Dikilitaş Lazeri</Obelisk_Laser.label>
+  <!-- EN: Obelisk Laser. -->
+  <Obelisk_Laser.description>Dikilitaş Lazeri.</Obelisk_Laser.description>
+  <!-- EN: Marauder -->
+  <PPCMarauder.label>Yağmacı</PPCMarauder.label>
+  <!-- EN: The RA-3b Marauder is a multi-barrel coaxial plasma railgun platform, large electromagnetic pulses fire a burst of accelerated plasma toroids to extreme velocities causing explosive radiation emitting impacts. Requires a manned SACS. -->
+  <PPCMarauder.description>RA-3b Yağmacı, çok namlulu eş eksenli bir plazma railgun platformudur; yüksek elektromanyetik darbelerle aşırı hızlarda hızlandırılmış plazma toroidleri ateşleyerek patlayıcı ve radyasyon yayan vuruşlar yapar. Bir kolonist tarafından kullanılan bir SACS gerektirir.</PPCMarauder.description>
+  <!-- EN: Marauder Railgun -->
+  <Marauder_Railgun.label>Yağmacı Railgun</Marauder_Railgun.label>
+  <!-- EN: Marauder Railgun. -->
+  <Marauder_Railgun.description>Yağmacı Railgun.</Marauder_Railgun.description>
+  <!-- EN: Plasma Toroid -->
+  <Bullet_PlasmaToroid.label>Plazma Toroidi</Bullet_PlasmaToroid.label>
+  <!-- EN: Sentinel -->
+  <RimatomicsShieldGenerator.label>Gözcü</RimatomicsShieldGenerator.label>
+  <!-- EN: The RA-S4 Sentinel is an energy shield that uses a combination of lasers, microwaves and arc discharges to create plasma fields which can intercept physical or energy based projectile weapons. A sensor detects a shockwave-producing event, determining a direction and distance of the shockwave relative to a defended target and calculates a firing plan, the device then attenuates the shockwave event using reflection, refraction, dispersion, absorption and momentum transfer. -->
+  <RimatomicsShieldGenerator.description>RA-S4 Gözcü, fiziksel veya enerji tabanlı mühimmatları önleyebilen plazma alanları oluşturmak için lazerler, mikrodalgalar ve ark boşalımlarının birleşimini kullanan bir enerji kalkanıdır. Bir sensör, şok dalgası üreten bir olayı tespit ederek savunulan hedefe göre şok dalgasının yönünü ve mesafesini belirler ve bir ateşleme planı hesaplar; cihaz daha sonra yansıma, kırılma, dağılma, soğurma ve momentum aktarımı kullanarak şok dalgasını zayıflatır.</RimatomicsShieldGenerator.description>
+</LanguageData>

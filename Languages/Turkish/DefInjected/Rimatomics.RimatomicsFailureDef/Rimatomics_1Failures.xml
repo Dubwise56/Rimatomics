@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: Facility Breakdown -->
+  <Failure_FacilityBreakdown.label>Tesis arızası</Failure_FacilityBreakdown.label>
+  <!-- EN: The facility has broken down during research -->
+  <Failure_FacilityBreakdown.description>Tesis, araştırma sırasında arızalandı</Failure_FacilityBreakdown.description>
+  <!-- EN: Radiation Leak -->
+  <Failure_RadiationLeak.label>Radyasyon Sızıntısı</Failure_RadiationLeak.label>
+  <!-- EN: The facility is leaking a short burst of radiation -->
+  <Failure_RadiationLeak.description>Tesiste kısa bir radyasyon yayılımı meydana geldi</Failure_RadiationLeak.description>
+  <!-- EN: Microwave Leak -->
+  <Failure_MicrowaveLeak.label>Mikrodalga sızıntısı</Failure_MicrowaveLeak.label>
+  <!-- EN: The facility is leaking microwave radiation -->
+  <Failure_MicrowaveLeak.description>Tesis, mikrodalga radyasyon sızdırıyor</Failure_MicrowaveLeak.description>
+  <!-- EN: Acid Leak -->
+  <Failure_AcidLeak.label>Asit sızıntısı</Failure_AcidLeak.label>
+  <!-- EN: The facility is leaking acid -->
+  <Failure_AcidLeak.description>Tesis asit sızdırıyor</Failure_AcidLeak.description>
+  <!-- EN: Gas Leak -->
+  <Failure_GasLeak.label>Gaz sızıntısı</Failure_GasLeak.label>
+  <!-- EN: The facility is leaking toxic gas -->
+  <Failure_GasLeak.description>Tesis, toksik gaz sızdırıyor</Failure_GasLeak.description>
+  <!-- EN: Blinding Flash -->
+  <Failure_BlindingFlash.label>Kör edici ışık</Failure_BlindingFlash.label>
+  <!-- EN: A blinding flash of light has emanated from the facility -->
+  <Failure_BlindingFlash.description>Tesis, Kör edici bir ışık yayıyor</Failure_BlindingFlash.description>
+  <!-- EN: Arc Discharge -->
+  <Failure_ArcDischarge.label>Ark deşarjı</Failure_ArcDischarge.label>
+  <!-- EN: An arc of high voltage electricity shot from the facility -->
+  <Failure_ArcDischarge.description>Tesisten, yüksek voltajlı bir elektrik arkı sıçradı</Failure_ArcDischarge.description>
+  <!-- EN: Laser Discharge -->
+  <Failure_LaserDischarge.label>Lazer deşarjı</Failure_LaserDischarge.label>
+  <!-- EN: A Laser discharge shot from the facility -->
+  <Failure_LaserDischarge.description>Tesisten bir lazer deşarjı atıldı</Failure_LaserDischarge.description>
+  <!-- EN: Overvoltage -->
+  <Failure_Overvoltage.label>Aşırı gerilim</Failure_Overvoltage.label>
+  <!-- EN: The facility has suffered a power surge and started a fire -->
+  <Failure_Overvoltage.description>Tesiste bir elektrik dalgalanması meydana geldi ve yangın çıktı</Failure_Overvoltage.description>
+  <!-- EN: Short Circuit -->
+  <Failure_ShortCircuit.label>Kısa devre</Failure_ShortCircuit.label>
+  <!-- EN: The facility has short-circuited. Switch off the power immediately or the building will be destroyed! -->
+  <Failure_ShortCircuit.description>Tesis kısa devre yaptı. Gücü hemen kapat yoksa yapı tamamen yok olacak!</Failure_ShortCircuit.description>
+</LanguageData>
